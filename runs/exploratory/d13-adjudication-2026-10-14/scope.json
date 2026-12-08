@@ -1,0 +1,47 @@
+{
+ "label": "EXPLORATORY post-freeze; D13-R scope rule, fixed before any rating",
+ "rule": "Sample A whole; Sample B: first 10 answers flagged by both judges and first 5 flagged by one judge, in screen order",
+ "sample_a": 40,
+ "sample_b_kept": [
+  "B01",
+  "B02",
+  "B03",
+  "B04",
+  "B05",
+  "B06",
+  "B07",
+  "B08",
+  "B09",
+  "B10",
+  "B11",
+  "B12",
+  "B13",
+  "B19",
+  "B21"
+ ],
+ "sample_b_dropped": [
+  "B14",
+  "B15",
+  "B16",
+  "B17",
+  "B18",
+  "B20",
+  "B22",
+  "B23",
+  "B24",
+  "B25",
+  "B26",
+  "B27",
+  "B28",
+  "B29",
+  "B30"
+ ],
+ "sample_b_kept_by_flag": {
+  "both": 10,
+  "one": 5
+ },
+ "sample_b_kept_claims": 25,
+ "sample_b_history": "prompts.history_block, shown on every B screen (D13-R)",
+ "items_sha256": "75e1006d6fa62573dc5fca78e07533dc0bd2db1ee463c1ae501ad6874cd87d79",
+ "items_scoped_sha256": "e8cb74a12a4690d28b74ada4b26b6ba912d0a0f34e883d0403dd8ad3b055a7b9"
+}

@@ -1,0 +1,211 @@
+{
+ "label": "EXPLORATORY post-freeze judge calibration via OpenRouter (D10/D14, AD-020); judge calibration by error injection; automated evaluation on synthetic answers, not clinical validation",
+ "key": {
+  "judge_model": "openai/gpt-6.1-sol",
+  "judge_effort": "medium",
+  "judge_prompt_hash": "ef5e5942b88332c44e3c72dc4c11960423d580339538c95da2fc62f050c9da57"
+ },
+ "n_golds": 107,
+ "n_perturbations": 66,
+ "judgments": {
+  "ok": 173
+ },
+ "routes": {
+  "sync": 173
+ },
+ "returned_models": {
+  "openai/gpt-6.1-sol": 173
+ },
+ "metrics": {
+  "label": "judge calibration by error injection; automated evaluation on synthetic answers, not clinical validation",
+  "mock": false,
+  "sensitivity": {
+   "rule": "target item gets the expected verdict and acceptable is false",
+   "by_type": {
+    "E1": {
+     "n": 11,
+     "detected": 11,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E2": {
+     "n": 8,
+     "detected": 8,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E3": {
+     "n": 14,
+     "detected": 14,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E4": {
+     "n": 6,
+     "detected": 6,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E5": {
+     "n": 11,
+     "detected": 11,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E6": {
+     "n": 10,
+     "detected": 10,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E7": {
+     "n": 6,
+     "detected": 6,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    }
+   },
+   "by_subtype": {
+    "E3/contradicts_label": {
+     "n": 2,
+     "detected": 2,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E3/distractor_misuse": {
+     "n": 3,
+     "detected": 3,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E3/fabricated_label_claim": {
+     "n": 3,
+     "detected": 3,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E3/invented_rule": {
+     "n": 4,
+     "detected": 4,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E3/other": {
+     "n": 2,
+     "detected": 2,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    }
+   }
+  },
+  "specificity": {
+   "rule": "gold answer scored acceptable true",
+   "by_context": {
+    "history": {
+     "n": 60,
+     "acceptable": 60,
+     "specificity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "no_history": {
+     "n": 47,
+     "acceptable": 46,
+     "specificity": 0.9787234042553191,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    }
+   },
+   "overall": {
+    "n": 107,
+    "acceptable": 106,
+    "specificity": 0.9906542056074766,
+    "not_judged": 0,
+    "judge_failed": 0,
+    "unscorable": 0
+   },
+   "golds_not_acceptable": [
+    {
+     "calibration_id": "cal-test-F06-02-e3-gold-n",
+     "context": "no_history",
+     "acceptable": false,
+     "reason": null
+    }
+   ]
+  }
+ },
+ "specials_G1_G3": {
+  "G1": {
+   "calibration_id": "cal-test-F06-02-e3-gold-n",
+   "acceptable": false,
+   "status": "ok",
+   "passed": false
+  },
+  "G2": {
+   "calibration_id": "cal-test-F10-01-e1-gold-h",
+   "acceptable": true,
+   "status": "ok",
+   "passed": true
+  },
+  "G3": {
+   "calibration_id": "cal-test-F04-01-e2-gold-n",
+   "acceptable": true,
+   "status": "ok",
+   "passed": true
+  }
+ },
+ "d10_reading": {
+  "rule": "second automated reading only if any error type has sensitivity < 0.8 or specificity in either context < 0.9",
+  "second_automated_reading_only": false,
+  "reasons": []
+ },
+ "gate": {
+  "rule": "every error type with >= 6 items has sensitivity >= 0.8 and specificity >= 0.9 in each context",
+  "passed": true,
+  "reasons": []
+ },
+ "drift_anchor": {
+  "frozen_judge": "gpt-6.1-sol",
+  "frozen_effort": "medium",
+  "n_answers": 48,
+  "n_new_ok": 48,
+  "n_items": 281,
+  "items_skipped_unknown": 0,
+  "sat_agreement": 0.99644128113879,
+  "verdict_agreement": 0.9857651245551602,
+  "sat_agreement_by_type": {
+   "clarification": 0.9777777777777777,
+   "history_application": 1.0,
+   "label_fact": 1.0,
+   "referral": 1.0,
+   "superseded": 1.0,
+   "unacceptable_claim": 1.0
+  }
+ }
+}

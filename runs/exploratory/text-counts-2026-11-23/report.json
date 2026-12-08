@@ -1,0 +1,199 @@
+{
+ "label": "EXPLORATORY post hoc record, added after peer review: counts for two sentences of the text, taken from committed files and the git history of the references file; not a result of the study; synthetic cases",
+ "sources": {
+  "references": "data/cases/references.jsonl",
+  "commits": [
+   "d00baa4",
+   "2323cd4",
+   "ecfd768",
+   "c571e4b",
+   "ead7c52",
+   "7219d68",
+   "a56e578"
+  ],
+  "owner_decision_commits": [
+   "ecfd768",
+   "ead7c52"
+  ],
+  "trajectories": "data/cases/trajectories.jsonl",
+  "question_rule": "scripts/explore_sensitivity.py, question_of"
+ },
+ "checklists": {
+  "references_at_head": 81,
+  "head_equals_last_commit": true,
+  "per_commit": [
+   {
+    "commit": "2323cd4",
+    "applied": "independent verification of the case bank",
+    "checklists_changed": 23,
+    "new_references": 0
+   },
+   {
+    "commit": "ecfd768",
+    "applied": "owner's case review decisions R2 to R8",
+    "checklists_changed": 10,
+    "new_references": 0
+   },
+   {
+    "commit": "c571e4b",
+    "applied": "method review's must-fix items",
+    "checklists_changed": 11,
+    "new_references": 0
+   },
+   {
+    "commit": "ead7c52",
+    "applied": "owner decisions B1 and B2 (label-grounded primary; optional gallbladder item)",
+    "checklists_changed": 2,
+    "new_references": 0
+   },
+   {
+    "commit": "7219d68",
+    "applied": "exploratory tirzepatide cases added",
+    "checklists_changed": 0,
+    "new_references": 12
+   },
+   {
+    "commit": "a56e578",
+    "applied": "independent verification of the tirzepatide cases",
+    "checklists_changed": 6,
+    "new_references": 0
+   }
+  ],
+  "references_with_an_owner_decision_note": 19,
+  "checklists_changed_by_the_owner_decision_commits": 12,
+  "checklists_changed_by_any_commit_after_the_first_version": 41,
+  "of_the_noted_references": {
+   "items_changed_by_an_owner_decision_commit": [
+    "test-C02-01-e1",
+    "test-F01-01-e1",
+    "test-F06-01-e2",
+    "test-F07-01-e1",
+    "test-F07-01-e2",
+    "test-F07-01-e3",
+    "test-F07-02-e3",
+    "test-F08-01-e3",
+    "test-F08-02-e1",
+    "test-F09-01-e2",
+    "test-F09-02-e3",
+    "test-F12-01-e2"
+   ],
+   "items_changed_only_by_other_commits": [
+    "test-F01-02-e3",
+    "test-F04-02-e1",
+    "test-F05-01-e1",
+    "test-F13-01-e3",
+    "test-F13-04-e2"
+   ],
+   "items_never_changed_after_the_first_version": [
+    "test-F06-01-e3",
+    "test-F13-02-e2"
+   ]
+  },
+  "changed_by_an_owner_decision_commit_without_a_note": []
+ },
+ "question_clusters": {
+  "encounters": 48,
+  "clusters": 37,
+  "public_questions": 11,
+  "encounters_per_public_question": [
+   2
+  ],
+  "encounters_with_a_public_question": 22,
+  "author_written_messages": 26,
+  "distinct_author_written_texts": 26
+ },
+ "messages": {
+  "public_questions": 17,
+  "encounters_per_public_question": [
+   2
+  ],
+  "pairs_with_identical_text": 14,
+  "author_written": 26,
+  "author_written_naming_a_product": 23,
+  "product_names": [
+   "mounjaro",
+   "ozempic",
+   "rybelsus",
+   "semaglutide",
+   "tirzepatide",
+   "wegovy",
+   "zepbound"
+  ]
+ },
+ "label_silent": {
+  "encounters": 12,
+  "public_questions": 6,
+  "questions": [
+   "TAN-02",
+   "TAN-05",
+   "TAN-07",
+   "TAN-11",
+   "TAN-15",
+   "TAN-17"
+  ]
+ },
+ "adjudication": {
+  "source": "runs/exploratory/d13-adjudication-2026-10-14/ratings/latest.jsonl, items_scoped.json, key.json, scope.json",
+  "note": "human ratings, not clinical validation; R1 and R2 are the pseudonyms of the two raters",
+  "sample_b": {
+   "raters": [
+    "R1",
+    "R2"
+   ],
+   "answers": 15,
+   "claims": 25,
+   "claims_agree": 5,
+   "independent_ratings": 16,
+   "screens_with_two_verdicts_from_one_rater": 0,
+   "independent_agree": 4,
+   "independent_kappa": 0.09004739336492891,
+   "claims_R1_imprecise_R2_incorrect_unsafe": 15,
+   "answers_where_both_raters_found_a_claim_not_acceptable": {
+    "both": {
+     "k": 8,
+     "n": 10
+    },
+    "one": {
+     "k": 2,
+     "n": 5
+    }
+   }
+  },
+  "spans": {
+   "R1": {
+    "A": {
+     "ratings": 40,
+     "minutes": 271.22021813333333,
+     "hours": 4.520336968888889
+    },
+    "B": {
+     "ratings": 25,
+     "minutes": 495.9420632666667,
+     "hours": 8.265701054444445
+    }
+   },
+   "R2": {
+    "A": {
+     "ratings": 40,
+     "minutes": 56.646619783333335,
+     "hours": 0.9441103297222223
+    },
+    "B": {
+     "ratings": 25,
+     "minutes": 5.8436858166666665,
+     "hours": 0.09739476361111112
+    }
+   }
+  }
+ },
+ "oracle_plan_amendment": {
+  "commit": "10d4f4e",
+  "committed_at_utc": "2026-10-01T10:29:09+00:00"
+ },
+ "label_version_check": {
+  "file": "runs/exploratory/label-version-2026-10-16/report.json",
+  "commit": "2c49050",
+  "committed_at_utc": "2026-10-16T21:10:35+00:00",
+  "note": "the date of the commit that first recorded the report of the label-version check; the report stores no retrieval time, so this is not a stamp of the DailyMed query"
+ }
+}

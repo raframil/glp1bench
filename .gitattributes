@@ -1,0 +1,3 @@
+# Keep the committed bytes of the audit files: CSV rows end in CRLF, and their hashes are
+# recorded in other files.
+*.csv -text

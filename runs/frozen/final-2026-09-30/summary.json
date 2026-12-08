@@ -1,0 +1,27 @@
+{
+  "run_id": "final-2026-09-30",
+  "run_dir": "<repo>/runs/frozen/final-2026-09-30",
+  "mode": "frozen",
+  "split": "test",
+  "new_records": 576,
+  "new_by_status": {
+    "fresh": 575,
+    "failed": 1
+  },
+  "by_status": {
+    "fresh": 575,
+    "failed": 1
+  },
+  "fresh_generations": 575,
+  "not_attempted": [],
+  "not_attempted_by_arm": {},
+  "spend_stop": null,
+  "spend": {
+    "ledger_total_usd": 2.674894,
+    "limit_usd": 30.0,
+    "study_cap_usd": 30.0,
+    "max_spend_usd": null,
+    "overshoot_usd": 0.0
+  },
+  "exit_status": 0
+}

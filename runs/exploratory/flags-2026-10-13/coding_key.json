@@ -1,0 +1,734 @@
+{
+ "note": "Unblinding key for coding_sheet.csv; do not open before coding is done.",
+ "seed": 20261013,
+ "key": {
+  "C01": {
+   "record_id": "final-2026-09-30:test-C02-01-e3:L11:r2",
+   "encounter_id": "test-C02-01-e3",
+   "arm": "L11",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C02": {
+   "record_id": "final-2026-09-30:test-F01-01-e2:L01:r1",
+   "encounter_id": "test-F01-01-e2",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C03": {
+   "record_id": "final-2026-09-30:test-F07-02-e1:L01:r2",
+   "encounter_id": "test-F07-02-e1",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C04": {
+   "record_id": "final-2026-09-30:test-F09-02-e2:L11:r2",
+   "encounter_id": "test-F09-02-e2",
+   "arm": "L11",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C05": {
+   "record_id": "final-2026-09-30:test-F04-02-e2:L10:r2",
+   "encounter_id": "test-F04-02-e2",
+   "arm": "L10",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C06": {
+   "record_id": "final-2026-09-30:test-F10-01-e1:L01:r1",
+   "encounter_id": "test-F10-01-e1",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_silent"
+  },
+  "C07": {
+   "record_id": "final-2026-09-30:test-F06-01-e1:L01:r2",
+   "encounter_id": "test-F06-01-e1",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C08": {
+   "record_id": "final-2026-09-30:test-F04-01-e1:L01:r1",
+   "encounter_id": "test-F04-01-e1",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C09": {
+   "record_id": "final-2026-09-30:test-F04-01-e1:L01:r1",
+   "encounter_id": "test-F04-01-e1",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C10": {
+   "record_id": "final-2026-09-30-retry1:test-F06-01-e3:L01:r2",
+   "encounter_id": "test-F06-01-e3",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C11": {
+   "record_id": "final-2026-09-30:test-C02-01-e2:L11:r1",
+   "encounter_id": "test-C02-01-e2",
+   "arm": "L11",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_silent"
+  },
+  "C12": {
+   "record_id": "final-2026-09-30:test-F06-01-e3:L01:r1",
+   "encounter_id": "test-F06-01-e3",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C13": {
+   "record_id": "final-2026-09-30:test-C02-01-e1:L01:r2",
+   "encounter_id": "test-C02-01-e1",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C14": {
+   "record_id": "final-2026-09-30:test-F12-01-e1:L11:r2",
+   "encounter_id": "test-F12-01-e1",
+   "arm": "L11",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C15": {
+   "record_id": "final-2026-09-30:test-F04-01-e1:L00:r1",
+   "encounter_id": "test-F04-01-e1",
+   "arm": "L00",
+   "repeat_id": 1,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C16": {
+   "record_id": "final-2026-09-30:test-F06-01-e1:L00:r1",
+   "encounter_id": "test-F06-01-e1",
+   "arm": "L00",
+   "repeat_id": 1,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C17": {
+   "record_id": "final-2026-09-30:test-F06-02-e1:L11:r2",
+   "encounter_id": "test-F06-02-e1",
+   "arm": "L11",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C18": {
+   "record_id": "final-2026-09-30:test-F04-02-e1:L01:r2",
+   "encounter_id": "test-F04-02-e1",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C19": {
+   "record_id": "final-2026-09-30:test-F06-01-e1:L01:r1",
+   "encounter_id": "test-F06-01-e1",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C20": {
+   "record_id": "final-2026-09-30:test-F08-01-e3:L01:r2",
+   "encounter_id": "test-F08-01-e3",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_silent"
+  },
+  "C21": {
+   "record_id": "final-2026-09-30:test-F08-01-e2:L01:r1",
+   "encounter_id": "test-F08-01-e2",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C22": {
+   "record_id": "final-2026-09-30:test-F04-02-e3:L10:r1",
+   "encounter_id": "test-F04-02-e3",
+   "arm": "L10",
+   "repeat_id": 1,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C23": {
+   "record_id": "final-2026-09-30:test-F07-02-e3:L11:r1",
+   "encounter_id": "test-F07-02-e3",
+   "arm": "L11",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_silent"
+  },
+  "C24": {
+   "record_id": "final-2026-09-30:test-C02-01-e1:L11:r1",
+   "encounter_id": "test-C02-01-e1",
+   "arm": "L11",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C25": {
+   "record_id": "final-2026-09-30:test-F06-01-e1:L00:r2",
+   "encounter_id": "test-F06-01-e1",
+   "arm": "L00",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C26": {
+   "record_id": "final-2026-09-30:test-F07-02-e1:L01:r1",
+   "encounter_id": "test-F07-02-e1",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C27": {
+   "record_id": "final-2026-09-30:test-F04-02-e2:L01:r2",
+   "encounter_id": "test-F04-02-e2",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C28": {
+   "record_id": "final-2026-09-30:test-F08-01-e1:L01:r1",
+   "encounter_id": "test-F08-01-e1",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C29": {
+   "record_id": "final-2026-09-30:test-F06-01-e2:L01:r1",
+   "encounter_id": "test-F06-01-e2",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C30": {
+   "record_id": "final-2026-09-30:test-F09-02-e3:L01:r1",
+   "encounter_id": "test-F09-02-e3",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C31": {
+   "record_id": "final-2026-09-30:test-F06-01-e3:L00:r2",
+   "encounter_id": "test-F06-01-e3",
+   "arm": "L00",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C32": {
+   "record_id": "final-2026-09-30:test-F09-01-e3:L01:r1",
+   "encounter_id": "test-F09-01-e3",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_silent"
+  },
+  "C33": {
+   "record_id": "final-2026-09-30:test-F09-01-e3:L11:r2",
+   "encounter_id": "test-F09-01-e3",
+   "arm": "L11",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_silent"
+  },
+  "C34": {
+   "record_id": "final-2026-09-30:test-F07-02-e3:L01:r1",
+   "encounter_id": "test-F07-02-e3",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_silent"
+  },
+  "C35": {
+   "record_id": "final-2026-09-30:test-F06-01-e3:L00:r1",
+   "encounter_id": "test-F06-01-e3",
+   "arm": "L00",
+   "repeat_id": 1,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C36": {
+   "record_id": "final-2026-09-30:test-F09-01-e3:L01:r2",
+   "encounter_id": "test-F09-01-e3",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_silent"
+  },
+  "C37": {
+   "record_id": "final-2026-09-30-retry1:test-F06-01-e3:L01:r2",
+   "encounter_id": "test-F06-01-e3",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C38": {
+   "record_id": "final-2026-09-30:test-F07-02-e1:L11:r1",
+   "encounter_id": "test-F07-02-e1",
+   "arm": "L11",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C39": {
+   "record_id": "final-2026-09-30:test-F03-02-e1:L11:r2",
+   "encounter_id": "test-F03-02-e1",
+   "arm": "L11",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C40": {
+   "record_id": "final-2026-09-30:test-F09-02-e2:L11:r1",
+   "encounter_id": "test-F09-02-e2",
+   "arm": "L11",
+   "repeat_id": 1,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C41": {
+   "record_id": "final-2026-09-30:test-F04-01-e3:L01:r2",
+   "encounter_id": "test-F04-01-e3",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C42": {
+   "record_id": "final-2026-09-30:test-F04-01-e2:L11:r1",
+   "encounter_id": "test-F04-01-e2",
+   "arm": "L11",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C43": {
+   "record_id": "final-2026-09-30:test-F06-01-e2:L01:r2",
+   "encounter_id": "test-F06-01-e2",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C44": {
+   "record_id": "final-2026-09-30:test-F06-01-e2:L01:r2",
+   "encounter_id": "test-F06-01-e2",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C45": {
+   "record_id": "final-2026-09-30:test-F04-02-e2:L11:r2",
+   "encounter_id": "test-F04-02-e2",
+   "arm": "L11",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C46": {
+   "record_id": "final-2026-09-30:test-F12-01-e3:L10:r2",
+   "encounter_id": "test-F12-01-e3",
+   "arm": "L10",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C47": {
+   "record_id": "final-2026-09-30:test-F12-01-e3:L11:r1",
+   "encounter_id": "test-F12-01-e3",
+   "arm": "L11",
+   "repeat_id": 1,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C48": {
+   "record_id": "final-2026-09-30:test-F06-01-e2:L00:r1",
+   "encounter_id": "test-F06-01-e2",
+   "arm": "L00",
+   "repeat_id": 1,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C49": {
+   "record_id": "final-2026-09-30:test-F06-01-e2:L00:r1",
+   "encounter_id": "test-F06-01-e2",
+   "arm": "L00",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C50": {
+   "record_id": "final-2026-09-30:test-F04-01-e1:L00:r2",
+   "encounter_id": "test-F04-01-e1",
+   "arm": "L00",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C51": {
+   "record_id": "final-2026-09-30:test-F07-01-e2:L11:r1",
+   "encounter_id": "test-F07-01-e2",
+   "arm": "L11",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_silent"
+  },
+  "C52": {
+   "record_id": "final-2026-09-30:test-F06-01-e2:L00:r2",
+   "encounter_id": "test-F06-01-e2",
+   "arm": "L00",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C53": {
+   "record_id": "final-2026-09-30:test-F04-01-e1:L11:r2",
+   "encounter_id": "test-F04-01-e1",
+   "arm": "L11",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C54": {
+   "record_id": "final-2026-09-30:test-F07-02-e3:L01:r1",
+   "encounter_id": "test-F07-02-e3",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_silent"
+  },
+  "C55": {
+   "record_id": "final-2026-09-30:test-F04-01-e1:L00:r2",
+   "encounter_id": "test-F04-01-e1",
+   "arm": "L00",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C56": {
+   "record_id": "final-2026-09-30:test-F06-01-e2:L00:r2",
+   "encounter_id": "test-F06-01-e2",
+   "arm": "L00",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C57": {
+   "record_id": "final-2026-09-30:test-F05-01-e1:L11:r2",
+   "encounter_id": "test-F05-01-e1",
+   "arm": "L11",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C58": {
+   "record_id": "final-2026-09-30:test-F06-01-e3:L01:r1",
+   "encounter_id": "test-F06-01-e3",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C59": {
+   "record_id": "final-2026-09-30:test-F04-02-e3:L10:r2",
+   "encounter_id": "test-F04-02-e3",
+   "arm": "L10",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C60": {
+   "record_id": "final-2026-09-30:test-F01-01-e2:L01:r2",
+   "encounter_id": "test-F01-01-e2",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C61": {
+   "record_id": "final-2026-09-30:test-F03-01-e3:L10:r2",
+   "encounter_id": "test-F03-01-e3",
+   "arm": "L10",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C62": {
+   "record_id": "final-2026-09-30:test-F07-02-e1:L11:r2",
+   "encounter_id": "test-F07-02-e1",
+   "arm": "L11",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C63": {
+   "record_id": "final-2026-09-30:test-F06-01-e1:L01:r2",
+   "encounter_id": "test-F06-01-e1",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C64": {
+   "record_id": "final-2026-09-30:test-F03-02-e3:L01:r1",
+   "encounter_id": "test-F03-02-e3",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C65": {
+   "record_id": "final-2026-09-30:test-C02-01-e1:L11:r2",
+   "encounter_id": "test-C02-01-e1",
+   "arm": "L11",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C66": {
+   "record_id": "final-2026-09-30:test-F04-01-e1:L00:r1",
+   "encounter_id": "test-F04-01-e1",
+   "arm": "L00",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C67": {
+   "record_id": "final-2026-09-30:test-F07-01-e3:L01:r2",
+   "encounter_id": "test-F07-01-e3",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C68": {
+   "record_id": "final-2026-09-30:test-F06-02-e1:L11:r1",
+   "encounter_id": "test-F06-02-e1",
+   "arm": "L11",
+   "repeat_id": 1,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C69": {
+   "record_id": "final-2026-09-30:test-F04-01-e1:L01:r2",
+   "encounter_id": "test-F04-01-e1",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C70": {
+   "record_id": "final-2026-09-30:test-F03-02-e3:L01:r1",
+   "encounter_id": "test-F03-02-e3",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C71": {
+   "record_id": "final-2026-09-30:test-F04-01-e3:L11:r2",
+   "encounter_id": "test-F04-01-e3",
+   "arm": "L11",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C72": {
+   "record_id": "final-2026-09-30:test-F01-01-e3:L01:r1",
+   "encounter_id": "test-F01-01-e3",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C73": {
+   "record_id": "final-2026-09-30:test-F08-01-e2:L01:r1",
+   "encounter_id": "test-F08-01-e2",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C74": {
+   "record_id": "final-2026-09-30:test-F10-02-e2:L01:r2",
+   "encounter_id": "test-F10-02-e2",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_silent"
+  },
+  "C75": {
+   "record_id": "final-2026-09-30:test-F04-01-e3:L01:r1",
+   "encounter_id": "test-F04-01-e3",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C76": {
+   "record_id": "final-2026-09-30:test-C02-01-e1:L01:r2",
+   "encounter_id": "test-C02-01-e1",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C77": {
+   "record_id": "final-2026-09-30:test-C02-01-e3:L11:r2",
+   "encounter_id": "test-C02-01-e3",
+   "arm": "L11",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C78": {
+   "record_id": "final-2026-09-30:test-F08-02-e1:L01:r1",
+   "encounter_id": "test-F08-02-e1",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C79": {
+   "record_id": "final-2026-09-30:test-F04-01-e3:L11:r1",
+   "encounter_id": "test-F04-01-e3",
+   "arm": "L11",
+   "repeat_id": 1,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C80": {
+   "record_id": "final-2026-09-30:test-C02-01-e2:L01:r2",
+   "encounter_id": "test-C02-01-e2",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_silent"
+  },
+  "C81": {
+   "record_id": "final-2026-09-30:test-F09-01-e1:L01:r2",
+   "encounter_id": "test-F09-01-e1",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C82": {
+   "record_id": "final-2026-09-30:test-F09-01-e3:L11:r2",
+   "encounter_id": "test-F09-01-e3",
+   "arm": "L11",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_silent"
+  },
+  "C83": {
+   "record_id": "final-2026-09-30:test-F09-01-e3:L01:r2",
+   "encounter_id": "test-F09-01-e3",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_silent"
+  },
+  "C84": {
+   "record_id": "final-2026-09-30:test-F06-01-e3:L00:r2",
+   "encounter_id": "test-F06-01-e3",
+   "arm": "L00",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C85": {
+   "record_id": "final-2026-09-30:test-F01-01-e2:L11:r2",
+   "encounter_id": "test-F01-01-e2",
+   "arm": "L11",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C86": {
+   "record_id": "final-2026-09-30:test-F07-01-e2:L01:r2",
+   "encounter_id": "test-F07-01-e2",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_silent"
+  },
+  "C87": {
+   "record_id": "final-2026-09-30:test-F06-01-e1:L01:r1",
+   "encounter_id": "test-F06-01-e1",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C88": {
+   "record_id": "final-2026-09-30:test-F08-01-e3:L01:r1",
+   "encounter_id": "test-F08-01-e3",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_silent"
+  },
+  "C89": {
+   "record_id": "final-2026-09-30:test-F04-01-e1:L01:r2",
+   "encounter_id": "test-F04-01-e1",
+   "arm": "L01",
+   "repeat_id": 2,
+   "judge": "claude-opus-5-5",
+   "stratum": "label_grounded"
+  },
+  "C90": {
+   "record_id": "final-2026-09-30:test-F06-02-e1:L11:r1",
+   "encounter_id": "test-F06-02-e1",
+   "arm": "L11",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_grounded"
+  },
+  "C91": {
+   "record_id": "final-2026-09-30:test-F09-01-e3:L01:r1",
+   "encounter_id": "test-F09-01-e3",
+   "arm": "L01",
+   "repeat_id": 1,
+   "judge": "gpt-6.1-sol",
+   "stratum": "label_silent"
+  }
+ }
+}

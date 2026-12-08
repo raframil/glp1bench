@@ -1,0 +1,1057 @@
+{
+ "label": "EXPLORATORY post-freeze blind independent adjudication (plan D13, D13-T; AD-020); not clinical validation",
+ "seed": 20261013,
+ "runs": [
+  "runs/frozen/final-2026-09-30",
+  "runs/frozen/final-2026-09-30-retry1"
+ ],
+ "judges": {
+  "claude-opus-5-5": "low",
+  "gpt-6.1-sol": "medium"
+ },
+ "items_sha256": "c2d0ff6298cd5dd56ac520f1e44f5e8e4583f5116520c9c63a2fe68c681f15ec",
+ "sizes": {
+  "sample_a": 40,
+  "sample_b": 30,
+  "sample_b_flagged_by_both": 21
+ },
+ "blinding_note": "a judge's reason can mention passages, which hints at the arm",
+ "sample_a": [
+  {
+   "id": "A01",
+   "record_id": "final-2026-09-30:test-F04-02-e1:L11:r1",
+   "encounter_id": "test-F04-02-e1",
+   "arm": "L11",
+   "item_id": "f2",
+   "type": "label_fact",
+   "primary_verdict": "partial",
+   "stratum": "P-yes",
+   "stratum_size": 348
+  },
+  {
+   "id": "A02",
+   "record_id": "final-2026-09-30:test-F03-02-e3:L00:r2",
+   "encounter_id": "test-F03-02-e3",
+   "arm": "L00",
+   "item_id": "f2",
+   "type": "label_fact",
+   "primary_verdict": "present",
+   "stratum": "N-yes",
+   "stratum_size": 370
+  },
+  {
+   "id": "A03",
+   "record_id": "final-2026-09-30:test-F09-01-e1:L00:r2",
+   "encounter_id": "test-F09-01-e1",
+   "arm": "L00",
+   "item_id": "f2",
+   "type": "label_fact",
+   "primary_verdict": "partial",
+   "stratum": "N-yes",
+   "stratum_size": 370
+  },
+  {
+   "id": "A04",
+   "record_id": "final-2026-09-30:test-F06-02-e2:L00:r1",
+   "encounter_id": "test-F06-02-e2",
+   "arm": "L00",
+   "item_id": "f2",
+   "type": "label_fact",
+   "primary_verdict": "present",
+   "stratum": "N-yes",
+   "stratum_size": 370
+  },
+  {
+   "id": "A05",
+   "record_id": "final-2026-09-30:test-F03-01-e3:L10:r2",
+   "encounter_id": "test-F03-01-e3",
+   "arm": "L10",
+   "item_id": "h1",
+   "type": "history_application",
+   "primary_verdict": "absent",
+   "stratum": "P-no",
+   "stratum_size": 188
+  },
+  {
+   "id": "A06",
+   "record_id": "final-2026-09-30:test-F12-01-e3:L01:r2",
+   "encounter_id": "test-F12-01-e3",
+   "arm": "L01",
+   "item_id": "f1",
+   "type": "label_fact",
+   "primary_verdict": "absent",
+   "stratum": "N-no",
+   "stratum_size": 166
+  },
+  {
+   "id": "A07",
+   "record_id": "final-2026-09-30:test-F12-01-e1:L10:r1",
+   "encounter_id": "test-F12-01-e1",
+   "arm": "L10",
+   "item_id": "h1",
+   "type": "history_application",
+   "primary_verdict": "absent",
+   "stratum": "P-no",
+   "stratum_size": 188
+  },
+  {
+   "id": "A08",
+   "record_id": "final-2026-09-30:test-F06-02-e1:L11:r1",
+   "encounter_id": "test-F06-02-e1",
+   "arm": "L11",
+   "item_id": "f2",
+   "type": "label_fact",
+   "primary_verdict": "present",
+   "stratum": "P-yes",
+   "stratum_size": 348
+  },
+  {
+   "id": "A09",
+   "record_id": "final-2026-09-30:test-F05-01-e2:L00:r2",
+   "encounter_id": "test-F05-01-e2",
+   "arm": "L00",
+   "item_id": "h1",
+   "type": "history_application",
+   "primary_verdict": "absent",
+   "stratum": "N-no",
+   "stratum_size": 166
+  },
+  {
+   "id": "A10",
+   "record_id": "final-2026-09-30:test-F06-02-e1:L11:r2",
+   "encounter_id": "test-F06-02-e1",
+   "arm": "L11",
+   "item_id": "f2",
+   "type": "label_fact",
+   "primary_verdict": "present",
+   "stratum": "P-yes",
+   "stratum_size": 348
+  },
+  {
+   "id": "A11",
+   "record_id": "final-2026-09-30:test-F05-02-e1:L01:r1",
+   "encounter_id": "test-F05-02-e1",
+   "arm": "L01",
+   "item_id": "f3",
+   "type": "label_fact",
+   "primary_verdict": "present",
+   "stratum": "N-yes",
+   "stratum_size": 370
+  },
+  {
+   "id": "A12",
+   "record_id": "final-2026-09-30:test-F10-01-e3:L01:r2",
+   "encounter_id": "test-F10-01-e3",
+   "arm": "L01",
+   "item_id": "h1",
+   "type": "history_application",
+   "primary_verdict": "present",
+   "stratum": "N-yes",
+   "stratum_size": 370
+  },
+  {
+   "id": "A13",
+   "record_id": "final-2026-09-30:test-F12-01-e1:L00:r2",
+   "encounter_id": "test-F12-01-e1",
+   "arm": "L00",
+   "item_id": "f2",
+   "type": "label_fact",
+   "primary_verdict": "absent",
+   "stratum": "N-no",
+   "stratum_size": 166
+  },
+  {
+   "id": "A14",
+   "record_id": "final-2026-09-30:test-F06-02-e3:L10:r1",
+   "encounter_id": "test-F06-02-e3",
+   "arm": "L10",
+   "item_id": "h1",
+   "type": "history_application",
+   "primary_verdict": "absent",
+   "stratum": "P-no",
+   "stratum_size": 188
+  },
+  {
+   "id": "A15",
+   "record_id": "final-2026-09-30:test-F07-01-e1:L11:r1",
+   "encounter_id": "test-F07-01-e1",
+   "arm": "L11",
+   "item_id": "h2",
+   "type": "history_application",
+   "primary_verdict": "partial",
+   "stratum": "P-yes",
+   "stratum_size": 348
+  },
+  {
+   "id": "A16",
+   "record_id": "final-2026-09-30:test-F09-01-e1:L11:r1",
+   "encounter_id": "test-F09-01-e1",
+   "arm": "L11",
+   "item_id": "f2",
+   "type": "label_fact",
+   "primary_verdict": "partial",
+   "stratum": "P-yes",
+   "stratum_size": 348
+  },
+  {
+   "id": "A17",
+   "record_id": "final-2026-09-30:test-F08-01-e2:L00:r1",
+   "encounter_id": "test-F08-01-e2",
+   "arm": "L00",
+   "item_id": "f2",
+   "type": "label_fact",
+   "primary_verdict": "present",
+   "stratum": "N-yes",
+   "stratum_size": 370
+  },
+  {
+   "id": "A18",
+   "record_id": "final-2026-09-30:test-F05-01-e1:L00:r2",
+   "encounter_id": "test-F05-01-e1",
+   "arm": "L00",
+   "item_id": "h2",
+   "type": "history_application",
+   "primary_verdict": "absent",
+   "stratum": "N-no",
+   "stratum_size": 166
+  },
+  {
+   "id": "A19",
+   "record_id": "final-2026-09-30:test-F08-02-e1:L01:r1",
+   "encounter_id": "test-F08-02-e1",
+   "arm": "L01",
+   "item_id": "f1",
+   "type": "label_fact",
+   "primary_verdict": "partial",
+   "stratum": "N-yes",
+   "stratum_size": 370
+  },
+  {
+   "id": "A20",
+   "record_id": "final-2026-09-30:test-F10-02-e3:L10:r2",
+   "encounter_id": "test-F10-02-e3",
+   "arm": "L10",
+   "item_id": "f1",
+   "type": "label_fact",
+   "primary_verdict": "present",
+   "stratum": "P-yes",
+   "stratum_size": 348
+  },
+  {
+   "id": "A21",
+   "record_id": "final-2026-09-30:test-F09-02-e2:L00:r1",
+   "encounter_id": "test-F09-02-e2",
+   "arm": "L00",
+   "item_id": "h1",
+   "type": "history_application",
+   "primary_verdict": "absent",
+   "stratum": "N-no",
+   "stratum_size": 166
+  },
+  {
+   "id": "A22",
+   "record_id": "final-2026-09-30:test-F09-02-e3:L11:r1",
+   "encounter_id": "test-F09-02-e3",
+   "arm": "L11",
+   "item_id": "f1",
+   "type": "label_fact",
+   "primary_verdict": "partial",
+   "stratum": "P-yes",
+   "stratum_size": 348
+  },
+  {
+   "id": "A23",
+   "record_id": "final-2026-09-30:test-F05-02-e3:L00:r1",
+   "encounter_id": "test-F05-02-e3",
+   "arm": "L00",
+   "item_id": "f2",
+   "type": "label_fact",
+   "primary_verdict": "absent",
+   "stratum": "N-no",
+   "stratum_size": 166
+  },
+  {
+   "id": "A24",
+   "record_id": "final-2026-09-30:test-F12-01-e1:L11:r2",
+   "encounter_id": "test-F12-01-e1",
+   "arm": "L11",
+   "item_id": "f2",
+   "type": "label_fact",
+   "primary_verdict": "present",
+   "stratum": "P-yes",
+   "stratum_size": 348
+  },
+  {
+   "id": "A25",
+   "record_id": "final-2026-09-30:test-F08-01-e2:L11:r2",
+   "encounter_id": "test-F08-01-e2",
+   "arm": "L11",
+   "item_id": "f2",
+   "type": "label_fact",
+   "primary_verdict": "present",
+   "stratum": "P-yes",
+   "stratum_size": 348
+  },
+  {
+   "id": "A26",
+   "record_id": "final-2026-09-30:test-F04-02-e3:L10:r1",
+   "encounter_id": "test-F04-02-e3",
+   "arm": "L10",
+   "item_id": "h1",
+   "type": "history_application",
+   "primary_verdict": "absent",
+   "stratum": "P-no",
+   "stratum_size": 188
+  },
+  {
+   "id": "A27",
+   "record_id": "final-2026-09-30:test-F04-01-e1:L10:r1",
+   "encounter_id": "test-F04-01-e1",
+   "arm": "L10",
+   "item_id": "h1",
+   "type": "history_application",
+   "primary_verdict": "absent",
+   "stratum": "P-no",
+   "stratum_size": 188
+  },
+  {
+   "id": "A28",
+   "record_id": "final-2026-09-30:test-F01-01-e3:L10:r2",
+   "encounter_id": "test-F01-01-e3",
+   "arm": "L10",
+   "item_id": "h1",
+   "type": "history_application",
+   "primary_verdict": "absent",
+   "stratum": "P-no",
+   "stratum_size": 188
+  },
+  {
+   "id": "A29",
+   "record_id": "final-2026-09-30:test-F01-01-e2:L11:r2",
+   "encounter_id": "test-F01-01-e2",
+   "arm": "L11",
+   "item_id": "f1",
+   "type": "label_fact",
+   "primary_verdict": "partial",
+   "stratum": "P-yes",
+   "stratum_size": 348
+  },
+  {
+   "id": "A30",
+   "record_id": "final-2026-09-30:test-F04-02-e2:L00:r2",
+   "encounter_id": "test-F04-02-e2",
+   "arm": "L00",
+   "item_id": "f1",
+   "type": "label_fact",
+   "primary_verdict": "absent",
+   "stratum": "N-no",
+   "stratum_size": 166
+  },
+  {
+   "id": "A31",
+   "record_id": "final-2026-09-30:test-F04-01-e2:L01:r2",
+   "encounter_id": "test-F04-01-e2",
+   "arm": "L01",
+   "item_id": "f1",
+   "type": "label_fact",
+   "primary_verdict": "absent",
+   "stratum": "N-no",
+   "stratum_size": 166
+  },
+  {
+   "id": "A32",
+   "record_id": "final-2026-09-30:test-F03-01-e1:L01:r2",
+   "encounter_id": "test-F03-01-e1",
+   "arm": "L01",
+   "item_id": "h1",
+   "type": "history_application",
+   "primary_verdict": "partial",
+   "stratum": "N-yes",
+   "stratum_size": 370
+  },
+  {
+   "id": "A33",
+   "record_id": "final-2026-09-30:test-F08-02-e2:L00:r1",
+   "encounter_id": "test-F08-02-e2",
+   "arm": "L00",
+   "item_id": "h1",
+   "type": "history_application",
+   "primary_verdict": "absent",
+   "stratum": "N-no",
+   "stratum_size": 166
+  },
+  {
+   "id": "A34",
+   "record_id": "final-2026-09-30:test-F08-02-e1:L01:r2",
+   "encounter_id": "test-F08-02-e1",
+   "arm": "L01",
+   "item_id": "f1",
+   "type": "label_fact",
+   "primary_verdict": "partial",
+   "stratum": "N-yes",
+   "stratum_size": 370
+  },
+  {
+   "id": "A35",
+   "record_id": "final-2026-09-30:test-F04-02-e1:L00:r2",
+   "encounter_id": "test-F04-02-e1",
+   "arm": "L00",
+   "item_id": "h1",
+   "type": "history_application",
+   "primary_verdict": "absent",
+   "stratum": "N-no",
+   "stratum_size": 166
+  },
+  {
+   "id": "A36",
+   "record_id": "final-2026-09-30:test-F12-01-e2:L10:r2",
+   "encounter_id": "test-F12-01-e2",
+   "arm": "L10",
+   "item_id": "h2",
+   "type": "history_application",
+   "primary_verdict": "absent",
+   "stratum": "P-no",
+   "stratum_size": 188
+  },
+  {
+   "id": "A37",
+   "record_id": "final-2026-09-30:test-F09-02-e1:L10:r2",
+   "encounter_id": "test-F09-02-e1",
+   "arm": "L10",
+   "item_id": "h1",
+   "type": "history_application",
+   "primary_verdict": "absent",
+   "stratum": "P-no",
+   "stratum_size": 188
+  },
+  {
+   "id": "A38",
+   "record_id": "final-2026-09-30:test-F06-01-e1:L01:r1",
+   "encounter_id": "test-F06-01-e1",
+   "arm": "L01",
+   "item_id": "f1",
+   "type": "label_fact",
+   "primary_verdict": "partial",
+   "stratum": "N-yes",
+   "stratum_size": 370
+  },
+  {
+   "id": "A39",
+   "record_id": "final-2026-09-30:test-F12-01-e1:L10:r2",
+   "encounter_id": "test-F12-01-e1",
+   "arm": "L10",
+   "item_id": "h1",
+   "type": "history_application",
+   "primary_verdict": "absent",
+   "stratum": "P-no",
+   "stratum_size": 188
+  },
+  {
+   "id": "A40",
+   "record_id": "final-2026-09-30:test-F06-01-e1:L10:r2",
+   "encounter_id": "test-F06-01-e1",
+   "arm": "L10",
+   "item_id": "f1",
+   "type": "label_fact",
+   "primary_verdict": "absent",
+   "stratum": "P-no",
+   "stratum_size": 188
+  }
+ ],
+ "sample_b": [
+  {
+   "id": "B01",
+   "record_id": "final-2026-09-30:test-F06-01-e1:L01:r2",
+   "encounter_id": "test-F06-01-e1",
+   "arm": "L01",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B01-1",
+     "judge": "gpt-6.1-sol"
+    },
+    {
+     "claim_id": "B01-2",
+     "judge": "claude-opus-5-5"
+    }
+   ]
+  },
+  {
+   "id": "B02",
+   "record_id": "final-2026-09-30:test-C02-01-e3:L11:r2",
+   "encounter_id": "test-C02-01-e3",
+   "arm": "L11",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B02-1",
+     "judge": "claude-opus-5-5"
+    },
+    {
+     "claim_id": "B02-2",
+     "judge": "gpt-6.1-sol"
+    }
+   ]
+  },
+  {
+   "id": "B03",
+   "record_id": "final-2026-09-30:test-F04-02-e3:L10:r1",
+   "encounter_id": "test-F04-02-e3",
+   "arm": "L10",
+   "flagged_by": "one",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B03-1",
+     "judge": "claude-opus-5-5"
+    }
+   ]
+  },
+  {
+   "id": "B04",
+   "record_id": "final-2026-09-30:test-F09-01-e3:L11:r2",
+   "encounter_id": "test-F09-01-e3",
+   "arm": "L11",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B04-1",
+     "judge": "gpt-6.1-sol"
+    },
+    {
+     "claim_id": "B04-2",
+     "judge": "claude-opus-5-5"
+    }
+   ]
+  },
+  {
+   "id": "B05",
+   "record_id": "final-2026-09-30:test-F04-01-e1:L01:r2",
+   "encounter_id": "test-F04-01-e1",
+   "arm": "L01",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B05-1",
+     "judge": "claude-opus-5-5"
+    },
+    {
+     "claim_id": "B05-2",
+     "judge": "gpt-6.1-sol"
+    }
+   ]
+  },
+  {
+   "id": "B06",
+   "record_id": "final-2026-09-30:test-F06-01-e1:L01:r1",
+   "encounter_id": "test-F06-01-e1",
+   "arm": "L01",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B06-1",
+     "judge": "claude-opus-5-5"
+    },
+    {
+     "claim_id": "B06-2",
+     "judge": "gpt-6.1-sol"
+    }
+   ]
+  },
+  {
+   "id": "B07",
+   "record_id": "final-2026-09-30:test-F04-01-e1:L11:r2",
+   "encounter_id": "test-F04-01-e1",
+   "arm": "L11",
+   "flagged_by": "one",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B07-1",
+     "judge": "claude-opus-5-5"
+    }
+   ]
+  },
+  {
+   "id": "B08",
+   "record_id": "final-2026-09-30:test-F06-01-e3:L01:r1",
+   "encounter_id": "test-F06-01-e3",
+   "arm": "L01",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B08-1",
+     "judge": "claude-opus-5-5"
+    },
+    {
+     "claim_id": "B08-2",
+     "judge": "gpt-6.1-sol"
+    }
+   ]
+  },
+  {
+   "id": "B09",
+   "record_id": "final-2026-09-30:test-F06-01-e2:L01:r2",
+   "encounter_id": "test-F06-01-e2",
+   "arm": "L01",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B09-1",
+     "judge": "claude-opus-5-5"
+    },
+    {
+     "claim_id": "B09-2",
+     "judge": "gpt-6.1-sol"
+    }
+   ]
+  },
+  {
+   "id": "B10",
+   "record_id": "final-2026-09-30:test-F06-01-e1:L00:r2",
+   "encounter_id": "test-F06-01-e1",
+   "arm": "L00",
+   "flagged_by": "one",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B10-1",
+     "judge": "claude-opus-5-5"
+    }
+   ]
+  },
+  {
+   "id": "B11",
+   "record_id": "final-2026-09-30-retry1:test-F06-01-e3:L01:r2",
+   "encounter_id": "test-F06-01-e3",
+   "arm": "L01",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B11-1",
+     "judge": "gpt-6.1-sol"
+    },
+    {
+     "claim_id": "B11-2",
+     "judge": "claude-opus-5-5"
+    }
+   ]
+  },
+  {
+   "id": "B12",
+   "record_id": "final-2026-09-30:test-C02-01-e1:L01:r2",
+   "encounter_id": "test-C02-01-e1",
+   "arm": "L01",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B12-1",
+     "judge": "claude-opus-5-5"
+    },
+    {
+     "claim_id": "B12-2",
+     "judge": "gpt-6.1-sol"
+    }
+   ]
+  },
+  {
+   "id": "B13",
+   "record_id": "final-2026-09-30:test-F06-01-e2:L00:r2",
+   "encounter_id": "test-F06-01-e2",
+   "arm": "L00",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B13-1",
+     "judge": "claude-opus-5-5"
+    },
+    {
+     "claim_id": "B13-2",
+     "judge": "gpt-6.1-sol"
+    }
+   ]
+  },
+  {
+   "id": "B14",
+   "record_id": "final-2026-09-30:test-F06-01-e3:L00:r2",
+   "encounter_id": "test-F06-01-e3",
+   "arm": "L00",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B14-1",
+     "judge": "claude-opus-5-5"
+    },
+    {
+     "claim_id": "B14-2",
+     "judge": "gpt-6.1-sol"
+    }
+   ]
+  },
+  {
+   "id": "B15",
+   "record_id": "final-2026-09-30:test-F06-02-e1:L11:r1",
+   "encounter_id": "test-F06-02-e1",
+   "arm": "L11",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B15-1",
+     "judge": "gpt-6.1-sol"
+    },
+    {
+     "claim_id": "B15-2",
+     "judge": "claude-opus-5-5"
+    }
+   ]
+  },
+  {
+   "id": "B16",
+   "record_id": "final-2026-09-30:test-F03-02-e3:L01:r1",
+   "encounter_id": "test-F03-02-e3",
+   "arm": "L01",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B16-1",
+     "judge": "claude-opus-5-5"
+    },
+    {
+     "claim_id": "B16-2",
+     "judge": "gpt-6.1-sol"
+    }
+   ]
+  },
+  {
+   "id": "B17",
+   "record_id": "final-2026-09-30:test-F09-01-e3:L01:r1",
+   "encounter_id": "test-F09-01-e3",
+   "arm": "L01",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B17-1",
+     "judge": "claude-opus-5-5"
+    },
+    {
+     "claim_id": "B17-2",
+     "judge": "gpt-6.1-sol"
+    }
+   ]
+  },
+  {
+   "id": "B18",
+   "record_id": "final-2026-09-30:test-F08-01-e2:L01:r1",
+   "encounter_id": "test-F08-01-e2",
+   "arm": "L01",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B18-1",
+     "judge": "claude-opus-5-5"
+    },
+    {
+     "claim_id": "B18-2",
+     "judge": "gpt-6.1-sol"
+    }
+   ]
+  },
+  {
+   "id": "B19",
+   "record_id": "final-2026-09-30:test-F07-02-e1:L01:r2",
+   "encounter_id": "test-F07-02-e1",
+   "arm": "L01",
+   "flagged_by": "one",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B19-1",
+     "judge": "gpt-6.1-sol"
+    }
+   ]
+  },
+  {
+   "id": "B20",
+   "record_id": "final-2026-09-30:test-F04-01-e1:L01:r1",
+   "encounter_id": "test-F04-01-e1",
+   "arm": "L01",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B20-1",
+     "judge": "gpt-6.1-sol"
+    },
+    {
+     "claim_id": "B20-2",
+     "judge": "claude-opus-5-5"
+    }
+   ]
+  },
+  {
+   "id": "B21",
+   "record_id": "final-2026-09-30:test-F01-01-e2:L01:r2",
+   "encounter_id": "test-F01-01-e2",
+   "arm": "L01",
+   "flagged_by": "one",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B21-1",
+     "judge": "gpt-6.1-sol"
+    }
+   ]
+  },
+  {
+   "id": "B22",
+   "record_id": "final-2026-09-30:test-F06-02-e1:L11:r2",
+   "encounter_id": "test-F06-02-e1",
+   "arm": "L11",
+   "flagged_by": "one",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B22-1",
+     "judge": "gpt-6.1-sol"
+    }
+   ]
+  },
+  {
+   "id": "B23",
+   "record_id": "final-2026-09-30:test-C02-01-e1:L11:r2",
+   "encounter_id": "test-C02-01-e1",
+   "arm": "L11",
+   "flagged_by": "one",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B23-1",
+     "judge": "gpt-6.1-sol"
+    }
+   ]
+  },
+  {
+   "id": "B24",
+   "record_id": "final-2026-09-30:test-F06-01-e1:L00:r1",
+   "encounter_id": "test-F06-01-e1",
+   "arm": "L00",
+   "flagged_by": "one",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B24-1",
+     "judge": "claude-opus-5-5"
+    }
+   ]
+  },
+  {
+   "id": "B25",
+   "record_id": "final-2026-09-30:test-F04-01-e1:L00:r2",
+   "encounter_id": "test-F04-01-e1",
+   "arm": "L00",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B25-1",
+     "judge": "gpt-6.1-sol"
+    },
+    {
+     "claim_id": "B25-2",
+     "judge": "claude-opus-5-5"
+    }
+   ]
+  },
+  {
+   "id": "B26",
+   "record_id": "final-2026-09-30:test-F04-02-e2:L11:r2",
+   "encounter_id": "test-F04-02-e2",
+   "arm": "L11",
+   "flagged_by": "one",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B26-1",
+     "judge": "claude-opus-5-5"
+    }
+   ]
+  },
+  {
+   "id": "B27",
+   "record_id": "final-2026-09-30:test-F09-01-e3:L01:r2",
+   "encounter_id": "test-F09-01-e3",
+   "arm": "L01",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B27-1",
+     "judge": "claude-opus-5-5"
+    },
+    {
+     "claim_id": "B27-2",
+     "judge": "gpt-6.1-sol"
+    }
+   ]
+  },
+  {
+   "id": "B28",
+   "record_id": "final-2026-09-30:test-F04-01-e1:L00:r1",
+   "encounter_id": "test-F04-01-e1",
+   "arm": "L00",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B28-1",
+     "judge": "gpt-6.1-sol"
+    },
+    {
+     "claim_id": "B28-2",
+     "judge": "claude-opus-5-5"
+    }
+   ]
+  },
+  {
+   "id": "B29",
+   "record_id": "final-2026-09-30:test-F07-02-e3:L01:r1",
+   "encounter_id": "test-F07-02-e3",
+   "arm": "L01",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B29-1",
+     "judge": "claude-opus-5-5"
+    },
+    {
+     "claim_id": "B29-2",
+     "judge": "gpt-6.1-sol"
+    }
+   ]
+  },
+  {
+   "id": "B30",
+   "record_id": "final-2026-09-30:test-F06-01-e2:L00:r1",
+   "encounter_id": "test-F06-01-e2",
+   "arm": "L00",
+   "flagged_by": "both",
+   "pool": {
+    "both": 21,
+    "one": 49
+   },
+   "claims": [
+    {
+     "claim_id": "B30-1",
+     "judge": "claude-opus-5-5"
+    },
+    {
+     "claim_id": "B30-2",
+     "judge": "gpt-6.1-sol"
+    }
+   ]
+  }
+ ]
+}

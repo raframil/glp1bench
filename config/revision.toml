@@ -1,0 +1,116 @@
+# Post-freeze revision runs (AD-020; plan entries D10, D11,
+# D14). Read only by `glp1rag run-instruction-arms` and `glp1rag judge-openrouter`. The frozen
+# config/pilot.toml (study_cap_usd = 30) is never edited; paths, prompts and retrieval settings
+# still come from it. Every paid call goes through OpenRouter and is appended to the same ledger,
+# runs/spend_ledger.jsonl. The route is documented in docs/openrouter_route.md.
+
+[budget]
+# Spend stop for the new runs (owner decision AD-020): compared with the whole ledger total.
+study_cap_usd = 40.0
+
+[openrouter]
+base_url = "https://openrouter.ai/api/v1"   # OPENROUTER_BASE_URL overrides it (tests do)
+api_key_env = "OPENROUTER_API_KEY"          # kept in the untracked .env
+timeout_s = 900
+
+# Every profile: the OpenRouter model slug (never a ':batch' slug; batch is a mode), the API shape
+# ("chat" = /chat/completions, "messages" = the Anthropic-shaped /messages), the provider pinned
+# with `only`/`order` and allow_fallbacks = false, and the provider name the response must report.
+# No `models` or `fallbacks` parameter is ever sent: a refusal is a recorded failure.
+# Prices are USD per million tokens at the sync rate; OpenRouter's ':batch' endpoints list half.
+# estimate_ledger_model/command: the ledger rows whose mean tokens per call give the estimate.
+
+[executor]
+# GPT-6 Luna; frozen profile openai-luna (OpenAI Responses API, store=false): effort medium,
+# 32,000 output tokens. Generation is cheap, so it is always synchronous.
+model = "openai/gpt-6-luna"
+api = "chat"
+provider_slug = "openai"
+provider_name = "OpenAI"
+effort = "medium"
+max_tokens = 32000
+batch = false
+price_in_usd_per_mtok = 0.10
+price_out_usd_per_mtok = 0.50
+price_source = "OpenRouter endpoints API, openai/gpt-6-luna tag 'openai', fetched 2026-10-13"
+estimate_ledger_model = "gpt-6-luna"
+estimate_ledger_command = "run-"
+
+[judges.primary]
+# Claude Opus 5.5; frozen judge.JUDGES: effort low (AD-016), max_tokens 16,000. The /messages
+# shape carries the frozen request body unchanged (output_config.effort and output_config.format).
+model = "anthropic/claude-opus-5.5"
+api = "messages"
+provider_slug = "anthropic"
+provider_name = "Anthropic"
+effort = "low"
+max_tokens = 16000
+batch = true
+price_in_usd_per_mtok = 4.0
+price_out_usd_per_mtok = 20.0
+price_source = "OpenRouter endpoints API, anthropic/claude-opus-5.5 tag 'anthropic', fetched 2026-10-13"
+estimate_ledger_model = "claude-opus-5-5"
+estimate_ledger_command = "judge"
+
+[judges.secondary]
+# GPT-6.1 Sol; frozen judge.JUDGES: effort medium, max_tokens 32,000.
+model = "openai/gpt-6.1-sol"
+api = "chat"
+provider_slug = "openai"
+provider_name = "OpenAI"
+effort = "medium"
+max_tokens = 32000
+batch = true
+price_in_usd_per_mtok = 2.0
+price_out_usd_per_mtok = 10.0
+price_source = "OpenRouter endpoints API, openai/gpt-6.1-sol tag 'openai', fetched 2026-10-13"
+estimate_ledger_model = "gpt-6.1-sol"
+estimate_ledger_command = "judge"
+
+# D14 third-family judge: NOT CHOSEN YET (owner). `judge-openrouter --judge third` refuses until
+# this block is filled in and the choice is recorded before any call. It must be a strong
+# generative model from neither Anthropic nor OpenAI, with structured outputs on the pinned
+# provider, that writes quotes (a typed-decision model without quotes does not qualify). Verify
+# its slug, provider tag and prices on https://openrouter.ai/api/v1/models/<slug>/endpoints.
+[judges.third]
+# D14 third-family judge, fixed on 2026-10-13 before any call (owner decision; STATE AD-020).
+# Gemini 3.8 Flash (Google): GPQA Diamond 95.6%, the top of 160 models on openrouter.ai/benchmarks
+# (last run 2026-10-13); released 2026-09-02. Standard tier pinned (not flex or priority).
+# Fallback, pre-specified in plan D14: qwen/qwen3.8-max-0902 (provider alibaba), tried once only
+# if this model fails the calibration gate; both results are reported.
+model = "google/gemini-3.8-flash"
+api = "chat"
+provider_slug = "google-ai-studio"
+provider_name = "Google AI Studio"
+effort = "medium"
+max_tokens = 32000
+batch = false
+price_in_usd_per_mtok = 0.75
+price_out_usd_per_mtok = 3.75
+price_source = "OpenRouter endpoints API, google/gemini-3.8-flash tag 'google-ai-studio', fetched 2026-10-13"
+estimate_ledger_model = "gpt-6.1-sol"   # until the model has its own ledger rows
+estimate_ledger_command = "judge"
+
+# D15 second executor (plan D15; fixed 2026-10-14 before any D15 call, owner choice). Read only by
+# `glp1rag run-second-executor --executor glm`; the [executor] block above (GPT-6 Luna, the D11
+# route) is unchanged. GLM 5.3 Flash (Z.ai), a family other than the generator's and the three
+# judges'. Provider pinned to the developer's own endpoint: the full endpoint slug 'z-ai/fp8'
+# (provider_name "Z.AI", quantization fp8), so `only`/`order` match that one endpoint and no other
+# Z.AI variant (provider-routing docs, "Targeting Specific Provider Endpoints"). That endpoint
+# lists reasoning, reasoning_effort and max_tokens (max_completion_tokens 131,072) but not
+# structured_outputs; generation sends no response_format, so `require_parameters: true` only
+# requires max_tokens and reasoning, which it lists. Effort and max_tokens as the frozen generator.
+# The estimate uses Luna's measured tokens per call (no GLM rows yet).
+[executors.glm]
+model = "z-ai/glm-5.3-flash"
+api = "chat"
+provider_slug = "z-ai/fp8"
+provider_name = "Z.AI"
+effort = "medium"
+max_tokens = 32000
+batch = false
+price_in_usd_per_mtok = 0.15
+price_out_usd_per_mtok = 0.50
+price_source = "OpenRouter endpoints API, z-ai/glm-5.3-flash tag 'z-ai/fp8' (provider Z.AI), fetched 2026-10-14"
+estimate_ledger_model = "gpt-6-luna"
+estimate_ledger_command = "run-"

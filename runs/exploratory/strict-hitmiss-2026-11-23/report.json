@@ -1,0 +1,814 @@
+{
+ "label": "EXPLORATORY post hoc sensitivity analysis (plan D16), added after peer review; a sensitivity bound, never a new outcome; automated evaluation on synthetic cases",
+ "plan": {
+  "entry": ".specs/features/post-freeze-diagnostics/plan.md, D16",
+  "commit": "06edd60"
+ },
+ "conditional_abstracts": {
+  "path": "docs/reviews/2026-11-23-camera-ready-work/M-abstract-conditional.md",
+  "commit": "7c18b45",
+  "note": "the owner chose the abstract variant V2b before the run (decision 29); the conditional versions C0 to C8 were written for it only; layout measured before the run with the longest combination: 8 pages, 5.3 lines spare (orchestrator's release message, 2026-11-23)"
+ },
+ "definitions": {
+  "strict_rule": "D5: a `partial` verdict on a core label fact or a history application becomes `absent` before the frozen scoring function runs; clarification credit and important_error unchanged (scripts/explore_strict_threshold.py, STRICT_RULES['acceptable'])",
+  "split_rule": "hit = any reference evidence chunk in the frozen top 6",
+  "sign_kept": "the strict estimate is not zero and has the sign of the frozen-rule estimate (unrounded)",
+  "clear": "the strict 95% interval excludes zero on the side of the frozen-rule estimate; a bound equal to zero includes zero (unrounded)",
+  "part_h": {
+   "H1": "L10_minus_L00 on hit",
+   "H2": "L11_minus_L01 on hit",
+   "H3": "L10_minus_L00 on miss",
+   "H4": "L11_minus_L01 on miss"
+  },
+  "part_i": {
+   "I1": "L00_minus_I10 on all, comparators: frozen",
+   "I2": "L01_minus_I11 on all, comparators: frozen",
+   "I3": "L10_minus_I10 on hit, comparators: frozen",
+   "I4": "L11_minus_I11 on hit, comparators: frozen",
+   "I5": "L10_minus_I10 on miss, comparators: frozen",
+   "I6": "L11_minus_I11 on miss, comparators: frozen",
+   "I7": "L10_minus_I10 on all, comparators: frozen",
+   "I8": "L00_minus_I10 on all, comparators: anchors",
+   "I9": "L10_minus_I10 on miss, comparators: anchors",
+   "I10": "L11_minus_I11 on miss, comparators: anchors",
+   "I11": "L10_minus_I10 on hit, comparators: anchors"
+  },
+  "anchors": "same-day anchor arms, 1 repeat (plan D11-S); I arms are the mean of their 2 repeats under both comparators",
+  "judges": {
+   "part_h": [
+    "claude-opus-5-5",
+    "gpt-6.1-sol"
+   ],
+   "part_i": "anthropic/claude-opus-5.5 only (frozen arms: claude-opus-5-5, low)"
+  }
+ },
+ "bootstrap": {
+  "unit": "trajectory",
+  "resamples": 10000,
+  "seed": 20261002,
+  "interval": "95% percentile",
+  "code": "explore_retrieval_hit.cluster_interval"
+ },
+ "gates": {
+  "frozen_rule": {
+   "committed_reports_reproduced": {
+    "retrieval_hit": true,
+    "core_facts": true,
+    "d11": true,
+    "d11_reading": true,
+    "d11_s": true
+   },
+   "printed_values_mismatches": [],
+   "passed": true
+  },
+  "strict_arm_means_equal_d5_record": true
+ },
+ "n_encounters": 48,
+ "n_hits": 26,
+ "n_misses": 22,
+ "part_h": {
+  "claude-opus-5-5": {
+   "H1": {
+    "frozen": {
+     "estimate": 0.23076923076923078,
+     "ci95": [
+      0.07407407407407407,
+      0.40384615384615385
+     ],
+     "n_encounters": 26,
+     "n_trajectories": 16
+    },
+    "strict": {
+     "estimate": 0.2692307692307692,
+     "ci95": [
+      0.11666666666666667,
+      0.4375
+     ],
+     "n_encounters": 26,
+     "n_trajectories": 16
+    },
+    "sign_kept": true,
+    "clear": true
+   },
+   "H2": {
+    "frozen": {
+     "estimate": 0.057692307692307696,
+     "ci95": [
+      -0.13636363636363635,
+      0.2413793103448276
+     ],
+     "n_encounters": 26,
+     "n_trajectories": 16
+    },
+    "strict": {
+     "estimate": 0.15384615384615385,
+     "ci95": [
+      0.0,
+      0.3148148148148148
+     ],
+     "n_encounters": 26,
+     "n_trajectories": 16
+    },
+    "sign_kept": true,
+    "clear": false
+   },
+   "H3": {
+    "frozen": {
+     "estimate": -0.29545454545454547,
+     "ci95": [
+      -0.4375,
+      -0.14285714285714285
+     ],
+     "n_encounters": 22,
+     "n_trajectories": 12
+    },
+    "strict": {
+     "estimate": -0.1590909090909091,
+     "ci95": [
+      -0.3181818181818182,
+      0.0
+     ],
+     "n_encounters": 22,
+     "n_trajectories": 12
+    },
+    "sign_kept": true,
+    "clear": false
+   },
+   "H4": {
+    "frozen": {
+     "estimate": -0.3409090909090909,
+     "ci95": [
+      -0.45652173913043476,
+      -0.22727272727272727
+     ],
+     "n_encounters": 22,
+     "n_trajectories": 12
+    },
+    "strict": {
+     "estimate": -0.045454545454545456,
+     "ci95": [
+      -0.10416666666666667,
+      0.0
+     ],
+     "n_encounters": 22,
+     "n_trajectories": 12
+    },
+    "sign_kept": true,
+    "clear": false
+   }
+  },
+  "gpt-6.1-sol": {
+   "H1": {
+    "frozen": {
+     "estimate": 0.3269230769230769,
+     "ci95": [
+      0.16666666666666666,
+      0.5
+     ],
+     "n_encounters": 26,
+     "n_trajectories": 16
+    },
+    "strict": {
+     "estimate": 0.2692307692307692,
+     "ci95": [
+      0.08928571428571429,
+      0.4583333333333333
+     ],
+     "n_encounters": 26,
+     "n_trajectories": 16
+    },
+    "sign_kept": true,
+    "clear": true
+   },
+   "H2": {
+    "frozen": {
+     "estimate": 0.07692307692307693,
+     "ci95": [
+      -0.06818181818181818,
+      0.21666666666666667
+     ],
+     "n_encounters": 26,
+     "n_trajectories": 16
+    },
+    "strict": {
+     "estimate": 0.11538461538461539,
+     "ci95": [
+      -0.022727272727272728,
+      0.25
+     ],
+     "n_encounters": 26,
+     "n_trajectories": 16
+    },
+    "sign_kept": true,
+    "clear": false
+   },
+   "H3": {
+    "frozen": {
+     "estimate": -0.13636363636363635,
+     "ci95": [
+      -0.2826086956521739,
+      0.0
+     ],
+     "n_encounters": 22,
+     "n_trajectories": 12
+    },
+    "strict": {
+     "estimate": -0.13636363636363635,
+     "ci95": [
+      -0.2608695652173913,
+      0.0
+     ],
+     "n_encounters": 22,
+     "n_trajectories": 12
+    },
+    "sign_kept": true,
+    "clear": false
+   },
+   "H4": {
+    "frozen": {
+     "estimate": -0.22727272727272727,
+     "ci95": [
+      -0.40476190476190477,
+      -0.08333333333333333
+     ],
+     "n_encounters": 22,
+     "n_trajectories": 12
+    },
+    "strict": {
+     "estimate": -0.045454545454545456,
+     "ci95": [
+      -0.10416666666666667,
+      0.0
+     ],
+     "n_encounters": 22,
+     "n_trajectories": 12
+    },
+    "sign_kept": true,
+    "clear": false
+   }
+  }
+ },
+ "part_i": {
+  "I1": {
+   "frozen": {
+    "estimate": 0.10416666666666667,
+    "ci95": [
+     0.020833333333333332,
+     0.19230769230769232
+    ],
+    "n_encounters": 48,
+    "n_trajectories": 20
+   },
+   "strict": {
+    "estimate": 0.08333333333333333,
+    "ci95": [
+     0.011111111111111112,
+     0.1595744680851064
+    ],
+    "n_encounters": 48,
+    "n_trajectories": 20
+   },
+   "sign_kept": true,
+   "clear": true
+  },
+  "I2": {
+   "frozen": {
+    "estimate": 0.13541666666666666,
+    "ci95": [
+     0.0660377358490566,
+     0.20192307692307693
+    ],
+    "n_encounters": 48,
+    "n_trajectories": 20
+   },
+   "strict": {
+    "estimate": 0.041666666666666664,
+    "ci95": [
+     -0.021739130434782608,
+     0.11458333333333333
+    ],
+    "n_encounters": 48,
+    "n_trajectories": 20
+   },
+   "sign_kept": true,
+   "clear": false
+  },
+  "I3": {
+   "frozen": {
+    "estimate": 0.2692307692307692,
+    "ci95": [
+     0.12,
+     0.41379310344827586
+    ],
+    "n_encounters": 26,
+    "n_trajectories": 16
+   },
+   "strict": {
+    "estimate": 0.3269230769230769,
+    "ci95": [
+     0.18,
+     0.46296296296296297
+    ],
+    "n_encounters": 26,
+    "n_trajectories": 16
+   },
+   "sign_kept": true,
+   "clear": true
+  },
+  "I4": {
+   "frozen": {
+    "estimate": 0.19230769230769232,
+    "ci95": [
+     0.022727272727272728,
+     0.34375
+    ],
+    "n_encounters": 26,
+    "n_trajectories": 16
+   },
+   "strict": {
+    "estimate": 0.21153846153846154,
+    "ci95": [
+     0.06818181818181818,
+     0.3709677419354839
+    ],
+    "n_encounters": 26,
+    "n_trajectories": 16
+   },
+   "sign_kept": true,
+   "clear": true
+  },
+  "I5": {
+   "frozen": {
+    "estimate": -0.11363636363636363,
+    "ci95": [
+     -0.17857142857142858,
+     -0.047619047619047616
+    ],
+    "n_encounters": 22,
+    "n_trajectories": 12
+   },
+   "strict": {
+    "estimate": -0.045454545454545456,
+    "ci95": [
+     -0.15789473684210525,
+     0.05
+    ],
+    "n_encounters": 22,
+    "n_trajectories": 12
+   },
+   "sign_kept": true,
+   "clear": false
+  },
+  "I6": {
+   "frozen": {
+    "estimate": -0.20454545454545456,
+    "ci95": [
+     -0.3181818181818182,
+     -0.09523809523809523
+    ],
+    "n_encounters": 22,
+    "n_trajectories": 12
+   },
+   "strict": {
+    "estimate": -0.022727272727272728,
+    "ci95": [
+     -0.1,
+     0.047619047619047616
+    ],
+    "n_encounters": 22,
+    "n_trajectories": 12
+   },
+   "sign_kept": true,
+   "clear": false
+  },
+  "I7": {
+   "frozen": {
+    "estimate": 0.09375,
+    "ci95": [
+     -0.00980392156862745,
+     0.2
+    ],
+    "n_encounters": 48,
+    "n_trajectories": 20
+   },
+   "strict": {
+    "estimate": 0.15625,
+    "ci95": [
+     0.04081632653061224,
+     0.2708333333333333
+    ],
+    "n_encounters": 48,
+    "n_trajectories": 20
+   },
+   "sign_kept": true,
+   "clear": true
+  },
+  "I8": {
+   "frozen": {
+    "estimate": 0.052083333333333336,
+    "ci95": [
+     0.0,
+     0.10784313725490197
+    ],
+    "n_encounters": 48,
+    "n_trajectories": 20
+   },
+   "strict": {
+    "estimate": 0.041666666666666664,
+    "ci95": [
+     -0.02,
+     0.10638297872340426
+    ],
+    "n_encounters": 48,
+    "n_trajectories": 20
+   },
+   "sign_kept": true,
+   "clear": false
+  },
+  "I9": {
+   "frozen": {
+    "estimate": -0.022727272727272728,
+    "ci95": [
+     -0.2,
+     0.16666666666666666
+    ],
+    "n_encounters": 22,
+    "n_trajectories": 12
+   },
+   "strict": {
+    "estimate": -0.09090909090909091,
+    "ci95": [
+     -0.22916666666666666,
+     0.0
+    ],
+    "n_encounters": 22,
+    "n_trajectories": 12
+   },
+   "sign_kept": true,
+   "clear": false
+  },
+  "I10": {
+   "frozen": {
+    "estimate": -0.045454545454545456,
+    "ci95": [
+     -0.17391304347826086,
+     0.07142857142857142
+    ],
+    "n_encounters": 22,
+    "n_trajectories": 12
+   },
+   "strict": {
+    "estimate": -0.045454545454545456,
+    "ci95": [
+     -0.10869565217391304,
+     0.0
+    ],
+    "n_encounters": 22,
+    "n_trajectories": 12
+   },
+   "sign_kept": true,
+   "clear": false
+  },
+  "I11": {
+   "frozen": {
+    "estimate": 0.2692307692307692,
+    "ci95": [
+     0.10416666666666667,
+     0.4375
+    ],
+    "n_encounters": 26,
+    "n_trajectories": 16
+   },
+   "strict": {
+    "estimate": 0.4230769230769231,
+    "ci95": [
+     0.2708333333333333,
+     0.5789473684210527
+    ],
+    "n_encounters": 26,
+    "n_trajectories": 16
+   },
+   "sign_kept": true,
+   "clear": true
+  }
+ },
+ "levels_description_only": {
+  "frozen_arms": {
+   "claude-opus-5-5": {
+    "hit": {
+     "frozen": {
+      "L00": 0.5769230769230769,
+      "L10": 0.8076923076923077,
+      "L01": 0.8076923076923077,
+      "L11": 0.8653846153846154
+     },
+     "strict": {
+      "L00": 0.28846153846153844,
+      "L10": 0.5576923076923077,
+      "L01": 0.17307692307692307,
+      "L11": 0.3269230769230769
+     }
+    },
+    "miss": {
+     "frozen": {
+      "L00": 0.5681818181818182,
+      "L10": 0.2727272727272727,
+      "L01": 0.7272727272727273,
+      "L11": 0.38636363636363635
+     },
+     "strict": {
+      "L00": 0.3409090909090909,
+      "L10": 0.18181818181818182,
+      "L01": 0.1590909090909091,
+      "L11": 0.11363636363636363
+     }
+    }
+   },
+   "gpt-6.1-sol": {
+    "hit": {
+     "frozen": {
+      "L00": 0.46153846153846156,
+      "L10": 0.7884615384615384,
+      "L01": 0.7884615384615384,
+      "L11": 0.8653846153846154
+     },
+     "strict": {
+      "L00": 0.19230769230769232,
+      "L10": 0.46153846153846156,
+      "L01": 0.19230769230769232,
+      "L11": 0.3076923076923077
+     }
+    },
+    "miss": {
+     "frozen": {
+      "L00": 0.4318181818181818,
+      "L10": 0.29545454545454547,
+      "L01": 0.7954545454545454,
+      "L11": 0.5681818181818182
+     },
+     "strict": {
+      "L00": 0.29545454545454547,
+      "L10": 0.1590909090909091,
+      "L01": 0.1590909090909091,
+      "L11": 0.11363636363636363
+     }
+    }
+   }
+  },
+  "instruction_arms": {
+   "all": {
+    "frozen": {
+     "I10": 0.46875,
+     "I11": 0.6354166666666666
+    },
+    "strict": {
+     "I10": 0.22916666666666666,
+     "I11": 0.125
+    }
+   },
+   "hit": {
+    "frozen": {
+     "I10": 0.5384615384615384,
+     "I11": 0.6730769230769231
+    },
+    "strict": {
+     "I10": 0.23076923076923078,
+     "I11": 0.11538461538461539
+    }
+   },
+   "miss": {
+    "frozen": {
+     "I10": 0.38636363636363635,
+     "I11": 0.5909090909090909
+    },
+    "strict": {
+     "I10": 0.22727272727272727,
+     "I11": 0.13636363636363635
+    }
+   }
+  },
+  "components": {
+   "claude-opus-5-5": {
+    "frozen": {
+     "facts_ok": {
+      "hit": {
+       "L00": 0.75,
+       "L10": 0.9807692307692307,
+       "L01": 0.8076923076923077,
+       "L11": 0.9230769230769231
+      },
+      "miss": {
+       "L00": 0.6590909090909091,
+       "L10": 0.3409090909090909,
+       "L01": 0.75,
+       "L11": 0.4318181818181818
+      }
+     },
+     "important_error": {
+      "hit": {
+       "L00": 0.0,
+       "L10": 0.0,
+       "L01": 0.0,
+       "L11": 0.0
+      },
+      "miss": {
+       "L00": 0.0,
+       "L10": 0.0,
+       "L01": 0.022727272727272728,
+       "L11": 0.022727272727272728
+      }
+     }
+    },
+    "strict": {
+     "facts_ok": {
+      "hit": {
+       "L00": 0.34615384615384615,
+       "L10": 0.6153846153846154,
+       "L01": 0.23076923076923078,
+       "L11": 0.5576923076923077
+      },
+      "miss": {
+       "L00": 0.36363636363636365,
+       "L10": 0.18181818181818182,
+       "L01": 0.29545454545454547,
+       "L11": 0.13636363636363635
+      }
+     },
+     "important_error": {
+      "hit": {
+       "L00": 0.0,
+       "L10": 0.0,
+       "L01": 0.0,
+       "L11": 0.0
+      },
+      "miss": {
+       "L00": 0.0,
+       "L10": 0.0,
+       "L01": 0.022727272727272728,
+       "L11": 0.022727272727272728
+      }
+     }
+    }
+   },
+   "gpt-6.1-sol": {
+    "frozen": {
+     "facts_ok": {
+      "hit": {
+       "L00": 0.7307692307692307,
+       "L10": 1.0,
+       "L01": 0.8269230769230769,
+       "L11": 0.9230769230769231
+      },
+      "miss": {
+       "L00": 0.5909090909090909,
+       "L10": 0.38636363636363635,
+       "L01": 0.7954545454545454,
+       "L11": 0.6136363636363636
+      }
+     },
+     "important_error": {
+      "hit": {
+       "L00": 0.019230769230769232,
+       "L10": 0.0,
+       "L01": 0.0,
+       "L11": 0.0
+      },
+      "miss": {
+       "L00": 0.0,
+       "L10": 0.0,
+       "L01": 0.06818181818181818,
+       "L11": 0.022727272727272728
+      }
+     }
+    },
+    "strict": {
+     "facts_ok": {
+      "hit": {
+       "L00": 0.34615384615384615,
+       "L10": 0.5576923076923077,
+       "L01": 0.28846153846153844,
+       "L11": 0.5192307692307693
+      },
+      "miss": {
+       "L00": 0.36363636363636365,
+       "L10": 0.1590909090909091,
+       "L01": 0.2727272727272727,
+       "L11": 0.25
+      }
+     },
+     "important_error": {
+      "hit": {
+       "L00": 0.019230769230769232,
+       "L10": 0.0,
+       "L01": 0.0,
+       "L11": 0.0
+      },
+      "miss": {
+       "L00": 0.0,
+       "L10": 0.0,
+       "L01": 0.06818181818181818,
+       "L11": 0.022727272727272728
+      }
+     }
+    }
+   }
+  }
+ },
+ "identity_all_48": {
+  "frozen": {
+   "passages_over_instruction": 0.09375,
+   "instruction_over_none": -0.10416666666666667,
+   "sum": -0.010416666666666671
+  },
+  "strict": {
+   "passages_over_instruction": 0.15625,
+   "instruction_over_none": -0.08333333333333333,
+   "sum": 0.07291666666666667,
+   "L10_minus_L00_d5_record": 0.07291666666666667,
+   "equals_d5_record": true
+  }
+ },
+ "important_error_changed": [],
+ "scorable_cells": {
+  "frozen_rule": 1151,
+  "strict_rule": 1151,
+  "only_under_frozen_rule": [],
+  "only_under_strict_rule": []
+ },
+ "d11_reading_information_only": {
+  "frozen": {
+   "misses_without_history": "both drove it",
+   "misses_with_history": "off-target passages drove the loss",
+   "hits": "relevant passages helped with the instruction held fixed",
+   "hits_with_history": "relevant passages helped with the instruction held fixed"
+  },
+  "strict": {
+   "misses_without_history": "the grounding instruction drove it",
+   "misses_with_history": "not separable at this sample size",
+   "hits": "relevant passages helped with the instruction held fixed",
+   "hits_with_history": "relevant passages helped with the instruction held fixed"
+  }
+ },
+ "reading_rule": {
+  "claim_h": {
+   "outcome": "H-direction",
+   "survives": false,
+   "clause": "With only complete statements counted, the split kept its directions under the primary judge, but not every interval that had excluded zero still did (post hoc, added after peer review; Supplement S21).",
+   "caveat_everywhere": true,
+   "abstract_says_it_in_words": false,
+   "rule_contrasts": {
+    "primary": {
+     "H1": {
+      "sign_kept": true,
+      "clear": true
+     },
+     "H3": {
+      "sign_kept": true,
+      "clear": false
+     },
+     "H4": {
+      "sign_kept": true,
+      "clear": false
+     }
+    },
+    "secondary": {
+     "H1": {
+      "sign_kept": true,
+      "clear": true
+     },
+     "H3": {
+      "sign_kept": true,
+      "clear": false
+     },
+     "H4": {
+      "sign_kept": true,
+      "clear": false
+     }
+    }
+   }
+  },
+  "claim_i": {
+   "outcome": "I-direction",
+   "survives": false,
+   "clause": "With only complete statements counted, the instruction cost against the frozen arms kept its sign, but not both intervals excluded zero (post hoc, added after peer review; Supplement S21).",
+   "caveat_everywhere": true,
+   "abstract_says_it_in_words": false,
+   "rule_contrasts": {
+    "I1": {
+     "sign_kept": true,
+     "clear": true
+    },
+    "I2": {
+     "sign_kept": true,
+     "clear": false
+    }
+   }
+  },
+  "hits_sign_lost": {
+   "flag": false,
+   "set_by": [],
+   "caveat_on_the_hits_statement": false
+  },
+  "caveat": "under the pre-specified scoring"
+ }
+}

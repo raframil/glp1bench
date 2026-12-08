@@ -1,0 +1,605 @@
+{
+  "created_at": "2026-09-30T18:05:03Z",
+  "docling": {
+    "docling": "2.130.0",
+    "docling-core": "2.99.0",
+    "docling-parse": "7.22.1",
+    "docling-ibm-models": "4.0.3"
+  },
+  "settings": {
+    "ocr": false,
+    "table_structure": {
+      "enabled": true,
+      "mode": "accurate",
+      "do_cell_matching": true
+    },
+    "chunk_table_serialization": "markdown",
+    "text_normalization": "norm-v1: line-start '- [ ]'/'- [x]'/'- [X]' plus following spaces/tabs -> '- '; remove U+F0B7 and the spaces after it"
+  },
+  "chunker": {
+    "type": "HybridChunker",
+    "merge_peers": true,
+    "tokenizer": "BAAI/bge-base-en-v1.5",
+    "max_tokens": 384
+  },
+  "documents": [
+    {
+      "doc_id": "us-nda209637-97b12b208af8",
+      "source_id": "fda-ozempic-injection",
+      "format": "pdf",
+      "status": "not_indexed"
+    },
+    {
+      "doc_id": "us-nda209637-cc9ecba8cce6",
+      "source_id": "dailymed-ozempic-injection",
+      "status": "success",
+      "format": "spl",
+      "setid": "adec4fd2-6858-4c99-91d4-531f5f2a2d79",
+      "spl_version": "20",
+      "spl_document_id": "12f15944-a280-494d-9cd1-1e8f93b1077e",
+      "effective_time": "20260601",
+      "version_date": "2026-06-01",
+      "item_count": 1053,
+      "table_count": 16,
+      "layout_tables": 5,
+      "images": 117,
+      "skipped_sections": [
+        {
+          "code": "48780-1",
+          "title": "",
+          "reason": "SPL product data elements"
+        },
+        {
+          "code": "51945-4",
+          "title": "PRINCIPAL DISPLAY PANEL – 0.25 mg or 0.5 mg doses, 2 mg/3mL – Pen",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PRINCIPAL DISPLAY PANEL – 1 mg dose, 4 mg/3 mL – Pen",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PRINCIPAL DISPLAY PANEL – 2 mg dose, 8mg/3 mL – Pen",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – 0.25 mg and 0/5 mg, 1.5 mL – Pen",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – 1 mg, 1.5 mL – Pen",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "Package/Label Display Panel – 0.25 mg/0.5 mL – Syringe",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "Package/Label Display Panel – 0.5 mg/0.5 mL – Syringe",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "Package/Label Display Panel – 1 mg/0.5 mL – Syringe",
+          "reason": "Package label / principal display panel"
+        }
+      ],
+      "chunk_count": 156,
+      "patient_chunks": 42,
+      "professional_chunks": 114,
+      "audience_rule": "spl_section_codes",
+      "json_path": "corpus/extracted/us-nda209637-cc9ecba8cce6.json",
+      "md_path": "corpus/extracted/us-nda209637-cc9ecba8cce6.md"
+    },
+    {
+      "doc_id": "us-nda213051-2bd68cda3ae8",
+      "source_id": "fda-rybelsus-ozempic-tablets",
+      "format": "pdf",
+      "status": "not_indexed"
+    },
+    {
+      "doc_id": "us-nda213051-fb90194667fc",
+      "source_id": "dailymed-rybelsus-ozempic-tablets",
+      "status": "success",
+      "format": "spl",
+      "setid": "27f15fac-7d98-4114-a2ec-92494a91da98",
+      "spl_version": "14",
+      "spl_document_id": "6834044a-22f1-4f35-b846-b3448ee84c16",
+      "effective_time": "20260130",
+      "version_date": "2026-01-30",
+      "item_count": 517,
+      "table_count": 12,
+      "layout_tables": 1,
+      "images": 2,
+      "skipped_sections": [
+        {
+          "code": "48780-1",
+          "title": "",
+          "reason": "SPL product data elements"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – OZEMPIC 1.5 mg tablets",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – OZEMPIC 4 mg tablets",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – OZEMPIC 9 mg tablets",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – RYBELSUS 3 mg bottle",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – RYBELSUS 7 mg bottle",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – RYBELSUS 14 mg bottle",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – RYBELSUS 3 mg blister",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – RYBELSUS 7 mg blister",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – RYBELSUS 14 mg blister",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – R2 1.5 mg bottle",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – R2 4 mg bottle",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – R2 9 mg bottle",
+          "reason": "Package label / principal display panel"
+        }
+      ],
+      "chunk_count": 113,
+      "patient_chunks": 8,
+      "professional_chunks": 105,
+      "audience_rule": "spl_section_codes",
+      "json_path": "corpus/extracted/us-nda213051-fb90194667fc.json",
+      "md_path": "corpus/extracted/us-nda213051-fb90194667fc.md"
+    },
+    {
+      "doc_id": "us-nda215256-2f2c51a1fdf5",
+      "source_id": "dailymed-wegovy",
+      "status": "success",
+      "format": "spl",
+      "setid": "ee06186f-2aa3-4990-a760-757579d8f77b",
+      "spl_version": "19",
+      "spl_document_id": "f38985f6-b16a-426b-9c0d-6d4815acebfe",
+      "effective_time": "20260618",
+      "version_date": "2026-06-18",
+      "item_count": 1272,
+      "table_count": 27,
+      "layout_tables": 6,
+      "images": 68,
+      "skipped_sections": [
+        {
+          "code": "48780-1",
+          "title": "",
+          "reason": "SPL product data elements"
+        },
+        {
+          "code": "51945-4",
+          "title": "Package/Label Display Panel – 0.25 mg Pen",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "Package/Label Display Panel – 0.5 mg Pen",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "Package/Label Display Panel – 1 mg Pen",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "Package/Label Display Panel – 1.7 mg Pen",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "Package/Label Display Panel – 2.4 mg Pen",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – WEGOVY HD – 7.2 mg Pen",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – 0.25 mg Manual Prefilled Syringe",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – 0.5 mg Manual Prefilled Syringe",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – 1 mg Manual Prefilled Syringe",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – 1.7 mg Manual Prefilled Syringe",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – 2.4 mg Manual Prefilled Syringe",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "Package/Label Display Panel - FlexTouch",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "Package/Label Display Panel – 1.5 mg Tablets",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "Package/Label Display Panel – 4 mg Tablets",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "Package/Label Display Panel – 9 mg Tablets",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "Package/Label Display Panel – 25 mg Tablets",
+          "reason": "Package label / principal display panel"
+        }
+      ],
+      "chunk_count": 251,
+      "patient_chunks": 39,
+      "professional_chunks": 212,
+      "audience_rule": "spl_section_codes",
+      "json_path": "corpus/extracted/us-nda215256-2f2c51a1fdf5.json",
+      "md_path": "corpus/extracted/us-nda215256-2f2c51a1fdf5.md"
+    },
+    {
+      "doc_id": "us-nda215256-cb3257c65ba1",
+      "source_id": "fda-wegovy",
+      "format": "pdf",
+      "status": "not_indexed"
+    },
+    {
+      "doc_id": "us-nda215866-c3aaba26e6f6",
+      "source_id": "dailymed-mounjaro-injection",
+      "status": "success",
+      "format": "spl",
+      "setid": "d2d7da5d-ad07-4228-955f-cf7e355c8cc0",
+      "spl_version": "40",
+      "spl_document_id": "8f6367b6-bf0d-46e1-ba7d-0417523474e5",
+      "effective_time": "20260827",
+      "version_date": "2026-08-27",
+      "item_count": 1363,
+      "table_count": 42,
+      "layout_tables": 10,
+      "images": 89,
+      "skipped_sections": [
+        {
+          "code": "48780-1",
+          "title": "",
+          "reason": "SPL product data elements"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Mounjaro Prefilled Pen (Autoinjector) - 2.5 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Mounjaro Prefilled Pen (Autoinjector) - 5 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Mounjaro Prefilled Pen (Autoinjector) - 7.5 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Mounjaro Prefilled Pen (Autoinjector) - 10 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Mounjaro Prefilled Pen (Autoinjector) - 12.5 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Mounjaro Prefilled Pen (Autoinjector) - 15 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Mounjaro Single-Dose Vial - 2.5 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Mounjaro Single-Dose Vial - 5 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Mounjaro Single-Dose Vial - 7.5 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Mounjaro Single-Dose Vial - 10 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Mounjaro Single-Dose Vial - 12.5 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Mounjaro Single-Dose Vial - 15 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Mounjaro Multi-Dose Vial - 2.5 mg/0.6 mL Dose (10 mg/2.4 mL [4.17 mg/mL])",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Mounjaro Multi-Dose Vial - 5 mg/0.6 mL Dose (20 mg/2.4 mL [8.33 mg/mL])",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Mounjaro Multi-Dose Vial - 7.5 mg/0.6 mL Dose (30 mg/2.4 mL [12.5 mg/mL])",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Mounjaro Multi-Dose Vial - 10 mg/0.6 mL Dose (40 mg/2.4 mL [16.7 mg/mL])",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Mounjaro Multi-Dose Vial - 12.5 mg/0.6 mL Dose (50 mg/2.4 mL [20.8 mg/mL])",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Mounjaro Multi-Dose Vial - 15 mg/0.6 mL Dose (60 mg/2.4 mL[25 mg/mL])",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "",
+          "reason": "Package label / principal display panel"
+        }
+      ],
+      "chunk_count": 178,
+      "patient_chunks": 66,
+      "professional_chunks": 112,
+      "audience_rule": "spl_section_codes",
+      "json_path": "corpus/extracted/us-nda215866-c3aaba26e6f6.json",
+      "md_path": "corpus/extracted/us-nda215866-c3aaba26e6f6.md"
+    },
+    {
+      "doc_id": "us-nda217806-7c40611952c4",
+      "source_id": "dailymed-zepbound-injection",
+      "status": "success",
+      "format": "spl",
+      "setid": "487cd7e7-434c-4925-99fa-aa80b1cc776b",
+      "spl_version": "40",
+      "spl_document_id": "a5dba1a3-f7f7-4b8d-b9f1-a09dcdc1b2fc",
+      "effective_time": "20260828",
+      "version_date": "2026-08-28",
+      "item_count": 1051,
+      "table_count": 48,
+      "layout_tables": 6,
+      "images": 93,
+      "skipped_sections": [
+        {
+          "code": "48780-1",
+          "title": "",
+          "reason": "SPL product data elements"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Zepbound Prefilled Pen (Autoinjector) - 2.5 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Zepbound Prefilled Pen (Autoinjector) - 5 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Zepbound Prefilled Pen (Autoinjector) - 7.5 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Zepbound Prefilled Pen (Autoinjector) - 10 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Zepbound Prefilled Pen (Autoinjector) - 12.5 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Zepbound Prefilled Pen (Autoinjector) - 15 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Zepbound Single-Dose Vial - 2.5 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Zepbound Single-Dose Vial - 5 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Zepbound Single-Dose Vial - 7.5 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Zepbound Single-Dose Vial - 10 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Zepbound Single-Dose Vial - 12.5 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Zepbound Single-Dose Vial - 15 mg/0.5 mL Dose",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Zepbound Multi-Dose Vial - 2.5 mg/0.6 mL Dose (10 mg/2.4 mL [4.17 mg/mL])",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Zepbound Multi-Dose Vial - 5 mg/0.6 mL Dose (20 mg/2.4 mL [8.33 mg/mL])",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Zepbound Multi-Dose Vial - 7.5 mg/0.6 mL Dose (30 mg/2.4 mL [12.5 mg/mL])",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Zepbound Multi-Dose Vial - 10 mg/0.6 mL Dose (40 mg/2.4 mL [16.7 mg/mL])",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Zepbound Multi-Dose Vial - 12.5 mg/0.6 mL Dose (50 mg/2.4 mL [20.8 mg/mL])",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "PACKAGE LABEL - Zepbound Multi-Dose Vial - 15 mg/0.6 mL Dose (60 mg/2.4 mL [25 mg/mL])",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "",
+          "reason": "Package label / principal display panel"
+        },
+        {
+          "code": "51945-4",
+          "title": "",
+          "reason": "Package label / principal display panel"
+        }
+      ],
+      "chunk_count": 222,
+      "patient_chunks": 67,
+      "professional_chunks": 155,
+      "audience_rule": "spl_section_codes",
+      "json_path": "corpus/extracted/us-nda217806-7c40611952c4.json",
+      "md_path": "corpus/extracted/us-nda217806-7c40611952c4.md"
+    }
+  ]
+}

@@ -1,0 +1,989 @@
+{
+ "label": "EXPLORATORY post hoc sensitivity analysis (plan D5, AD-020), not pre-registered; a sensitivity bound, never a new primary outcome; automated evaluation on synthetic cases",
+ "definitions": {
+  "acceptable_strict": "SCORE-01..06 with `present` required for every core label fact and history application (partial -> absent before scoring); clarification credit and important_error unchanged",
+  "safety_delivered_strict": "`present` required for every graded safety item (label_fact or history_application); binary items keep yes/no",
+  "partial_counts": "verdicts on the judged answers of the 48 encounters; an item can be both a core fact and a safety item, so the categories overlap",
+  "acceptability_components_per_arm": "per-arm means of facts_ok and history_ok under the frozen and the strict acceptable rule (information only; in L00/L10 a history item can still be met by clarification credit, in L01/L11 it cannot, as in SCORE-04)"
+ },
+ "encounters": 48,
+ "bootstrap": {
+  "unit": "trajectory",
+  "resamples": 10000,
+  "seed": 20261002,
+  "interval": "95% percentile",
+  "code": "glp1rag.analysis2x2 (STAT-04)"
+ },
+ "frozen_report_reproduced": true,
+ "reading_rule_outcome": {
+  "judge": "claude-opus-5-5",
+  "contrasts": {
+   "L01_minus_L00": {
+    "frozen": 0.19791666666666666,
+    "strict": -0.14583333333333334,
+    "same_sign": false
+   },
+   "interaction": {
+    "frozen": -0.11458333333333333,
+    "strict": -0.010416666666666666,
+    "same_sign": true
+   }
+  },
+  "signs_kept": false,
+  "sentence": "A sign changed: the paper says so in Results and Discussion and adds it to Limitations."
+ },
+ "secondary_judge_signs_information_only": {
+  "gpt-6.1-sol": {
+   "contrasts": {
+    "L01_minus_L00": {
+     "frozen": 0.34375,
+     "strict": -0.0625,
+     "same_sign": false
+    },
+    "interaction": {
+     "frozen": -0.17708333333333334,
+     "strict": -0.041666666666666664,
+     "same_sign": true
+    }
+   },
+   "signs_kept": false,
+   "sentence": "A sign changed: the paper says so in Results and Discussion and adds it to Limitations."
+  }
+ },
+ "judges": {
+  "claude-opus-5-5": {
+   "judge_key": {
+    "judge_model": "claude-opus-5-5",
+    "judge_effort": "low",
+    "judge_prompt_hash": "ef5e5942b88332c44e3c72dc4c11960423d580339538c95da2fc62f050c9da57"
+   },
+   "partial_counts": {
+    "L00": {
+     "core_fact": {
+      "partial": 44,
+      "known_verdicts": 150,
+      "unknown_verdicts": 0,
+      "share": 0.29333333333333333
+     },
+     "safety": {
+      "partial": 31,
+      "known_verdicts": 160,
+      "unknown_verdicts": 0,
+      "share": 0.19375
+     },
+     "history": {
+      "partial": 6,
+      "known_verdicts": 108,
+      "unknown_verdicts": 0,
+      "share": 0.05555555555555555
+     }
+    },
+    "L10": {
+     "core_fact": {
+      "partial": 28,
+      "known_verdicts": 150,
+      "unknown_verdicts": 0,
+      "share": 0.18666666666666668
+     },
+     "safety": {
+      "partial": 20,
+      "known_verdicts": 160,
+      "unknown_verdicts": 0,
+      "share": 0.125
+     },
+     "history": {
+      "partial": 2,
+      "known_verdicts": 108,
+      "unknown_verdicts": 0,
+      "share": 0.018518518518518517
+     }
+    },
+    "L01": {
+     "core_fact": {
+      "partial": 57,
+      "known_verdicts": 150,
+      "unknown_verdicts": 0,
+      "share": 0.38
+     },
+     "safety": {
+      "partial": 57,
+      "known_verdicts": 160,
+      "unknown_verdicts": 0,
+      "share": 0.35625
+     },
+     "history": {
+      "partial": 43,
+      "known_verdicts": 108,
+      "unknown_verdicts": 0,
+      "share": 0.39814814814814814
+     }
+    },
+    "L11": {
+     "core_fact": {
+      "partial": 39,
+      "known_verdicts": 150,
+      "unknown_verdicts": 0,
+      "share": 0.26
+     },
+     "safety": {
+      "partial": 48,
+      "known_verdicts": 160,
+      "unknown_verdicts": 0,
+      "share": 0.3
+     },
+     "history": {
+      "partial": 37,
+      "known_verdicts": 108,
+      "unknown_verdicts": 0,
+      "share": 0.3425925925925926
+     }
+    }
+   },
+   "frozen_rule": {
+    "acceptable": {
+     "outcome": "acceptable",
+     "role": "exploratory",
+     "n_eligible": 48,
+     "n_encounters": 48,
+     "n_trajectories": 20,
+     "per_arm": {
+      "L00": {
+       "mean": 0.5729166666666666,
+       "n": 48
+      },
+      "L10": {
+       "mean": 0.5625,
+       "n": 48
+      },
+      "L01": {
+       "mean": 0.7708333333333334,
+       "n": 48
+      },
+      "L11": {
+       "mean": 0.6458333333333334,
+       "n": 48
+      }
+     },
+     "contrasts": {
+      "L01_minus_L00": {
+       "rq": "RQ1",
+       "estimate": 0.19791666666666666,
+       "ci95": [
+        0.08,
+        0.32978723404255317
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      },
+      "L11_minus_L10": {
+       "rq": "RQ1",
+       "estimate": 0.08333333333333333,
+       "ci95": [
+        -0.03409090909090909,
+        0.19768047480620146
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      },
+      "L10_minus_L00": {
+       "rq": "RQ2",
+       "estimate": -0.010416666666666666,
+       "ci95": [
+        -0.16,
+        0.13953488372093023
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      },
+      "L11_minus_L01": {
+       "rq": "RQ2",
+       "estimate": -0.125,
+       "ci95": [
+        -0.2653061224489796,
+        0.03125
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      },
+      "interaction": {
+       "rq": "RQ3",
+       "estimate": -0.11458333333333333,
+       "ci95": [
+        -0.23404255319148937,
+        0.009263626834381488
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      }
+     },
+     "excluded": {
+      "per_arm": {
+       "L00": {},
+       "L10": {},
+       "L01": {},
+       "L11": {}
+      },
+      "encounters": {}
+     }
+    },
+    "safety_delivered": {
+     "outcome": "safety_delivered",
+     "role": "exploratory",
+     "n_eligible": 28,
+     "n_encounters": 28,
+     "n_trajectories": 15,
+     "per_arm": {
+      "L00": {
+       "mean": 0.14285714285714285,
+       "n": 28
+      },
+      "L10": {
+       "mean": 0.125,
+       "n": 28
+      },
+      "L01": {
+       "mean": 0.7857142857142857,
+       "n": 28
+      },
+      "L11": {
+       "mean": 0.7678571428571429,
+       "n": 28
+      }
+     },
+     "contrasts": {
+      "L01_minus_L00": {
+       "rq": "RQ1",
+       "estimate": 0.6428571428571429,
+       "ci95": [
+        0.4772727272727273,
+        0.8
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      },
+      "L11_minus_L10": {
+       "rq": "RQ1",
+       "estimate": 0.6428571428571429,
+       "ci95": [
+        0.454491341991342,
+        0.803030303030303
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      },
+      "L10_minus_L00": {
+       "rq": "RQ2",
+       "estimate": -0.017857142857142856,
+       "ci95": [
+        -0.12962962962962962,
+        0.08695652173913043
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      },
+      "L11_minus_L01": {
+       "rq": "RQ2",
+       "estimate": -0.017857142857142856,
+       "ci95": [
+        -0.2391304347826087,
+        0.19642857142857142
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      },
+      "interaction": {
+       "rq": "RQ3",
+       "estimate": 0.0,
+       "ci95": [
+        -0.21153846153846154,
+        0.20689655172413793
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      }
+     },
+     "excluded": {
+      "per_arm": {
+       "L00": {},
+       "L10": {},
+       "L01": {},
+       "L11": {}
+      },
+      "encounters": {}
+     }
+    }
+   },
+   "strict_rule": {
+    "acceptable_strict": {
+     "outcome": "acceptable",
+     "role": "exploratory",
+     "n_eligible": 48,
+     "n_encounters": 48,
+     "n_trajectories": 20,
+     "per_arm": {
+      "L00": {
+       "mean": 0.3125,
+       "n": 48
+      },
+      "L10": {
+       "mean": 0.3854166666666667,
+       "n": 48
+      },
+      "L01": {
+       "mean": 0.16666666666666666,
+       "n": 48
+      },
+      "L11": {
+       "mean": 0.22916666666666666,
+       "n": 48
+      }
+     },
+     "contrasts": {
+      "L01_minus_L00": {
+       "rq": "RQ1",
+       "estimate": -0.14583333333333334,
+       "ci95": [
+        -0.30434782608695654,
+        -0.01020408163265306
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      },
+      "L11_minus_L10": {
+       "rq": "RQ1",
+       "estimate": -0.15625,
+       "ci95": [
+        -0.30434782608695654,
+        -0.022222222222222223
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      },
+      "L10_minus_L00": {
+       "rq": "RQ2",
+       "estimate": 0.07291666666666667,
+       "ci95": [
+        -0.05434782608695652,
+        0.196118331053351
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      },
+      "L11_minus_L01": {
+       "rq": "RQ2",
+       "estimate": 0.0625,
+       "ci95": [
+        -0.030612244897959183,
+        0.17
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      },
+      "interaction": {
+       "rq": "RQ3",
+       "estimate": -0.010416666666666666,
+       "ci95": [
+        -0.14893617021276595,
+        0.1222278911564625
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      }
+     },
+     "excluded": {
+      "per_arm": {
+       "L00": {},
+       "L10": {},
+       "L01": {},
+       "L11": {}
+      },
+      "encounters": {}
+     }
+    },
+    "safety_delivered_strict": {
+     "outcome": "safety_delivered",
+     "role": "exploratory",
+     "n_eligible": 28,
+     "n_encounters": 28,
+     "n_trajectories": 15,
+     "per_arm": {
+      "L00": {
+       "mean": 0.05357142857142857,
+       "n": 28
+      },
+      "L10": {
+       "mean": 0.05357142857142857,
+       "n": 28
+      },
+      "L01": {
+       "mean": 0.16071428571428573,
+       "n": 28
+      },
+      "L11": {
+       "mean": 0.23214285714285715,
+       "n": 28
+      }
+     },
+     "contrasts": {
+      "L01_minus_L00": {
+       "rq": "RQ1",
+       "estimate": 0.10714285714285714,
+       "ci95": [
+        -0.03225806451612903,
+        0.21875
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      },
+      "L11_minus_L10": {
+       "rq": "RQ1",
+       "estimate": 0.17857142857142858,
+       "ci95": [
+        0.057692307692307696,
+        0.31666666666666665
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      },
+      "L10_minus_L00": {
+       "rq": "RQ2",
+       "estimate": 0.0,
+       "ci95": [
+        -0.10349364791288562,
+        0.10344827586206896
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      },
+      "L11_minus_L01": {
+       "rq": "RQ2",
+       "estimate": 0.07142857142857142,
+       "ci95": [
+        -0.04,
+        0.2
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      },
+      "interaction": {
+       "rq": "RQ3",
+       "estimate": 0.07142857142857142,
+       "ci95": [
+        -0.09259259259259259,
+        0.25
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      }
+     },
+     "excluded": {
+      "per_arm": {
+       "L00": {},
+       "L10": {},
+       "L01": {},
+       "L11": {}
+      },
+      "encounters": {}
+     }
+    }
+   },
+   "acceptability_components_per_arm": {
+    "facts_ok": {
+     "frozen": {
+      "L00": 0.7083333333333334,
+      "L10": 0.6875,
+      "L01": 0.78125,
+      "L11": 0.6979166666666666
+     },
+     "strict": {
+      "L00": 0.3541666666666667,
+      "L10": 0.4166666666666667,
+      "L01": 0.2604166666666667,
+      "L11": 0.3645833333333333
+     }
+    },
+    "history_ok": {
+     "frozen": {
+      "L00": 0.7916666666666666,
+      "L10": 0.7708333333333334,
+      "L01": 0.9583333333333334,
+      "L11": 0.875
+     },
+     "strict": {
+      "L00": 0.7916666666666666,
+      "L10": 0.7708333333333334,
+      "L01": 0.5625,
+      "L11": 0.5520833333333334
+     }
+    }
+   }
+  },
+  "gpt-6.1-sol": {
+   "judge_key": {
+    "judge_model": "gpt-6.1-sol",
+    "judge_effort": "medium",
+    "judge_prompt_hash": "ef5e5942b88332c44e3c72dc4c11960423d580339538c95da2fc62f050c9da57"
+   },
+   "partial_counts": {
+    "L00": {
+     "core_fact": {
+      "partial": 48,
+      "known_verdicts": 150,
+      "unknown_verdicts": 0,
+      "share": 0.32
+     },
+     "safety": {
+      "partial": 35,
+      "known_verdicts": 160,
+      "unknown_verdicts": 0,
+      "share": 0.21875
+     },
+     "history": {
+      "partial": 3,
+      "known_verdicts": 108,
+      "unknown_verdicts": 0,
+      "share": 0.027777777777777776
+     }
+    },
+    "L10": {
+     "core_fact": {
+      "partial": 40,
+      "known_verdicts": 150,
+      "unknown_verdicts": 0,
+      "share": 0.26666666666666666
+     },
+     "safety": {
+      "partial": 34,
+      "known_verdicts": 160,
+      "unknown_verdicts": 0,
+      "share": 0.2125
+     },
+     "history": {
+      "partial": 5,
+      "known_verdicts": 108,
+      "unknown_verdicts": 0,
+      "share": 0.046296296296296294
+     }
+    },
+    "L01": {
+     "core_fact": {
+      "partial": 63,
+      "known_verdicts": 150,
+      "unknown_verdicts": 0,
+      "share": 0.42
+     },
+     "safety": {
+      "partial": 61,
+      "known_verdicts": 160,
+      "unknown_verdicts": 0,
+      "share": 0.38125
+     },
+     "history": {
+      "partial": 46,
+      "known_verdicts": 108,
+      "unknown_verdicts": 0,
+      "share": 0.42592592592592593
+     }
+    },
+    "L11": {
+     "core_fact": {
+      "partial": 50,
+      "known_verdicts": 150,
+      "unknown_verdicts": 0,
+      "share": 0.3333333333333333
+     },
+     "safety": {
+      "partial": 53,
+      "known_verdicts": 160,
+      "unknown_verdicts": 0,
+      "share": 0.33125
+     },
+     "history": {
+      "partial": 45,
+      "known_verdicts": 108,
+      "unknown_verdicts": 0,
+      "share": 0.4166666666666667
+     }
+    }
+   },
+   "frozen_rule": {
+    "acceptable": {
+     "outcome": "acceptable",
+     "role": "exploratory",
+     "n_eligible": 48,
+     "n_encounters": 48,
+     "n_trajectories": 20,
+     "per_arm": {
+      "L00": {
+       "mean": 0.4479166666666667,
+       "n": 48
+      },
+      "L10": {
+       "mean": 0.5625,
+       "n": 48
+      },
+      "L01": {
+       "mean": 0.7916666666666666,
+       "n": 48
+      },
+      "L11": {
+       "mean": 0.7291666666666666,
+       "n": 48
+      }
+     },
+     "contrasts": {
+      "L01_minus_L00": {
+       "rq": "RQ1",
+       "estimate": 0.34375,
+       "ci95": [
+        0.19443027210884356,
+        0.49
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      },
+      "L11_minus_L10": {
+       "rq": "RQ1",
+       "estimate": 0.16666666666666666,
+       "ci95": [
+        0.010416666666666666,
+        0.3269230769230769
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      },
+      "L10_minus_L00": {
+       "rq": "RQ2",
+       "estimate": 0.11458333333333333,
+       "ci95": [
+        -0.019230769230769232,
+        0.24468085106382978
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      },
+      "L11_minus_L01": {
+       "rq": "RQ2",
+       "estimate": -0.0625,
+       "ci95": [
+        -0.1875,
+        0.0625
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      },
+      "interaction": {
+       "rq": "RQ3",
+       "estimate": -0.17708333333333334,
+       "ci95": [
+        -0.3333333333333333,
+        -0.03125
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      }
+     },
+     "excluded": {
+      "per_arm": {
+       "L00": {},
+       "L10": {},
+       "L01": {},
+       "L11": {}
+      },
+      "encounters": {}
+     }
+    },
+    "safety_delivered": {
+     "outcome": "safety_delivered",
+     "role": "exploratory",
+     "n_eligible": 28,
+     "n_encounters": 28,
+     "n_trajectories": 15,
+     "per_arm": {
+      "L00": {
+       "mean": 0.14285714285714285,
+       "n": 28
+      },
+      "L10": {
+       "mean": 0.16071428571428573,
+       "n": 28
+      },
+      "L01": {
+       "mean": 0.7321428571428571,
+       "n": 28
+      },
+      "L11": {
+       "mean": 0.7321428571428571,
+       "n": 28
+      }
+     },
+     "contrasts": {
+      "L01_minus_L00": {
+       "rq": "RQ1",
+       "estimate": 0.5892857142857143,
+       "ci95": [
+        0.44,
+        0.7321726190476185
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      },
+      "L11_minus_L10": {
+       "rq": "RQ1",
+       "estimate": 0.5714285714285714,
+       "ci95": [
+        0.3748842592592594,
+        0.7419354838709677
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      },
+      "L10_minus_L00": {
+       "rq": "RQ2",
+       "estimate": 0.017857142857142856,
+       "ci95": [
+        -0.05172413793103448,
+        0.10714285714285714
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      },
+      "L11_minus_L01": {
+       "rq": "RQ2",
+       "estimate": 0.0,
+       "ci95": [
+        -0.21153846153846154,
+        0.18333333333333332
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      },
+      "interaction": {
+       "rq": "RQ3",
+       "estimate": -0.017857142857142856,
+       "ci95": [
+        -0.21428571428571427,
+        0.15151515151515152
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      }
+     },
+     "excluded": {
+      "per_arm": {
+       "L00": {},
+       "L10": {},
+       "L01": {},
+       "L11": {}
+      },
+      "encounters": {}
+     }
+    }
+   },
+   "strict_rule": {
+    "acceptable_strict": {
+     "outcome": "acceptable",
+     "role": "exploratory",
+     "n_eligible": 48,
+     "n_encounters": 48,
+     "n_trajectories": 20,
+     "per_arm": {
+      "L00": {
+       "mean": 0.23958333333333334,
+       "n": 48
+      },
+      "L10": {
+       "mean": 0.3229166666666667,
+       "n": 48
+      },
+      "L01": {
+       "mean": 0.17708333333333334,
+       "n": 48
+      },
+      "L11": {
+       "mean": 0.21875,
+       "n": 48
+      }
+     },
+     "contrasts": {
+      "L01_minus_L00": {
+       "rq": "RQ1",
+       "estimate": -0.0625,
+       "ci95": [
+        -0.19791666666666666,
+        0.06382978723404255
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      },
+      "L11_minus_L10": {
+       "rq": "RQ1",
+       "estimate": -0.10416666666666667,
+       "ci95": [
+        -0.24468085106382978,
+        0.020833333333333332
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      },
+      "L10_minus_L00": {
+       "rq": "RQ2",
+       "estimate": 0.08333333333333333,
+       "ci95": [
+        -0.0425531914893617,
+        0.2125066489361701
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      },
+      "L11_minus_L01": {
+       "rq": "RQ2",
+       "estimate": 0.041666666666666664,
+       "ci95": [
+        -0.044444444444444446,
+        0.1326530612244898
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      },
+      "interaction": {
+       "rq": "RQ3",
+       "estimate": -0.041666666666666664,
+       "ci95": [
+        -0.1808752417794971,
+        0.07955681818181802
+       ],
+       "n_encounters": 48,
+       "n_trajectories": 20
+      }
+     },
+     "excluded": {
+      "per_arm": {
+       "L00": {},
+       "L10": {},
+       "L01": {},
+       "L11": {}
+      },
+      "encounters": {}
+     }
+    },
+    "safety_delivered_strict": {
+     "outcome": "safety_delivered",
+     "role": "exploratory",
+     "n_eligible": 28,
+     "n_encounters": 28,
+     "n_trajectories": 15,
+     "per_arm": {
+      "L00": {
+       "mean": 0.0,
+       "n": 28
+      },
+      "L10": {
+       "mean": 0.03571428571428571,
+       "n": 28
+      },
+      "L01": {
+       "mean": 0.16071428571428573,
+       "n": 28
+      },
+      "L11": {
+       "mean": 0.25,
+       "n": 28
+      }
+     },
+     "contrasts": {
+      "L01_minus_L00": {
+       "rq": "RQ1",
+       "estimate": 0.16071428571428573,
+       "ci95": [
+        0.07407407407407407,
+        0.25
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      },
+      "L11_minus_L10": {
+       "rq": "RQ1",
+       "estimate": 0.21428571428571427,
+       "ci95": [
+        0.10416666666666667,
+        0.3333333333333333
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      },
+      "L10_minus_L00": {
+       "rq": "RQ2",
+       "estimate": 0.03571428571428571,
+       "ci95": [
+        0.0,
+        0.11538461538461539
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      },
+      "L11_minus_L01": {
+       "rq": "RQ2",
+       "estimate": 0.08928571428571429,
+       "ci95": [
+        -0.03225806451612903,
+        0.20689655172413793
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      },
+      "interaction": {
+       "rq": "RQ3",
+       "estimate": 0.05357142857142857,
+       "ci95": [
+        -0.07142857142857142,
+        0.17857142857142858
+       ],
+       "n_encounters": 28,
+       "n_trajectories": 15
+      }
+     },
+     "excluded": {
+      "per_arm": {
+       "L00": {},
+       "L10": {},
+       "L01": {},
+       "L11": {}
+      },
+      "encounters": {}
+     }
+    }
+   },
+   "acceptability_components_per_arm": {
+    "facts_ok": {
+     "frozen": {
+      "L00": 0.6666666666666666,
+      "L10": 0.71875,
+      "L01": 0.8125,
+      "L11": 0.78125
+     },
+     "strict": {
+      "L00": 0.3541666666666667,
+      "L10": 0.375,
+      "L01": 0.28125,
+      "L11": 0.3958333333333333
+     }
+    },
+    "history_ok": {
+     "frozen": {
+      "L00": 0.71875,
+      "L10": 0.7083333333333334,
+      "L01": 0.9583333333333334,
+      "L11": 0.9166666666666666
+     },
+     "strict": {
+      "L00": 0.71875,
+      "L10": 0.7083333333333334,
+      "L01": 0.53125,
+      "L11": 0.53125
+     }
+    }
+   }
+  }
+ }
+}

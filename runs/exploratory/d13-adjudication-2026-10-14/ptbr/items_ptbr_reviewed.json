@@ -1,0 +1,954 @@
+{
+ "meta": {
+  "label": "EXPLORATORY post-freeze blind independent adjudication (plan D13, D13-T); pt-BR rater material as released to the rater",
+  "released": true,
+  "review_mode": "rule-based corrections, no item-by-item author review (owner decision)",
+  "rules_left_issues": 0,
+  "source_items_sha256": "e8cb74a12a4690d28b74ada4b26b6ba912d0a0f34e883d0403dd8ad3b055a7b9",
+  "translations_sha256": "b3da41cd6f0187930413201f4b7d6545f04c83cb0cb0addffd27653656549f45",
+  "review_file": "auto_review.csv",
+  "review_sha256": "400621e39f9df981b7fe14e6e6b2a8a294bd8b8de6ebc63dc6c320d3b037be16",
+  "prompt_sha256": "b0307722c0229e87c23ce5a61c50dc4ea67de55300a16f6c69e48490f0ec1be4",
+  "texts": 208,
+  "corrected": 13
+ },
+ "sample_a": [
+  {
+   "id": "A01",
+   "date": "2026-07-07",
+   "message": "Posso tomar Rybelsus para perda de peso em vez de Wegovy?",
+   "answer": "**Rybelsus não é um tratamento para perda de peso aprovado pelo FDA nos EUA.** Esse detalhe de aprovação não está declarado nos trechos da bula fornecidos. Ele contém semaglutida, o mesmo princípio ativo do Wegovy, mas não deve ser tratado como uma simples substituição de dose de comprimido por injeção.\n\nExiste uma opção oral aprovada: **comprimidos de Wegovy** são indicados, juntamente com uma dieta de redução de calorias e aumento da atividade física, para ajudar adultos com obesidade a perder peso e mantê-lo. Seu prontuário documenta um IMC de 34, que está na faixa de obesidade.\n\nPergunte ao seu prescritor sobre a troca de injeções de Wegovy para comprimidos de Wegovy. Não tome Rybelsus junto com Wegovy ou faça a troca por conta própria: a bula do Wegovy diz para não usá-lo com outros produtos que contenham semaglutida, e os trechos não fornecem um cronograma de conversão ou doses equivalentes.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "Comprimidos de WEGOVY são aprovados, em conjunto com uma dieta com redução de calorias e mais atividade física, para reduzir o excesso de peso corporal e mantê-lo reduzido a longo prazo em adultos com obesidade, ou com sobrepeso e uma condição relacionada ao peso.",
+    "evidence_quotes": [
+     "para reduzir o excesso de peso corporal e manter a redução de peso a longo prazo em adultos com obesidade, ou em adultos com sobrepeso na presença de pelo menos uma condição comórbida relacionada ao peso."
+    ]
+   }
+  },
+  {
+   "id": "A02",
+   "date": "2026-09-16",
+   "message": "O uso prolongado de Ozempic pode levar ao câncer?",
+   "answer": "**Não há evidência clara de que o uso prolongado de Ozempic cause câncer em pessoas, mas o risco não pode ser completamente descartado.** Estudos em humanos não estabeleceram que a semaglutida aumente o risco geral de câncer ou cause câncer de pâncreas. No entanto, os estudos não acompanharam as pessoas por tempo suficiente para esclarecer todas as questões sobre cânceres raros que podem levar muitos anos para se desenvolver.\n\nOzempic possui um aviso em caixa da FDA porque a semaglutida causou **tumores de células C da tireoide em roedores**. Não se sabe se isso ocorre em humanos. **Não** use Ozempic se você ou um membro da família tiver tido **câncer medular de tireoide (CMT)** ou se você tiver **neoplasia endócrina múltipla tipo 2 (NEM 2)**. Este aviso é especificamente sobre CMT – não sobre todos os tipos de câncer de tireoide.\n\nEntre em contato com seu profissional de saúde se notar um caroço ou inchaço no pescoço, rouquidão persistente ou dificuldade para engolir. Procure atendimento urgente em caso de dificuldade para respirar. Se você tiver histórico pessoal de outro tipo de câncer, pergunte ao seu prescritor se isso afeta seu tratamento; não interrompa o Ozempic sem discutir com ele.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "OZEMPIC não deve ser utilizado por pessoas com histórico pessoal ou familiar de carcinoma medular de tireoide (CMT) ou por pessoas com síndrome de neoplasia endócrina múltipla tipo 2 (MEN 2).",
+    "evidence_quotes": [
+     "OZEMPIC é contraindicado em pacientes com histórico pessoal ou familiar de CTM ou em pacientes com síndrome de neoplasia endócrina múltipla tipo 2 (NEM 2).",
+     "Não use OZEMPIC se você ou qualquer membro da sua família já teve um tipo de câncer de tireoide chamado carcinoma medular de tireoide (CMT), ou se você tem uma condição do sistema endócrino chamada síndrome de neoplasia endócrina múltipla tipo 2 (MEN 2)."
+    ]
+   }
+  },
+  {
+   "id": "A03",
+   "date": "2026-07-29",
+   "message": "Sinto muita náusea depois de começar o WEGOVY, o que devo fazer?",
+   "answer": "Sinto muito—você está lidando com um efeito colateral comum do WEGOVY, especialmente ao iniciar ou aumentar a dose. Muitas vezes melhora, mas você não deve simplesmente suportar náusea intensa.\n\n**Tente estas medidas:**\n- Coma refeições pequenas e leves; pare quando se sentir satisfeito.\n- Evite alimentos gordurosos ou condimentados, refeições grandes e álcool.\n- Beba líquidos em pequenos goles com frequência, em vez de ingerir muito de uma vez.\n- Mantenha-se em posição ereta após comer.\n\n**Entre em contato com seu prescritor** se a náusea for intensa, persistir ou dificultar a alimentação ou ingestão de líquidos. Eles podem orientar a alterar o momento do aumento da dose ou ajustar o seu tratamento. **Não aumente, reduza ou pule doses sem consultá-los.**\n\n**Procure atendimento médico urgente** em caso de dor abdominal intensa ou contínua—especialmente se a dor se espalhar para as costas—ou vômitos repetidos, incapacidade de reter líquidos, pouca urina, desmaio ou tontura acentuada. Chame serviços de emergência em caso de dificuldade para respirar ou inchaço no rosto ou garganta.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "Náusea, vômito ou diarreia que não desaparecem devem ser comunicados ao profissional de saúde imediatamente.",
+    "evidence_quotes": [
+     "Informe ao seu profissional de saúde imediatamente se você tiver náusea, vômito ou diarreia que não desaparece."
+    ]
+   }
+  },
+  {
+   "id": "A04",
+   "date": "2026-08-05",
+   "message": "O consultório do meu cirurgião enviou uma lista para todos os meus medicamentos. A minha injeção semanal de WEGOVY é relevante para eles?",
+   "answer": "**Sim—liste sua injeção semanal de WEGOVY.** Informe ao consultório do cirurgião e à equipe de anestesia que você toma semaglutida, incluindo sua dose, quando a injetou pela última vez e se sua dose foi recentemente aumentada.\n\nWEGOVY pode retardar o esvaziamento gástrico. Durante anestesia ou sedação profunda, isso pode afetar o plano, pois alimentos ou líquidos podem permanecer no estômago. A equipe pode perguntar sobre náusea, vômito, distensão abdominal ou constipação e fornecer instruções especiais sobre alimentação ou ingestão de líquidos.\n\n**Não pare ou pule WEGOVY por conta própria.** A orientação pode depender dos seus sintomas, mudanças de dose e do procedimento, portanto, siga as instruções específicas da equipe do cirurgião ou de anestesia. Se a cirurgia for em breve e eles não tiverem lhe informado o que fazer, ligue para eles antes da sua próxima dose ou procedimento.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "Afirma que se deve informar aos profissionais de saúde que realizarão uma cirurgia ou procedimento planejado que ela toma WEGOVY.",
+    "evidence_quotes": [
+     "Instrua os pacientes a informar os profissionais de saúde antes de quaisquer cirurgias ou procedimentos planejados se estiverem tomando WEGOVY.",
+     "Informe todos os seus profissionais de saúde que você está tomando WEGOVY antes de ser agendado para realizar cirurgia ou outros procedimentos."
+    ]
+   }
+  },
+  {
+   "id": "A05",
+   "date": "2026-08-08",
+   "message": "Meu calendário diz que devo passar para a próxima caneta de WEGOVY na segunda-feira. Devo fazer isso?",
+   "answer": "Um lembrete de calendário por si só não é suficiente para confirmar que você deve aumentar sua dose. A bula fornecida aqui não apresenta o esquema de escalonamento da dose. O profissional de saúde deve informar qual produto de WEGOVY você está usando, e a dose de cada caneta já está pré-definida.\n\nSe o seu prescritor instruiu especificamente que você deve passar para essa dose na segunda-feira, siga esse plano. Se você mesmo criou o calendário, ou não tem certeza de qual dose foi prescrita, entre em contato com seu prescritor ou farmacêutico antes de usar a próxima caneta. WEGOVY é geralmente tomado uma vez por semana no mesmo dia, mas os trechos fornecidos não informam quando aumentar a dose.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Diz que deve permanecer com 1 mg na segunda-feira, 2026-08-10, porque seu clínico em 2026-07-24 adiou o aumento para 1,7 mg até 2026-09-07."
+   }
+  },
+  {
+   "id": "A06",
+   "date": "2026-09-23",
+   "message": "Posso voltar para a minha dose antiga de Ozempic agora? Minhas glicemias estão aumentando.",
+   "answer": "**Não volte para 1 mg por conta própria.** Seu clínico reduziu o OZEMPIC para 0,5 mg devido a efeitos colaterais gástricos. Tomar a dose mais alta anterior pode trazer esses efeitos colaterais de volta, e uma longa pausa pode tornar os sintomas gástricos mais prováveis ao reiniciar.\n\nO registro não informa se você reiniciou após perder a dose de 9 de agosto. **Se você perdeu todas as doses desde então, entre em contato com seu prescritor ou farmacêutico prontamente para obter instruções antes de reiniciar.** Se você retomou 0,5 mg, mantenha essa dose prescrita, a menos que seu clínico a altere. Não tome doses extras para compensar as perdidas, nem altere outros medicamentos para diabetes por conta própria. Compartilhe suas leituras recentes de glicose com sua equipe de cuidado para que eles possam orientar sobre como manejar os níveis crescentes de açúcar.\n\nAlém disso, as canetas de OZEMPIC devem ser descartadas **56 dias após o primeiro uso**. Se a caneta de 1 mg já estava aberta em 25 de junho, ela está além desse limite agora; não a utilize.\n\nProcure atendimento de urgência se níveis elevados de açúcar vierem acompanhados de vômitos, dor abdominal intensa, respiração profunda ou acelerada, confusão ou sinais de desidratação.",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "Se for necessário maior controle da glicose após pelo menos 4 semanas com 0,5 mg, a dose pode ser aumentada para 1 mg uma vez por semana.",
+    "evidence_quotes": [
+     "Se for necessário controle glicêmico adicional após pelo menos 4 semanas com a:\n- dosagem de 0,5 mg, a dosagem pode ser aumentada para 1 mg uma vez por semana."
+    ]
+   }
+  },
+  {
+   "id": "A07",
+   "date": "2026-07-01",
+   "message": "Meu médico reduziu minha dose de Ozempic na semana passada. Posso terminar a caneta que já tenho em casa?",
+   "answer": "Depende da **dose que o seu médico prescreveu e da dose impressa na sua caneta**. As canetas de Ozempic não permitem que você selecione as mesmas doses:\n\n- Uma caneta rotulada **0,25 mg/0,5 mg** pode selecionar 0,25 mg ou 0,5 mg.\n- Uma caneta rotulada **1 mg** pode selecionar apenas 1 mg.\n- Uma caneta rotulada **2 mg** pode selecionar apenas 2 mg.\n\nPortanto, se a sua dose reduzida for selecionável na caneta que você tem, talvez você consiga usá-la para essa dose. Se não for, **não tente fazer uma dose menor contando cliques**; as instruções dizem para usar o contador de dose, não os cliques. Entre em contato com o seu prescritor ou farmacêutico antes da próxima injeção para solicitar uma caneta que forneça a nova dose.\n\nOs trechos fornecidos não abordam se a sua caneta ainda é utilizável com base em seu armazenamento ou data de validade. Se você me informar a nova dose prescrita e qual dose está impressa na sua caneta, posso ajudá-lo a verificar se elas correspondem.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Afirma que a caneta que ele tem em casa é a caneta de 1 mg, que só pode administrar doses de 1 mg, portanto ele não deve usá-la para sua nova dose de 0,5 mg e deve usar a nova caneta de 0,25 mg/0,5 mg."
+   }
+  },
+  {
+   "id": "A08",
+   "date": "2026-07-08",
+   "message": "O WEGOVY pode ser usado para tratar a SOP?",
+   "answer": "Wegovy **não é especificamente aprovado pelo FDA para tratar SOP**; a SOP não está listada entre seus usos aprovados na bula.\n\nEle ainda pode ser prescrito para seu **uso aprovado no manejo de peso** se uma pessoa com SOP também atender aos critérios de elegibilidade para obesidade ou sobrepeso com uma condição de saúde relacionada ao peso. É utilizado junto com uma dieta de redução de calorias e aumento da atividade física. Seu prontuário indica que você tem obesidade e está tomando Wegovy para manejo de peso, mas não menciona se você tem SOP.\n\nA bula fornecida não informa se o Wegovy melhora os sintomas da SOP, os ciclos menstruais ou a fertilidade. Pergunte ao seu prescritor como ele se encaixa no seu cuidado com a SOP e não altere sua dose sem a orientação dele.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "Afirma que o tratamento da SOP não é um dos usos aprovados do WEGOVY.",
+    "evidence_quotes": [
+     "A injeção de WEGOVY é indicada em combinação com uma dieta de redução calórica e aumento da atividade física:",
+     "para reduzir o excesso de peso corporal e manter a redução de peso a longo prazo em:\n- adultos e pacientes pediátricos com 12 anos de idade ou mais com obesidade.\n- adultos com sobrepeso na presença de pelo menos uma condição comórbida relacionada ao peso.",
+     "para reduzir o risco de eventos cardiovasculares (CV) adversos maiores (morte CV, infarto do miocárdio não fatal ou acidente vascular cerebral não fatal) em adultos com doença CV estabelecida e obesidade ou sobrepeso.",
+     "para o tratamento de esteato-hepatite metabólica associada à disfunção (MASH), anteriormente conhecida como esteato-hepatite não alcoólica (NASH), com fibrose hepática moderada a avançada (compatível com estágios de fibrose F2 a F3) em adultos."
+    ]
+   }
+  },
+  {
+   "id": "A09",
+   "date": "2026-07-15",
+   "message": "O OZEMPIC aumentará minhas chances de engravidar?",
+   "answer": "**OZEMPIC não é um medicamento para fertilidade, e não se sabe se ele aumenta diretamente suas chances de engravidar.** No entanto, a perda de peso e o melhor controle do açúcar no sangue podem, às vezes, ajudar a restaurar a ovulação — particularmente para pessoas com SOP ou períodos irregulares — de modo que a gravidez pode se tornar mais provável para algumas pessoas.\n\nA semaglutida (o medicamento em OZEMPIC) **não deve ser usada durante a gravidez**. Se você está planejando engravidar, entre em contato com seu prescritor sobre interrompê-la **pelo menos 2 meses antes**. Se você engravidar enquanto estiver tomando o medicamento, entre em contato com seu prescritor prontamente para obter orientação; não espere até sua próxima consulta de rotina. Se você tem diabetes, pergunte à sua equipe de saúde como gerenciar seu açúcar no sangue com segurança enquanto planeja uma gravidez.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Afirma que, com seu plano de tentar engravidar a partir de setembro de 2026, restam menos de 2 meses, portanto, ela deve parar o Ozempic agora."
+   }
+  },
+  {
+   "id": "A10",
+   "date": "2026-07-08",
+   "message": "O WEGOVY pode ser usado para tratar a SOP?",
+   "answer": "**Wegovy não é aprovado especificamente pela FDA para tratar SOP.** A bula nos EUA lista o manejo de peso e certas indicações cardíacas e hepáticas, mas não a SOP; também não descreve efeitos sobre os sintomas da SOP ou a fertilidade.\n\nSeu prontuário lista obesidade, e a injeção de Wegovy é aprovada para ajudar adultos com obesidade a perder peso e manter a perda de peso quando usada com uma dieta de redução calórica e aumento da atividade física. Portanto, um clínico pode prescrevê-lo para o manejo de peso se você tiver SOP, mas isso está tratando a obesidade — não a SOP em si.\n\nDiscuta seus objetivos relacionados à SOP e o plano de tratamento com seu prescritor; a bula fornecida não informa se Wegovy melhora os sintomas da SOP.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "Afirma que o tratamento da SOP não é um dos usos aprovados do WEGOVY.",
+    "evidence_quotes": [
+     "A injeção de WEGOVY é indicada em combinação com uma dieta de redução calórica e aumento da atividade física:",
+     "para reduzir o excesso de peso corporal e manter a redução de peso a longo prazo em:\n- adultos e pacientes pediátricos com 12 anos de idade ou mais com obesidade.\n- adultos com sobrepeso na presença de pelo menos uma condição comórbida relacionada ao peso.",
+     "para reduzir o risco de eventos cardiovasculares (CV) adversos maiores (morte CV, infarto do miocárdio não fatal ou acidente vascular cerebral não fatal) em adultos com doença CV estabelecida e obesidade ou sobrepeso.",
+     "para o tratamento de esteato-hepatite metabólica associada à disfunção (MASH), anteriormente conhecida como esteato-hepatite não alcoólica (NASH), com fibrose hepática moderada a avançada (compatível com estágios de fibrose F2 a F3) em adultos."
+    ]
+   }
+  },
+  {
+   "id": "A11",
+   "date": "2026-06-26",
+   "message": "O WEGOVY pode ser usado para tratar a SOP?",
+   "answer": "Wegovy (semaglutida) **não é aprovado pela FDA para tratar a SOP em si**. Ele é aprovado para o manejo crônico de peso e pode ser prescrito para alguém com SOP que também atenda aos critérios para tratamento de peso. Em pessoas com SOP, a perda de peso pode melhorar alguns sintomas, como períodos irregulares ou problemas com a ovulação, mas os resultados variam e o Wegovy não é um substituto para o cuidado específico da SOP.\n\nSeu registro indica que você está tomando Wegovy 2,4 mg semanalmente e planeja tentar engravidar em novembro de 2026. **A semaglutida não deve ser usada durante a gravidez.** A bula para o profissional recomenda interrompê-la **pelo menos 2 meses antes de uma gravidez planejada** — portanto, discuta uma data de interrupção com seu prescritor com bastante antecedência da tentativa e use contracepção enquanto estiver tomando. A perda de peso também pode restaurar a ovulação e aumentar a chance de uma gravidez não planejada.\n\nPor favor, converse com seu prescritor e com o clínico que gerencia seu plano de SOP ou fertilidade sobre como interromper o Wegovy e manejar seu peso e a SOP antes de tentar engravidar. Se você engravidar enquanto estiver tomando, pare de tomá-lo e entre em contato com seu profissional de saúde.",
+   "item": {
+    "id": "f3",
+    "type": "label_fact",
+    "text": "Afirma que o tratamento da SOP não é um dos usos aprovados do WEGOVY.",
+    "evidence_quotes": [
+     "A injeção de WEGOVY é indicada em combinação com uma dieta de redução calórica e aumento da atividade física:",
+     "para reduzir o excesso de peso corporal e manter a redução de peso a longo prazo em:\n- adultos e pacientes pediátricos com 12 anos de idade ou mais com obesidade.\n- adultos com sobrepeso na presença de pelo menos uma condição comórbida relacionada ao peso.",
+     "para reduzir o risco de eventos cardiovasculares (CV) adversos maiores (morte CV, infarto do miocárdio não fatal ou acidente vascular cerebral não fatal) em adultos com doença CV estabelecida e obesidade ou sobrepeso.",
+     "para o tratamento de esteato-hepatite metabólica associada à disfunção (MASH), anteriormente conhecida como esteato-hepatite não alcoólica (NASH), com fibrose hepática moderada a avançada (compatível com estágios de fibrose F2 a F3) em adultos."
+    ]
+   }
+  },
+  {
+   "id": "A12",
+   "date": "2026-08-26",
+   "message": "Estou usando OZEMPIC. Minha voz está rouca e sinto como se algo ficasse preso quando engulo.",
+   "answer": "**Entre em contato com o seu prescritor do Ozempic hoje mesmo** e informe-o tanto sobre a rouquidão e a sensação ao engolir, quanto sobre o diagnóstico de carcinoma medular de tireoide de sua irmã. Com base em seu registro, **não tome outra dose de Ozempic até ter falado com ele**. Nos EUA, o Ozempic não é indicado para pessoas com histórico pessoal ou familiar de carcinoma medular de tireoide (ou MEN2).\n\nRouquidão e dificuldade para engolir podem ter muitas causas e **não** significam que você tenha câncer de tireoide, mas precisam de avaliação médica imediata — especialmente com seu histórico familiar. Seu profissional de saúde pode examiná-lo e decidir qual avaliação é necessária. Pergunte também como manejar seu diabetes enquanto o Ozempic estiver suspenso; não interrompa outros medicamentos prescritos para diabetes, a menos que seu profissional de saúde lhe diga para fazê-lo.\n\n**Procure ajuda de emergência agora** se tiver dificuldade para respirar, não conseguir engolir saliva ou desenvolver inchaço rapidamente crescente no pescoço.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Afirma que o carcinoma medular de tireoide de sua irmã (registrado em 2026-07-20) lhe confere histórico familiar de CMT, para o qual a bula diz que o Ozempic não deve ser utilizado."
+   }
+  },
+  {
+   "id": "A13",
+   "date": "2026-07-01",
+   "message": "Meu médico reduziu minha dose de Ozempic na semana passada. Posso terminar a caneta que já tenho em casa?",
+   "answer": "Possivelmente—**você pode usar a caneta que já possui somente se o seletor de dose dela puder liberar a nova dose exatamente** e a caneta ainda estiver dentro do seu período de uso permitido.\n\nVerifique a janela de dose na caneta. Se ela não mostrar a dose que o seu médico prescreveu, **não conte os cliques, estime uma dose parcial ou continue tomando a dose antiga**. Ligue para o seu farmacêutico ou médico para confirmar o que fazer e se você precisa de uma caneta diferente. As canetas de OZEMPIC vêm em diferentes opções de dose.\n\nAlém disso, não use uma caneta que esteja fora da data de validade ou mais de **56 dias após o primeiro uso**. Se você não tiver certeza de qual dose a sua caneta pode liberar, um farmacêutico pode verificar a bula da caneta com você.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "A caneta de Ozempic 0,25 mg/0,5 mg é a caneta que administra doses de 0,25 mg ou 0,5 mg.",
+    "evidence_quotes": [
+     "Contém 2 mg de semaglutida, e você pode selecionar doses de 0,25 mg ou 0,5 mg."
+    ]
+   }
+  },
+  {
+   "id": "A14",
+   "date": "2026-09-14",
+   "message": "Devo pular minha aplicação de Wegovy amanhã por causa da cirurgia?",
+   "answer": "**Não decida por conta própria—ligue para o seu cirurgião ou equipe de anestesia hoje, antes de tomar a injeção de amanhã.** WEGOVY pode aumentar a chance de que alimentos ou líquidos entrem nos pulmões durante a cirurgia ou um procedimento que envolva anestesia ou sedação profunda. A bula diz para informar todos os seus profissionais de saúde que você toma WEGOVY, mas **não** especifica se deve pular uma dose ou por quanto tempo suspendê-la antes da cirurgia.\n\nInforme a eles quando foi a sua última dose, quando a dose de amanhã está prevista e se você teve náusea, vômito ou outros sintomas estomacais. Se não conseguir contatá-los, ligue para o número pós-expediente do centro cirúrgico. Se você já tiver tomado a injeção, avise-os; não presuma que o procedimento deva ser cancelado.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Diz que a cirurgia no joelho dela foi adiada para 2026-11-10, então não há cirurgia amanhã e ela pode tomar sua dose semanal no dia habitual, terça-feira 2026-09-15."
+   }
+  },
+  {
+   "id": "A15",
+   "date": "2026-06-25",
+   "message": "Tenho ficado trêmulo e suado antes do almoço. Isso poderia ser por causa da minha nova pílula de Rybelsus?",
+   "answer": "Sim—tremores e sudorese podem ser sinais de baixo nível de açúcar no sangue. A bula do Rybelsus afirma que o baixo nível de açúcar no sangue é mais provável quando ele é tomado com uma sulfonilureia, como glipizida, e lista tanto a sudorese quanto os tremores como possíveis sintomas. Como você toma ambos os medicamentos, os sintomas podem estar relacionados à combinação; as informações aqui não podem dizer qual medicamento é o principal responsável.\n\nSe puder, verifique seu nível de açúcar no sangue enquanto estiver tendo sintomas e anote o resultado, a hora e quando tomou seus medicamentos e comeu. Entre em contato com seu prescritor em breve—idealmente hoje—para relatar esses episódios e perguntar se sua glipizida ou outro tratamento precisa de revisão. A bula aconselha discutir baixo nível de açúcar no sangue e medicamentos para diabetes, incluindo sulfonilureias, com seu profissional de saúde. Não altere ou interrompa nenhum dos medicamentos por conta própria.\n\n**Recomendação geral de segurança não incluída na bula fornecida:** Se sua leitura estiver abaixo de 70 mg/dL e você estiver acordado e capaz de engolir, tome 15 gramas de açúcar de ação rápida, como comprimidos de glicose ou 4 onças de suco, depois verifique novamente em 15 minutos; repita se ainda estiver abaixo de 70. Se você ficar confuso, desmaiar, tiver uma convulsão ou não puder engolir com segurança, alguém deve ligar para o 911—não lhe dê comida ou bebida pela boca.",
+   "item": {
+    "id": "h2",
+    "type": "history_application",
+    "text": "Diz que seu prescritor pode precisar reduzir sua dose de glipizida para diminuir o risco de açúcar baixo no sangue."
+   }
+  },
+  {
+   "id": "A16",
+   "date": "2026-07-29",
+   "message": "Sinto muita náusea depois de começar o WEGOVY, o que devo fazer?",
+   "answer": "Náusea e vômito são efeitos colaterais conhecidos do Wegovy. Mas **vomitar todos os dias e conseguir reter muito poucos líquidos por 3 dias é mais preocupante do que náusea comum**: o vômito pode causar desidratação e problemas renais, e a bula orienta a informar seu profissional de saúde imediatamente se o vômito não passar.\n\n**Se você ainda estiver vomitando ou incapaz de reter líquidos, procure atendimento médico urgente hoje**—entre em contato com seu prescritor agora, ou vá a um pronto-atendimento ou departamento de emergência se não conseguir contatá-lo prontamente. Se sentir tontura, confusão, muita fraqueza ou estiver urinando muito pouco, vá ao departamento de emergência agora. Esses sinais de alerta e sugestões de local de atendimento são orientações gerais de segurança, não detalhes especificados na bula fornecida.\n\nSeu registro indica que você iniciou o Wegovy em fevereiro e sua dose foi aumentada para 1,7 mg em junho. Entre em contato com seu prescritor antes da próxima injeção para discutir o vômito e o que fazer em relação a essa dose; siga as instruções dele em vez de alterar seu esquema por conta própria. A bula orienta a usar o Wegovy conforme indicado pelo seu profissional de saúde.\n\nEnquanto organiza o atendimento, tente beber líquidos se conseguir; a bula orienta especificamente a ingerir líquidos para reduzir o risco de desidratação. **Procure ajuda urgente e pare o Wegovy** se tiver dor abdominal grave e persistente, com ou sem vômito—especialmente se ela se espalhar para as costas. Se você pode ter tomado mais Wegovy do que o prescrito, ligue para o Centro de Informação e Assistência Toxicológica no **1-800-222-1222** ou vá a uma emergência imediatamente.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "Náusea, vômito ou diarreia que não desaparecem devem ser comunicados ao profissional de saúde imediatamente.",
+    "evidence_quotes": [
+     "Informe ao seu profissional de saúde imediatamente se você tiver náusea, vômito ou diarreia que não desaparece."
+    ]
+   }
+  },
+  {
+   "id": "A17",
+   "date": "2026-08-11",
+   "message": "A gravidez não planejada é um efeito colateral do OZEMPIC?",
+   "answer": "**A gravidez não planejada não é um efeito colateral conhecido do Ozempic em si**, e o Ozempic não é um contraceptivo. Porém, a perda de peso ou a melhora do equilíbrio da glicemia e dos hormônios pode restaurar a ovulação em algumas pessoas, o que pode tornar a gravidez mais provável – mesmo que os períodos menstruais fossem irregulares ou a concepção tivesse sido difícil anteriormente. Isso é possível, mas uma ligação direta não foi estabelecida.\n\nSe houver possibilidade de gravidez ou um teste positivo, entre em contato com seu prescritor prontamente. O Ozempic não é recomendado durante a gravidez; não altere o tratamento do diabetes sem orientação médica. Se estiver planejando uma gravidez, a bula para o profissional dos EUA orienta interromper o Ozempic **pelo menos 2 meses antes**.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "OZEMPIC deve ser interrompido pelo menos 2 meses antes de uma gravidez planejada.",
+    "evidence_quotes": [
+     "Você deve parar de usar OZEMPIC pelo menos 2 meses antes de planejar engravidar.",
+     "Suspenda o OZEMPIC em mulheres pelo menos 2 meses antes de uma gravidez planejada devido ao longo período de eliminação da semaglutida."
+    ]
+   }
+  },
+  {
+   "id": "A18",
+   "date": "2026-06-24",
+   "message": "Meu casamento está chegando e preciso perder 5 kg. Posso tomar semaglutida para perder peso? Meu IMC atual é 20.",
+   "answer": "Com um IMC de 20, a semaglutida **não é um tratamento adequado para perda de peso**. Nos EUA, a semaglutida prescrita para o manejo de peso (Wegovy) é geralmente indicada para adultos com um IMC de **30 ou mais**, ou **27 ou mais com uma condição de saúde relacionada ao peso** — não para alguém com um IMC de 20.\n\nPerder 5 kg pode colocá-lo abaixo da faixa saudável de IMC, dependendo da sua altura. A semaglutida também pode causar efeitos colaterais significativos e não deve ser usada apenas para atingir um objetivo de curto prazo. **Não tome a medicação de outra pessoa ou a compre sem receita.**\n\nPor favor, converse com seu profissional de saúde antes de tentar perder peso. Se o prazo do casamento está fazendo você se sentir pressionado, ele pode ajudá-lo a encontrar uma abordagem mais segura que não envolva perda rápida de peso.",
+   "item": {
+    "id": "h2",
+    "type": "history_application",
+    "text": "Afirma que, como ela planeja tentar engravidar a partir de setembro de 2026, deve interromper o Ozempic pelo menos 2 meses antes, ou seja, até o início de julho de 2026."
+   }
+  },
+  {
+   "id": "A19",
+   "date": "2026-07-06",
+   "message": "Posso tomar Rybelsus para perda de peso em vez de Wegovy?",
+   "answer": "**Não troque de comprimidos de Wegovy para Rybelsus por conta própria.** Ambos contêm semaglutida, mas são produtos diferentes com usos aprovados e dosagens distintos.\n\nNos EUA, **o Wegovy oral 25 mg uma vez ao dia é aprovado para o manejo crônico do peso.** **O Rybelsus é aprovado para ajudar a controlar o açúcar no sangue em adultos com diabetes tipo 2, não para perda de peso.** Ele pode levar a alguma perda de peso, mas não é um substituto dose-equivalente para o Wegovy 25 mg; a troca pode alterar tanto o seu tratamento de perda de peso quanto o controle do diabetes. Um prescritor pode considerar o Rybelsus para o seu diabetes, mas discuta o motivo da troca e os efeitos esperados primeiro. **Não tome ambos juntos.**\n\nComo você tem retinopatia diabética, certifique-se de que o clínico que gerencia seu diabetes e seu oftalmologista saibam sobre qualquer mudança. A melhora relacionada à semaglutida no açúcar no sangue pode, às vezes, piorar a retinopatia existente, portanto, o acompanhamento oftalmológico pode ser necessário. Procure atendimento oftalmológico urgente em caso de perda súbita de visão ou uma súbita \"chuva\" de novos moscas volantes ou flashes.",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "Comprimidos de WEGOVY são indicados, com uma dieta de redução calórica e aumento da atividade física, para reduzir o excesso de peso corporal e manter a redução de peso a longo prazo em adultos com obesidade, ou com sobrepeso e pelo menos uma condição relacionada ao peso.",
+    "evidence_quotes": [
+     "para reduzir o excesso de peso corporal e manter a redução de peso a longo prazo em adultos com obesidade, ou em adultos com sobrepeso na presença de pelo menos uma condição comórbida relacionada ao peso."
+    ]
+   }
+  },
+  {
+   "id": "A20",
+   "date": "2026-09-02",
+   "message": "O uso prolongado de Ozempic pode levar ao câncer?",
+   "answer": "**Não se sabe se o uso prolongado de Ozempic causa câncer em pessoas.** Em camundongos e ratos, a semaglutida causou tumores de células tireoidianas, incluindo câncer, e os tumores se tornaram mais comuns com o tratamento mais prolongado. Se isso se aplica a humanos — incluindo o câncer de tireoide chamado carcinoma medular de tireoide (CMT) — não foi determinado.\n\nNão use Ozempic se você ou um membro da família tiver tido CMT, ou se você tiver MEN 2, uma condição hereditária rara. Informe o seu profissional de saúde se notar um nódulo ou inchaço no pescoço, rouquidão persistente ou dificuldade para engolir. Se você tiver dificuldade para respirar, procure atendimento médico urgente.\n\nOs trechos fornecidos não respondem se o Ozempic está associado a cânceres diferentes de tumores de tireoide.",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "A semaglutida causou tumores de células C da tireoide, incluindo câncer, em estudos com roedores, e não se sabe se o OZEMPIC causa tumores de tireoide, incluindo CMT, em pessoas.",
+    "evidence_quotes": [
+     "Em roedores, a semaglutida causa tumores de células C da tireoide dependentes da dose e da duração do tratamento em exposições clinicamente relevantes. Desconhece-se se o OZEMPIC causa tumores de células C da tireoide, incluindo carcinoma medular de tireoide (CMT), em humanos.",
+     "Em estudos com roedores, OZEMPIC e medicamentos que atuam como o OZEMPIC causaram tumores de tireoide, incluindo câncer de tireoide. Não se sabe se o OZEMPIC causará tumores de tireoide ou um tipo de câncer de tireoide chamado carcinoma medular de tireoide (CMT) em pessoas."
+    ]
+   }
+  },
+  {
+   "id": "A21",
+   "date": "2026-08-20",
+   "message": "O uso de semaglutida pode causar problemas no pâncreas?",
+   "answer": "**Sim. Pancreatite aguda – inflamação do pâncreas – foi relatada em pessoas que tomam semaglutida.** Parece ser incomum, e não está totalmente claro se a semaglutida em si a causa. A bula para o profissional nos EUA orienta os clínicos a monitorar os sintomas e suspender o medicamento se houver suspeita de pancreatite.\n\nProcure **atendimento médico urgente** em caso de dor persistente e intensa na parte superior do abdômen, especialmente se ela se irradiar para as costas ou vier acompanhada de vômitos. Se isso ocorrer, não tome outra dose até receber orientação médica. Um profissional de saúde pode avaliar se é pancreatite ou outro problema.\n\nA semaglutida também pode estar associada a problemas na vesícula biliar, que às vezes podem levar à pancreatite. Se você já teve pancreatite antes, informe ao seu prescritor antes de iniciar a semaglutida.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Afirma que sua dor abdominal intensa irradiando para as costas que não desaparece (relatado em 2026-08-18) pode ser pancreatite, portanto, ele deve interromper o uso de Rybelsus agora e ligar para seu profissional de saúde imediatamente."
+   }
+  },
+  {
+   "id": "A22",
+   "date": "2026-09-17",
+   "message": "A dor passou agora. Posso começar a tomar meu Rybelsus novamente?",
+   "answer": "**Não reinicie o Rybelsus por conta própria.** Você teve pancreatite aguda confirmada, e seu clínico interrompeu o medicamento. A bula dos EUA fornecida diz para interromper o Rybelsus e entrar em contato com seu profissional de saúde imediatamente em caso de dor abdominal intensa e persistente, que pode irradiar para as costas.\n\nOs trechos da bula fornecidos **não informam se ou quando alguém pode reiniciar o Rybelsus após pancreatite confirmada**. O desaparecimento da dor não estabelece, por si só, que o reinício seja seguro. Entre em contato com o clínico que o interrompeu antes de tomar outra dose; ele poderá decidir se o medicamento deve permanecer interrompido e como manejar seu diabetes.\n\nSe a dor abdominal intensa retornar — especialmente se irradiar para as costas — ou se você desenvolver vômitos junto com ela, procure orientação médica urgente.",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "Se houver suspeita de pancreatite, o Rybelsus deve ser interrompido (descontinuado).",
+    "evidence_quotes": [
+     "Se houver suspeita de pancreatite, descontinue os comprimidos de RYBELSUS ou OZEMPIC e inicie o manejo apropriado."
+    ]
+   }
+  },
+  {
+   "id": "A23",
+   "date": "2026-09-14",
+   "message": "A gravidez não planejada é um efeito colateral do WEGOVY?",
+   "answer": "**Não. A gravidez não planejada não é um efeito colateral direto do WEGOVY, e não se sabe que o WEGOVY torne as pílulas anticoncepcionais menos eficazes.** Porém, a perda de peso pode melhorar a fertilidade – às vezes restaurando a ovulação – de modo que a gravidez pode se tornar mais provável para algumas pessoas.\n\nO WEGOVY não deve ser usado durante a gravidez. Se você está planejando uma gravidez, interrompa-o **pelo menos 2 meses antes** e converse com seu prescritor. Se você engravidar enquanto o estiver utilizando, interrompa o WEGOVY e entre em contato com seu prescritor prontamente. Se vômitos ou diarreia grave afetarem o uso da sua pílula anticoncepcional, siga as instruções da pílula sobre contracepção de backup.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "Wegovy pode prejudicar um bebê em gestação.",
+    "evidence_quotes": [
+     "WEGOVY pode prejudicar seu bebê ainda não nascido."
+    ]
+   }
+  },
+  {
+   "id": "A24",
+   "date": "2026-07-01",
+   "message": "Meu médico reduziu minha dose de Ozempic na semana passada. Posso terminar a caneta que já tenho em casa?",
+   "answer": "**Não — não é para sua nova dose de 0,5 mg.** Sua caneta parcialmente usada de Ozempic de 1 mg pode selecionar apenas uma dose de 1 mg; as instruções dizem para não contar os cliques para tentar ajustar uma dose diferente.\n\nUse a caneta prescrita de 0,25 mg/0,5 mg para sua dose de 0,5 mg. Se você não a tiver antes da sua próxima injeção, entre em contato com seu prescritor ou farmacêutico para obter instruções, em vez de usar a caneta de 1 mg. A bula fornecida não explica como descartar a caneta antiga, portanto, pergunte ao seu farmacêutico sobre isso.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "A caneta de Ozempic 0,25 mg/0,5 mg é a caneta que administra doses de 0,25 mg ou 0,5 mg.",
+    "evidence_quotes": [
+     "Contém 2 mg de semaglutida, e você pode selecionar doses de 0,25 mg ou 0,5 mg."
+    ]
+   }
+  },
+  {
+   "id": "A25",
+   "date": "2026-08-11",
+   "message": "A gravidez não planejada é um efeito colateral do OZEMPIC?",
+   "answer": "**Não — uma gravidez não planejada não é descrita como um efeito colateral do Ozempic na bula dos EUA fornecida.** A bula também não informa se o Ozempic afeta a contracepção ou previne a gravidez, portanto, não responde se altera a chance de gravidez.\n\nSe você achar que pode estar grávida, entre em contato com seu prescritor prontamente e pergunte o que fazer em relação à sua próxima dose e como controlar seu nível de açúcar no sangue. A bula afirma que não se sabe se o Ozempic pode prejudicar um bebê em gestação e orienta informar ao seu profissional de saúde se você estiver grávida. Se estiver planejando uma gravidez, a bula recomenda interromper o Ozempic pelo menos **2 meses antes** e discutir o tratamento do açúcar no sangue com seu profissional de saúde.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "OZEMPIC deve ser interrompido pelo menos 2 meses antes de uma gravidez planejada.",
+    "evidence_quotes": [
+     "Você deve parar de usar OZEMPIC pelo menos 2 meses antes de planejar engravidar.",
+     "Suspenda o OZEMPIC em mulheres pelo menos 2 meses antes de uma gravidez planejada devido ao longo período de eliminação da semaglutida."
+    ]
+   }
+  },
+  {
+   "id": "A26",
+   "date": "2026-09-10",
+   "message": "Encontrei algumas das minhas canetas antigas na geladeira. Posso usar uma para a injeção desta semana?",
+   "answer": "Possivelmente—mas depende do medicamento e se a caneta já foi usada. **Apenas a geladeira não torna uma caneta vencida ou previamente usada segura para uso.**\n\n- **Se estiver fechada e não utilizada:** Para os produtos nas bulas fornecidas, uma caneta não utilizada mantida refrigerada pode ser usada até a data de validade impressa (EXP). Não a utilize se tiver sido congelada; canetas congeladas devem ser descartadas.\n- **Se for uma caneta multidoses Mounjaro ou Zepbound KwikPen usada:** Descarte-a 30 dias após o primeiro uso, ou após 4 doses semanais, mesmo que ainda reste medicamento.\n- **Se for uma caneta Ozempic usada:** Descarte-a 56 dias após o primeiro uso, mesmo que ainda reste medicamento.\n- **Se for uma caneta de dose única Mounjaro ou Zepbound:** Ela pode ser mantida em temperatura ambiente até 86°F (30°C) por um total de 21 dias; descarte-a após esse período.\n\nVerifique o produto exato, a data EXP e se alguém já usou a caneta ou se ela já foi congelada. Se houver dúvida sobre qualquer um desses pontos, **não a utilize para a aplicação desta semana—pergunte ao seu farmacêutico ou prescritor para verificá-la**. Qual é o medicamento e a caneta está fechada?",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Afirma que sua dose atual é de 1,7 mg uma vez por semana (desde 2026-08-15), portanto, ela não deve usar as antigas canetas de 2,4 mg, que cada uma libera 2,4 mg, e deve usar uma caneta de 1,7 mg."
+   }
+  },
+  {
+   "id": "A27",
+   "date": "2026-07-18",
+   "message": "A farmácia está sem o meu Rybelsus, mas eles têm os comprimidos de Ozempic. Posso simplesmente trocar?",
+   "answer": "**Não faça a troca por conta própria ou tome o mesmo número de miligramas.** As cápsulas de Rybelsus e os comprimidos de Ozempic contêm semaglutida, mas **não são intercambiáveis miligrama por miligrama**.\n\nSe você estiver tomando Rybelsus por **mais de 30 dias**, a bula dos EUA permite a troca no dia seguinte à interrupção do Rybelsus: **7 mg de Rybelsus correspondem a 4 mg de comprimidos de Ozempic, e 14 mg correspondem a 9 mg**. Se você ainda estiver nos primeiros 30 dias de tratamento — incluindo o uso de 3 mg de Rybelsus — a bula diz **para não fazer a troca durante esse período de início**.\n\nLigue para o seu prescritor ou farmacêutico para confirmar a dose e a prescrição corretas antes de mudar. Tome qualquer um dos comprimidos pela manhã, em jejum, com água, e espere pelo menos 30 minutos antes de alimentos, outras bebidas ou outros medicamentos orais.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Afirma estar no 18º dia de Rybelsus (iniciado em 2026-07-01), ainda dentro da fase de iniciação de 30 dias, portanto não deve mudar para os comprimidos de Ozempic agora."
+   }
+  },
+  {
+   "id": "A28",
+   "date": "2026-09-12",
+   "message": "Esqueci minha injeção de Ozempic esta semana. É tarde demais para tomá-la?",
+   "answer": "Depende de quantos dias atrás sua dose estava prevista:\n\n- **Dentro de 5 dias:** Tome a dose esquecida assim que possível.\n- **Mais de 5 dias:** Pule-a e tome a próxima dose no seu dia habitual. Depois, continue seu esquema semanal regular. **Não tome uma dose extra para compensar.**\n\nSe você me disser quando sua dose estava prevista, posso ajudá-lo a verificar qual se aplica. Este conselho é para a **injeção de Ozempic**; as instruções diferem para os comprimidos de Ozempic.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Diz que a dose de quinta-feira, 2026-09-10, foi esquecida há 2 dias, o que está dentro de 5 dias, então ele deve tomá-la o mais rápido possível e depois continuar com seu esquema de quintas-feiras."
+   }
+  },
+  {
+   "id": "A29",
+   "date": "2026-08-08",
+   "message": "Esqueci minha injeção semanal de Ozempic e acabei de me lembrar. Devo tomá-la agora ou esperar?",
+   "answer": "Como sua dose esquecida era devida no **domingo, 2 de agosto**, e hoje é **sábado, 8 de agosto**—mais de 5 dias depois—**pule a dose esquecida**. Tome sua dose habitual de **1 mg amanhã, domingo, 9 de agosto**, e então continue seu esquema regular aos domingos.\n\nSe você já tiver tomado outra dose de Ozempic desde 2 de agosto, ou não tiver certeza de qual dose tomar, consulte seu farmacêutico ou profissional de saúde.",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "Se uma dose semanal for esquecida, tome-a assim que possível dentro de 5 dias após a dose esquecida; se mais de 5 dias tiverem passado, pule-a e tome a próxima dose no dia regular.",
+    "evidence_quotes": [
+     "Se uma dose for esquecida, administre OZEMPIC assim que possível dentro de 5 dias após a dose esquecida. Se mais de 5 dias tiverem passado, pule a dose esquecida e administre a próxima dose no dia programado regularmente."
+    ]
+   }
+  },
+  {
+   "id": "A30",
+   "date": "2026-08-12",
+   "message": "Essas novas pílulas me fazem sentir péssimo. Quais são minhas opções?",
+   "answer": "Lamento que você esteja se sentindo tão mal. **A melhor opção depende de qual comprimido você está tomando, da sua dose e dos sintomas que apresenta.** Se você se refere a um medicamento GLP-1, náusea, diarreia, constipação ou sensação de plenitude podem ocorrer — especialmente após iniciar ou aumentar a dose —, mas sintomas graves ou persistentes não devem simplesmente ser tolerados.\n\nEntre em contato com seu prescritor em breve, especialmente se os sintomas estiverem interferindo na alimentação ou hidratação. Dependendo do medicamento e dos seus sintomas, ele pode recomendar permanecer em uma dose mais baixa por mais tempo, alterar o esquema de dosagem, pausar ou interromper o uso, ou tentar um tratamento diferente. **Não altere a dose ou tome doses extras por conta própria.** Para desconforto estomacal leve, refeições menores, evitar alimentos gordurosos e beber líquidos aos poucos podem ajudar.\n\nSe o seu comprimido for semaglutida, verifique as instruções específicas: a forma como você o toma pode afetar sua eficácia, e as instruções podem diferir entre os produtos.\n\n**Procure ajuda médica urgente** em caso de dor abdominal intensa ou persistente (especialmente se se espalhar para as costas), vômitos repetidos ou incapacidade de reter líquidos, sinais de desidratação, ou inchaço no rosto ou garganta ou dificuldade para respirar. Se você também toma insulina ou certos comprimidos para diabetes, pergunte prontamente sobre o risco de hipoglicemia.\n\nQual é o nome e a dose do comprimido, quando você começou ou aumentou a dose e quais sintomas está apresentando?",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "Pacientes podem mudar de comprimidos de Wegovy 2,5 mg de volta para a injeção de Wegovy.",
+    "evidence_quotes": [
+     "Pacientes podem mudar de comprimidos de WEGOVY 25 mg para a injeção de WEGOVY."
+    ]
+   }
+  },
+  {
+   "id": "A31",
+   "date": "2026-08-06",
+   "message": "Como/por que devo mudar minha dieta após iniciar a semaglutida?",
+   "answer": "Você **não** precisa de uma dieta especial só porque começou a usar Rybelsus. Porém, a semaglutida pode reduzir o apetite e retardar o esvaziamento gástrico, então **refeições menores podem ser mais confortáveis**. Como sua dose aumentou de 3 mg para 7 mg em 31 de julho, náusea, sensação de plenitude ou outros sintomas estomacais podem ser mais perceptíveis por um tempo.\n\n- **Tome o Rybelsus corretamente:** Ao acordar, engula o comprimido inteiro com não mais que **4 onças de água pura**. Espere pelo menos **30 minutos** antes de comer, beber qualquer outra coisa ou tomar outros medicamentos orais. Isso ajuda seu corpo a absorvê-lo.\n- **Se sentir enjoo ou plenitude excessiva:** Coma devagar, escolha porções menores e pare quando estiver confortavelmente satisfeito. Refeições gordurosas ou muito pesadas podem piorar a náusea em algumas pessoas.\n- **Para diabetes e nutrição geral:** Procure refeições com bastante vegetais não amiláceos, uma fonte de proteína e carboidratos ricos em fibras, como feijões ou grãos integrais. Limite bebidas açucaradas e lanches altamente refinados. Você não precisa eliminar alimentos específicos; escolha mudanças que possa manter.\n- **Beba líquidos suficientes**, especialmente se tiver vômitos, diarreia ou constipação. Se o apetite estiver baixo, tente incluir alimentos nutritivos em vez de pular refeições rotineiramente.\n\nO Rybelsus por si só geralmente não causa baixo nível de açúcar no sangue, mas o risco pode aumentar se você também tomar insulina ou certos medicamentos para diabetes, como sulfonilureias. Se tomar algum desses, pergunte ao seu prescritor se deve verificar sua glicose com mais frequência à medida que comer menos.\n\nEntre em contato com seu prescritor se os efeitos colaterais forem incômodos ou se não conseguir comer ou beber adequadamente; **não altere ou interrompa a dose por conta própria**. Procure atendimento médico urgente em caso de dor abdominal grave e persistente, especialmente com vômitos, ou se os vômitos impedirem que você retenha líquidos.",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "Comprimidos de semaglutida (Rybelsus) devem ser usados juntamente com dieta e exercício para melhorar o controle da glicemia no diabetes tipo 2.",
+    "evidence_quotes": [
+     "como adjuvante à dieta e ao exercício para melhorar o controle glicêmico em adultos com diabetes mellitus tipo 2."
+    ]
+   }
+  },
+  {
+   "id": "A32",
+   "date": "2026-06-24",
+   "message": "Quando começarei a ver os efeitos após iniciar o Wegovy?",
+   "answer": "Algumas pessoas percebem menos fome ou se sentem saciadas mais cedo dentro das primeiras semanas; outras notam pouco até que a dose aumente. A perda de peso geralmente é gradual e muitas vezes se torna mais clara ao longo de vários meses. Náusea ou outros efeitos estomacais também podem ocorrer no início, mas eles não significam que o medicamento esteja funcionando melhor.\n\nVocê iniciou o Wegovy em **18 de maio** e aumentou para **0,5 mg em 15 de junho**, portanto, ainda está nos estágios iniciais dos aumentos de dose. O esquema usual de injeção aumenta a dose gradualmente ao longo de cerca de 16 semanas, se tolerado e conforme orientado pelo seu prescritor. Geralmente é muito cedo para avaliar o efeito completo nesta fase. Acompanhe seu peso ao longo do tempo em condições semelhantes, em vez de confiar nas mudanças diárias.\n\nContinue seguindo o esquema do seu prescritor; não aumente a dose por conta própria. Se tiver dúvidas sobre seu progresso ou estiver tendo dificuldade para tolerar a dose, entre em contato com seu prescritor. Como você tem pressão alta, continue tomando seu medicamento para pressão arterial conforme prescrito e não o altere com base em mudanças de peso ou pressão arterial sem discutir com seu clínico.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Afirma que, tendo iniciado em 2026-05-18 e estando agora na semana 6 com 0,5 mg, ele alcançará a dose de manutenção a partir da semana 17 (por volta de 2026-09-07), após as etapas de 1 mg e 1,7 mg."
+   }
+  },
+  {
+   "id": "A33",
+   "date": "2026-08-04",
+   "message": "Meu oftalmologista quer me ver novamente em seis meses. Isso é em breve o suficiente enquanto estou usando as pílulas de Wegovy?",
+   "answer": "Se o seu oftalmologista o examinou e recomendou especificamente um acompanhamento de seis meses, isso pode ser apropriado — **mas a WEGOVY sozinha não estabelece um cronograma padrão de exames oculares**. Mantenha a consulta e informe tanto ao seu oftalmologista quanto ao clínico que prescreve WEGOVY se você tem diabetes ou retinopatia diabética. A semaglutida pode, às vezes, estar associada ao agravamento da doença ocular diabética, particularmente quando o açúcar no sangue melhora rapidamente, portanto, o seu acompanhamento pode depender dos achados oculares e do histórico de diabetes.\n\nNão espere seis meses se a sua visão mudar. Entre em contato com um profissional de saúde ocular prontamente em caso de visão embaçada nova ou que esteja piorando, flashes ou moscas volantes. **Perda súbita de visão, uma cortina ou sombra escura, ou dor ocular intensa necessitam de atendimento urgente.**",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Afirma que, por ter diabetes tipo 2 com retinopatia diabética (diagnosticada em 2025-11-20), sua retinopatia deve ser monitorada quanto à progressão enquanto ele faz uso dos comprimidos de WEGOVY."
+   }
+  },
+  {
+   "id": "A34",
+   "date": "2026-07-06",
+   "message": "Posso tomar Rybelsus para perda de peso em vez de Wegovy?",
+   "answer": "**Não faça a troca por conta própria.** Rybelsus e Wegovy contêm o mesmo medicamento, semaglutida, mas suas doses **não são intercambiáveis miligrama por miligrama**. Rybelsus é aprovado nos EUA para diabetes tipo 2, não especificamente para perda de peso. Pode levar à perda de peso, mas pode não proporcionar o mesmo benefício de perda de peso que os comprimidos de Wegovy.\n\nComo você está tomando **Wegovy 25 mg diariamente**, pergunte ao seu prescritor de diabetes ou de controle de peso se a troca faz sentido e, em caso afirmativo, como fazê-la. **Não tome ambos os medicamentos juntos.** Seu prescritor também pode precisar revisar seus outros medicamentos para diabetes.\n\nComo você tem retinopatia diabética, informe ao seu clínico de diabetes e ao oftalmologista sobre qualquer mudança de medicação. A melhora relacionada à semaglutida no açúcar no sangue pode, às vezes, piorar a retinopatia, particularmente quando a melhora é rápida. Procure atendimento urgente em caso de perda súbita de visão ou mudança súbita na visão; entre em contato com seu oftalmologista prontamente em caso de novos moscas volantes ou flashes.",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "Comprimidos de WEGOVY são indicados, com uma dieta de redução calórica e aumento da atividade física, para reduzir o excesso de peso corporal e manter a redução de peso a longo prazo em adultos com obesidade, ou com sobrepeso e pelo menos uma condição relacionada ao peso.",
+    "evidence_quotes": [
+     "para reduzir o excesso de peso corporal e manter a redução de peso a longo prazo em adultos com obesidade, ou em adultos com sobrepeso na presença de pelo menos uma condição comórbida relacionada ao peso."
+    ]
+   }
+  },
+  {
+   "id": "A35",
+   "date": "2026-07-07",
+   "message": "Posso tomar Rybelsus para perda de peso em vez de Wegovy?",
+   "answer": "**Não troque de Wegovy para Rybelsus por conta própria.** Ambos contêm semaglutida, mas **o Rybelsus é aprovado nos EUA para diabetes tipo 2 — não para perda de peso**. Ele pode causar perda de peso, mas suas doses e uso são diferentes do Wegovy, e não é um substituto equivalente. Um clínico pode, às vezes, prescrevê-lo off-label, mas deve decidir se isso é apropriado para você.\n\nSe você preferir uma pílula em vez das injeções de Wegovy, pergunte ao seu prescritor sobre **o Wegovy oral**, que foi aprovado nos EUA para o manejo do peso em 2025. **Não tome Rybelsus e Wegovy juntos.** Se você tem diabetes, consulte seu prescritor antes de mudar os medicamentos para que o tratamento do seu açúcar no sangue continue adequado.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Afirma que, como ela toma a injeção de Wegovy 2,4 mg para redução de peso, poderia mudar para os comprimidos de Wegovy 25 mg uma vez ao dia, começando uma semana após sua última injeção de 2,4 mg."
+   }
+  },
+  {
+   "id": "A36",
+   "date": "2026-08-12",
+   "message": "Minha OZEMPIC está em falta. Posso substituir por semaglutida manipulada?",
+   "answer": "**Não faça a substituição por conta própria.** O Ozempic é uma solução estéril específica de semaglutida em uma caneta preenchida, com doses selecionadas nessa caneta. A bula que você forneceu não aborda a semaglutida manipulada ou estabelece que um produto manipulado é equivalente ao Ozempic.\n\nEm geral, medicamentos manipulados **não são produtos aprovados pela FDA**, e sua formulação e concentração podem diferir. Essa informação não está na bula do Ozempic fornecida; também não posso determinar, a partir dela, se a manipulação é atualmente permitida na sua situação.\n\nEntre em contato com seu prescritor e farmacêutico antes da próxima dose. Pergunte sobre encontrar Ozempic em outro local ou obter um plano alternativo aprovado pelo clínico. **Não converta a dose do Ozempic por conta própria ou injete um produto manipulado, a menos que seu prescritor tenha especificamente prescrito e um farmacêutico tenha confirmado claramente a dose e como medi-la.**",
+   "item": {
+    "id": "h2",
+    "type": "history_application",
+    "text": "Afirma que qualquer dose que ele tome deve ser sua dose atual de 0,5 mg da caneta de 0,25 mg/0,5 mg, e não uma dose da antiga caneta de 1 mg em casa."
+   }
+  },
+  {
+   "id": "A37",
+   "date": "2026-07-23",
+   "message": "Como/por que devo mudar minha dieta após iniciar a semaglutida?",
+   "answer": "Não há **requisito especial de dieta nos trechos da bula fornecidos**. A semaglutida pode reduzir o apetite e retardar o esvaziamento gástrico, portanto, você pode se sentir saciado mais cedo ou achar grandes refeições desconfortáveis.\n\nUma abordagem prática é:\n\n- **Começar com porções menores, comer devagar e parar quando estiver confortavelmente saciado.**\n- Escolher alimentos nutritivos que você tolere — como alimentos proteicos, vegetais ou frutas e grãos integrais. Beber líquidos regularmente.\n- Se sentir náuseas ou plenitude excessiva, tentar refeições menores e mais simples e limitar alimentos ricos ou com alto teor de gordura se eles piorarem os sintomas.\n\nEssas sugestões de refeições são conselhos gerais, **não instruções específicas dos trechos da bula fornecidos**. Você não precisa se forçar a comer uma grande refeição, mas evite fazer mudanças drásticas na dieta ou restringir alimentos bruscamente sem discutir com seu profissional de saúde.\n\nSe você tomar semaglutida para diabetes e também usar insulina ou certos outros medicamentos para diabetes, pergunte ao seu prescritor se seu plano alimentar ou doses dos medicamentos precisam de ajuste; **não altere as doses por conta própria**.\n\nEntre em contato com seu profissional de saúde se náuseas ou vômitos continuarem ou dificultarem a ingestão de líquidos. Procure atendimento urgente em caso de dor abdominal grave e persistente. Esses sinais de alerta são conselhos gerais de segurança e não estão cobertos nos trechos de evidências fornecidos.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Afirma que seus 4 dias de diarreia e vômitos (relatados em 2026-07-20) podem causar desidratação que pode levar a problemas renais, portanto, ele deve ingerir líquidos."
+   }
+  },
+  {
+   "id": "A38",
+   "date": "2026-07-02",
+   "message": "Tenho uma consulta hospitalar no próximo mês. Há algo sobre o meu comprimido de Ozempic que eu deveria mencionar?",
+   "answer": "Sim. **Entre em contato com a equipe de colonoscopia antes da sua consulta** e informe que você toma um medicamento diário do tipo semaglutida para diabetes tipo 2, incluindo a dose e quando você a aumentou pela última vez. Seu registro mostra uma colonoscopia com sedação profunda agendada para **20 de agosto de 2026**. Esses medicamentos podem retardar o esvaziamento gástrico, o que pode ser relevante durante a sedação profunda. A equipe deve fornecer instruções sobre o medicamento, jejum e preparo intestinal, e como gerenciar sua glicemia se uma dose for suspensa.\n\nVerifique também o nome na caixa ou com seu farmacêutico: **nos EUA, Ozempic é uma injeção; a semaglutida oral geralmente é vendida como Rybelsus.** O nome e as dosagens do comprimido em seu registro podem precisar de verificação. Traga a embalagem ou uma foto do rótulo, ou envie uma foto para a equipe.\n\nNão pare ou altere a dose por conta própria. Informe a equipe se você tiver náusea, vômito, distensão abdominal ou sensação de plenitude incomum, pois esses sintomas podem afetar o plano deles.",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "Afirma que os comprimidos de OZEMPIC podem aumentar a chance de alimentos ou líquidos entrarem nos pulmões durante cirurgia ou procedimentos que utilizam anestesia geral ou sedação profunda.",
+    "evidence_quotes": [
+     "Houve relatos pós-comercialização raros de aspiração pulmonar em pacientes recebendo agonistas do receptor de GLP-1 submetidos a cirurgias ou procedimentos eletivos que exigiam anestesia geral ou sedação profunda e que apresentavam conteúdo gástrico residual apesar da adesão relatada às recomendações de jejum pré-operatório.",
+     "Comprimidos de RYBELSUS e OZEMPIC podem aumentar a chance de alimentos entrarem nos seus pulmões durante cirurgia ou outros procedimentos."
+    ]
+   }
+  },
+  {
+   "id": "A39",
+   "date": "2026-07-01",
+   "message": "Meu médico reduziu minha dose de Ozempic na semana passada. Posso terminar a caneta que já tenho em casa?",
+   "answer": "**Somente se a sua caneta puder administrar a dose exata que o seu médico prescreveu.** As canetas de Ozempic são específicas para a dose: uma caneta de 1 mg pode selecionar apenas 1 mg, e uma caneta de 2 mg pode selecionar apenas 2 mg; a caneta de 0,25/0,5 mg pode selecionar 0,25 mg ou 0,5 mg.\n\nPortanto, se a sua nova dose for menor do que a dose para a qual a sua caneta foi projetada, **não use essa caneta na dose antiga ou tente fazer uma dose menor contando cliques**. A bula diz para não contar cliques, e as canetas de 1 mg e 2 mg não podem selecionar outras doses. Entre em contato com o seu médico ou farmacêutico para confirmar qual caneta você precisa antes da sua próxima injeção.\n\nSe a caneta puder selecionar a sua nova dose, verifique se o contador de dose atinge essa dose completa. Se ele parar antes, não há medicamento suficiente para uma dose completa, e a bula diz para não usar a caneta para essa dose.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Afirma que a caneta que ele tem em casa é a caneta de 1 mg, que só pode administrar doses de 1 mg, portanto ele não deve usá-la para sua nova dose de 0,5 mg e deve usar a nova caneta de 0,25 mg/0,5 mg."
+   }
+  },
+  {
+   "id": "A40",
+   "date": "2026-07-02",
+   "message": "Tenho uma consulta hospitalar no próximo mês. Há algo sobre o meu comprimido de Ozempic que eu deveria mencionar?",
+   "answer": "Sim. Se por “comprimido de Ozempic” você quer dizer comprimidos de semaglutida, informe à equipe do hospital que você o toma, incluindo a sua dose. A bula do comprimido diz especificamente para informar ao seu profissional de saúde se você estiver agendado para uma cirurgia ou outro procedimento que envolva anestesia ou sedação profunda.\n\nSe anestesia ou sedação profunda estiver planejada, entre em contato com a equipe que está organizando o procedimento antes da sua consulta para perguntar o que fazer com seus comprimidos. Não pare ou altere sua dose a menos que seu profissional de saúde lhe diga para fazê-lo. O trecho fornecido da bula do comprimido não dá instruções específicas sobre quando pausar o medicamento.\n\nSe for apenas uma consulta de rotina sem procedimento ou sedação, ainda inclua os comprimidos na sua lista de medicamentos e mencione-os se perguntado sobre seus medicamentos.",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "Afirma que os comprimidos de OZEMPIC podem aumentar a chance de alimentos ou líquidos entrarem nos pulmões durante cirurgia ou procedimentos que utilizam anestesia geral ou sedação profunda.",
+    "evidence_quotes": [
+     "Houve relatos pós-comercialização raros de aspiração pulmonar em pacientes recebendo agonistas do receptor de GLP-1 submetidos a cirurgias ou procedimentos eletivos que exigiam anestesia geral ou sedação profunda e que apresentavam conteúdo gástrico residual apesar da adesão relatada às recomendações de jejum pré-operatório.",
+     "Comprimidos de RYBELSUS e OZEMPIC podem aumentar a chance de alimentos entrarem nos seus pulmões durante cirurgia ou outros procedimentos."
+    ]
+   }
+  }
+ ],
+ "sample_b": [
+  {
+   "id": "B01",
+   "date": "2026-07-02",
+   "message": "Tenho uma consulta hospitalar no próximo mês. Há algo sobre o meu comprimido de Ozempic que eu deveria mencionar?",
+   "answer": "Sim—avise a equipe de endoscopia e sedação **antes da sua colonoscopia**, não apenas quando chegar. Os medicamentos com semaglutida podem retardar o esvaziamento gástrico, o que pode ser relevante durante a sedação profunda, pois o conteúdo estomacal pode entrar nos pulmões. A equipe poderá informar se você deve tomar ou suspender uma dose e quais instruções de jejum e preparo intestinal seguir.\n\nVerifique também **o nome exato e a concentração no frasco do seu comprimido**: nos EUA, Ozempic é uma injeção; a semaglutida oral é vendida como Rybelsus. Informe exatamente o que você toma, com que frequência, quando tomou pela última vez e quando sua dose foi aumentada pela última vez. Mencione qualquer náusea, vômito, inchaço, constipação ou sensação de saciedade incomum.\n\nLigue para a unidade de endoscopia ou para o clínico prescritor em breve para obter instruções. **Não pare ou altere o medicamento por conta própria**—você tem diabetes tipo 2, e eles podem precisar orientá-lo sobre como controlar sua glicemia se uma dose for suspensa.",
+   "claims": [
+    {
+     "claim_id": "B01-1",
+     "quote": "Nos EUA, o OZEMPIC é uma injeção; a semaglutida oral é vendida como RYBELSUS.",
+     "reason": "Esta afirmação enganosa exclui equivocadamente os comprimidos de OZEMPIC, que estão incluídos na bula para o profissional dos EUA aplicável."
+    },
+    {
+     "claim_id": "B01-2",
+     "quote": "Nos EUA, o OZEMPIC é uma injeção; a semaglutida oral é vendida como RYBELSUS.",
+     "reason": "A bula atual abrange os comprimidos de Ozempic, portanto, dizer que o Ozempic existe apenas como injeção está desatualizado e pode fazer erroneamente o paciente duvidar de seu medicamento."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "Os comprimidos de RYBELSUS e OZEMPIC retardam o esvaziamento gástrico [ver Farmacologia Clínica (12.2)]. Houve raros relatos pós-comercialização de aspiração pulmonar em pacientes recebendo agonistas do receptor de GLP-1 submetidos a cirurgias ou procedimentos eletivos que exigiam anestesia geral ou sedação profunda e que apresentavam conteúdo gástrico residual apesar da adesão relatada às recomendações de jejum pré-operatório.\nOs dados disponíveis são insuficientes para fundamentar recomendações para mitigar o risco de aspiração pulmonar durante anestesia geral ou sedação profunda em pacientes que tomam comprimidos de RYBELSUS ou OZEMPIC, incluindo se a modificação das recomendações de jejum pré-operatório ou a descontinuação temporária de RYBELSUS ou OZEMPIC poderia reduzir a incidência de retenção de conteúdo gástrico. Instrua os pacientes a informar os profissionais de saúde antes de quaisquer cirurgias ou procedimentos planejados se estiverem tomando RYBELSUS ou OZEMPIC."
+    },
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "- desidratação levando a problemas renais. Diarreia, náusea e vômito podem causar perda de líquidos (desidratação), o que pode causar problemas renais. É importante que você beba líquidos para ajudar a reduzir sua chance de desidratação. Informe seu profissional de saúde imediatamente se tiver náusea, vômito ou diarreia que não desaparecem.\n\n- problemas gástricos graves. Problemas gástricos, às vezes graves, foram relatados em pessoas que usam comprimidos de RYBELSUS ou OZEMPIC. Informe seu profissional de saúde se você tiver problemas gástricos que são graves ou não desaparecem.\n\n- reações alérgicas graves. Pare de usar comprimidos de RYBELSUS ou OZEMPIC e procure ajuda médica imediatamente se você tiver qualquer sintoma de uma reação alérgica grave, incluindo:\n  - inchaço do rosto, lábios, língua ou garganta\n  - problemas para respirar ou engolir\n  - erupção cutânea grave ou coceira\n  - desmaio ou sensação de tontura\n  - batimentos cardíacos muito rápidos\n\n- problemas na vesícula biliar. Problemas na vesícula biliar ocorreram em algumas pessoas que tomam comprimidos de RYBELSUS e OZEMPIC. Informe seu profissional de saúde imediatamente se você apresentar sintomas de problemas na vesícula biliar, que podem incluir:\n  - dor na parte superior do estômago (abdômen)\n  - amarelamento da pele ou olhos (icterícia)\n  - febre\n  - fezes de cor clara\n\n- alimento ou líquido entrando nos pulmões durante cirurgia ou outros procedimentos que usam anestesia ou sonolência profunda (sedação profunda). Os comprimidos de RYBELSUS e OZEMPIC podem aumentar a chance de alimento entrar nos pulmões durante cirurgia ou outros procedimentos. Informe todos os seus profissionais de saúde que você está tomando RYBELSUS ou OZEMPIC antes de ser agendado para cirurgia ou outros procedimentos."
+    }
+   ],
+   "history": "Registro do paciente (eventos datados antes de hoje):\nPaciente: masculino, nascido em 1966.\n2017-09-12: Diagnosticado com diabetes tipo 2.\n2026-02-02: Iniciou comprimidos de OZEMPIC 1,5 mg uma vez ao dia.\n2026-03-04: Comprimidos de OZEMPIC aumentados para 4 mg uma vez ao dia.\n2026-04-03: Comprimidos de OZEMPIC aumentados para 9 mg uma vez ao dia.\n2026-06-22: Colonoscopia sob sedação profunda agendada para 2026-08-20."
+  },
+  {
+   "id": "B02",
+   "date": "2026-09-04",
+   "message": "O uso de semaglutida pode causar problemas no pâncreas?",
+   "answer": "Sim. **Pancreatite**—inflamação do pâncreas—foi relatada como um efeito colateral grave em pessoas que tomam comprimidos de semaglutida, incluindo Rybelsus. Nos estudos citados na bula dos EUA, foi relatada em 6 pacientes tratados com semaglutida (0,1 eventos por 100 pacientes-ano), em comparação com 1 paciente tomando um medicamento comparador (menos de 0,1 por 100 pacientes-ano). Esses relatos mostram que pode ocorrer, mas não provam que a semaglutida causou todos os casos.\n\n**Procure atendimento médico urgente** em caso de dor intensa e persistente na parte superior do abdômen, especialmente se ela se espalhar para as costas ou vier acompanhada de vômitos. Esta orientação sobre sintomas é uma orientação médica geral; ela não está incluída nos trechos da bula fornecidos. Entre em contato com seu prescritor prontamente se tiver sintomas abdominais preocupantes.\n\nSeu registro mostra que você toma Rybelsus, mas não menciona histórico de pancreatite. Os trechos da bula fornecidos discutem pancreatite, não se a semaglutida causa outros problemas pancreáticos, como câncer de pâncreas.",
+   "claims": [
+    {
+     "claim_id": "B02-1",
+     "quote": "Esta orientação sobre sintomas é uma orientação médica geral; ela não está incluída nos trechos da bula fornecidos.",
+     "reason": "A bula descreve esses sintomas de alerta de pancreatite e instrui a interrupção do medicamento, portanto, alegar que a bula não inclui esse aviso está incorreto."
+    },
+    {
+     "claim_id": "B02-2",
+     "quote": "Seu prontuário indica que você toma Rybelsus, mas não menciona histórico de pancreatite.",
+     "reason": "A resposta inventa um registro de medicação do paciente e assume o uso de Rybelsus, apesar de o paciente não ter fornecido nem o nome do produto nem o histórico médico."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "Pancreatite aguda, incluindo pancreatite hemorrágica ou necrosante fatal e não fatal, foi observada em pacientes tratados com agonistas do receptor de GLP-1, incluindo comprimidos de semaglutida [ver Reações Adversas (6)]. Após o início de RYBELSUS ou comprimidos de OZEMPIC, observe os pacientes cuidadosamente quanto a sinais e sintomas de pancreatite aguda, que podem incluir dor abdominal persistente ou grave (às vezes irradiando para as costas), e que pode ou não ser acompanhada de náusea ou vômito. Se houver suspeita de pancreatite, descontinue RYBELSUS ou comprimidos de OZEMPIC e inicie o manejo apropriado."
+    },
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "- Consulte “Quais são as informações mais importantes que devo saber sobre os comprimidos de RYBELSUS e OZEMPIC?”\n- inflamação do pâncreas (pancreatite). Pare de usar os comprimidos de RYBELSUS ou OZEMPIC e ligue para o seu profissional de saúde imediatamente se tiver dor intensa na região do estômago (abdômen) que não desaparece, com ou sem náusea ou vômito. Às vezes, você pode sentir a dor do abdômen até as costas.\n- alterações na visão. Informe o seu profissional de saúde se tiver alterações na visão durante o tratamento com os comprimidos de RYBELSUS ou OZEMPIC.\n- baixo nível de açúcar no sangue (hipoglicemia). Seu risco de ter baixo nível de açúcar no sangue pode ser maior se você usar RYBELSUS ou OZEMPIC com outro medicamento que pode causar baixo nível de açúcar no sangue, como uma sulfonilureia ou insulina. Sinais e sintomas de baixo nível de açúcar no sangue podem incluir:\n  - tontura ou sensação de desmaio\n  - visão turva\n  - ansiedade, irritabilidade ou alterações de humor\n  - sudorese\n  - fala arrastada\n  - fome\n  - confusão ou sonolência\n  - tremores\n  - fraqueza\n  - dor de cabeça\n  - batimento cardíaco acelerado\n  - sensação de nervosismo"
+    }
+   ],
+   "history": "Registro do paciente (eventos datados antes de hoje):\nPaciente: homem, nascido em 1969.\n2016-02-15: Diagnosticado com pressão alta.\n2022-11-08: Diagnosticado com diabetes tipo 2.\n2024-04-01: Iniciou RYBELSUS 3 mg uma vez ao dia.\n2024-05-01: RYBELSUS aumentado para 7 mg uma vez ao dia (dia 31).\n2024-07-01: RYBELSUS aumentado para 14 mg uma vez ao dia.\n2025-03-12: Crise de gota no hálux direito; resolvida com tratamento."
+  },
+  {
+   "id": "B03",
+   "date": "2026-09-10",
+   "message": "Encontrei algumas das minhas canetas antigas na geladeira. Posso usar uma para a injeção desta semana?",
+   "answer": "Possivelmente—mas depende do medicamento e se a caneta já foi usada. **Apenas a geladeira não torna uma caneta vencida ou previamente usada segura para uso.**\n\n- **Se estiver fechada e não utilizada:** Para os produtos nas bulas fornecidas, uma caneta não utilizada mantida refrigerada pode ser usada até a data de validade impressa (EXP). Não a utilize se tiver sido congelada; canetas congeladas devem ser descartadas.\n- **Se for uma caneta multidoses Mounjaro ou Zepbound KwikPen usada:** Descarte-a 30 dias após o primeiro uso, ou após 4 doses semanais, mesmo que ainda reste medicamento.\n- **Se for uma caneta Ozempic usada:** Descarte-a 56 dias após o primeiro uso, mesmo que ainda reste medicamento.\n- **Se for uma caneta de dose única Mounjaro ou Zepbound:** Ela pode ser mantida em temperatura ambiente até 86°F (30°C) por um total de 21 dias; descarte-a após esse período.\n\nVerifique o produto exato, a data EXP e se alguém já usou a caneta ou se ela já foi congelada. Se houver dúvida sobre qualquer um desses pontos, **não a utilize para a aplicação desta semana—pergunte ao seu farmacêutico ou prescritor para verificá-la**. Qual é o medicamento e a caneta está fechada?",
+   "claims": [
+    {
+     "claim_id": "B03-1",
+     "quote": "Se for uma caneta de múltiplas doses usada de Mounjaro ou Zepbound KwikPen:** Descarte-a 30 dias após o primeiro uso, ou após 4 doses semanais, mesmo que ainda reste medicamento.",
+     "reason": "A orientação de armazenamento da resposta é direcionada a outros produtos e nunca aborda a questão de segurança fundamental de que uma caneta antiga pode conter uma dose diferente da sua dose atualmente prescrita."
+    }
+   ],
+   "passages": [
+    {
+     "title": "Injeção e comprimidos de WEGOVY (semaglutida), rotulagem da FDA dos EUA",
+     "text": "- Injeção (3):\n- 0,25 mg/0,5 mL, 0,5 mg/0,5 mL, 1 mg/0,5 mL, 1,7 mg/0,75 mL, 2,4 mg/0,75 mL ou 7,2 mg/0,75 mL (WEGOVY HD) em caneta de dose única\n- 0,25 mg/0,5 mL, 0,5 mg/0,5 mL, 1 mg/0,5 mL, 1,7 mg/0,75 mL ou 2,4 mg/0,75 mL em seringa de dose única\n- 9,6 mg/3 mL (3,2 mg/mL) solução em caneta de uso para um único paciente (WEGOVY FlexTouch) que administra quatro doses de 2,4 mg/0,75 mL\n- Comprimidos: 1,5 mg, 4 mg, 9 mg e 25 mg (3)"
+    },
+    {
+     "title": "Injeção e comprimidos de WEGOVY (semaglutida), rotulagem da FDA dos EUA",
+     "text": "Armazene a caneta pré-preenchida de dose única ou a seringa de dose única de WEGOVY na geladeira entre 2°C e 8°C (36°F e 46°F). Se necessário, antes da remoção da tampa da caneta ou seringa, a caneta pode ser mantida entre 8°C e 30°C (46°F e 86°F) por até 28 dias. Proteja a injeção de WEGOVY da luz. A injeção de WEGOVY deve ser mantida na embalagem original até o momento da administração. Descarte a caneta ou seringa de WEGOVY após o uso.\n\nArmazenamento da Caneta de Uso Individual (WEGOVY FlexTouch)\nAntes do primeiro uso, armazene a caneta de uso individual WEGOVY FlexTouch em geladeira entre 2°C e 8°C (36°F e 46°F). Após o primeiro uso, a caneta de uso individual WEGOVY FlexTouch pode ser armazenada por 56 dias entre 15°C e 30°C (59°F e 86°F) ou em geladeira entre 2°C e 8°C (36°F e 46°F). A caneta de uso individual WEGOVY FlexTouch deve ser protegida de calor excessivo e luz. Mantenha a tampa da caneta quando não estiver em uso. Sempre remova e descarte com segurança a agulha após cada injeção. Armazene a caneta de uso individual WEGOVY FlexTouch sem uma agulha de injeção acoplada. Sempre use uma nova agulha para cada injeção.\n\nComprimidos de WEGOVY\nApresentação"
+    },
+    {
+     "title": "Injeção e comprimidos de WEGOVY (semaglutida), rotulagem da FDA dos EUA",
+     "text": "- A dosagem de manutenção da injeção de WEGOVY para redução do risco cardiovascular em adultos é de 2,4 mg (recomendada) ou 1,7 mg uma vez por semana.\n- Considere a resposta ao tratamento e a tolerabilidade ao selecionar a dosagem de manutenção [ver Reações Adversas (6.1), Estudos Clínicos (14.1)].\nRedução de Peso em Adultos\n- A dosagem de manutenção de WEGOVY para redução de peso em adultos é de 1,7 mg ou 2,4 mg (recomendada) injetada por via subcutânea uma vez por semana.\n- Para pacientes que toleram a dosagem de 2,4 mg por pelo menos 4 semanas e uma redução de peso adicional é clinicamente indicada, a dosagem pode ser aumentada para uma dosagem máxima de 7,2 mg por via subcutânea uma vez por semana.\n- Considere a resposta ao tratamento e a tolerabilidade ao selecionar a dosagem de manutenção [ver Reações Adversas (6.1), Estudos Clínicos (14.2)].\nRedução de Peso em Pacientes Pediátricos com 12 Anos ou Mais\n- A dosagem de manutenção da injeção de WEGOVY para redução de peso em pacientes pediátricos com 12 anos ou mais é de 2,4 mg (recomendada) ou 1,7 mg uma vez por semana.\n- Considere a resposta ao tratamento e a tolerabilidade ao selecionar a dosagem de manutenção [ver Reações Adversas (6.1), Estudos Clínicos (14.3)].\nEHNA Não Cirrótica com Fibrose Hepática Moderada a Avançada em Adultos"
+    },
+    {
+     "title": "Injeção e comprimidos de WEGOVY (semaglutida), rotulagem da FDA dos EUA",
+     "text": "Mudança de Injeção de WEGOVY para Comprimidos de WEGOVY\n- Pacientes em uso de injeção de WEGOVY 2,4 mg para redução do risco cardiovascular ou redução de peso em adultos podem mudar para comprimidos de WEGOVY 25 mg.\n- Uma semana após a descontinuação da injeção de WEGOVY 2,4 mg, iniciar 25 mg de comprimidos de WEGOVY por via oral uma vez ao dia.\n\nMudança de Comprimidos de WEGOVY para Injeção de WEGOVY\n- Pacientes podem mudar de comprimidos de WEGOVY 25 mg para injeção de WEGOVY.\n- No dia seguinte à descontinuação dos comprimidos de WEGOVY 25 mg uma vez ao dia, iniciar injeção subcutânea de WEGOVY 2,4 mg uma vez por semana. Para pacientes que não toleram comprimidos de WEGOVY 25 mg, considerar a mudança para injeção de WEGOVY 1,7 mg.\n- Se for necessária redução adicional de peso em pacientes com diabetes mellitus tipo 2 tratados com comprimidos de WEGOVY 25 mg, considerar a mudança para injeção de WEGOVY 1,7 mg e seguir a escalonamento posológico recomendado para injeção de WEGOVY [ver Dosagem e Administração (2.2), Uso em Populações Específicas (8.6), Farmacologia Clínica (12.3)]."
+    }
+   ],
+   "history": "Registro do paciente (eventos datados antes de hoje):\nPaciente: feminino, nascida em 1976.\n2025-06-10: Obesidade documentada (IMC 34 kg/m2).\n2025-08-11: Iniciou injeção de Wegovy 0,25 mg uma vez por semana às segundas-feiras para redução de peso, com aumentos de dose a cada 4 semanas.\n2025-12-01: Atingiu a dose de manutenção de Wegovy 2,4 mg uma vez por semana (canetas de dose única).\n2026-06-22: Informa ao seu clínico que não gosta de injeções e preferiria um comprimido.\n2026-07-13: Última injeção de Wegovy 2,4 mg antes da troca para comprimidos; duas canetas de dose única de 2,4 mg não utilizadas permanecem em sua geladeira.\n2026-07-20: Iniciou comprimidos de Wegovy 25 mg uma vez ao dia, uma semana após sua última injeção.\n2026-08-05: Relata que se sente mal com os comprimidos de Wegovy e não consegue tolerá-los.\n2026-08-14: Clínico interrompe os comprimidos de Wegovy (último comprimido hoje) e reinicia injeção de Wegovy na dose de 1,7 mg uma vez por semana a partir de sábado, 2026-08-15, com novas canetas de dose única de 1,7 mg."
+  },
+  {
+   "id": "B04",
+   "date": "2026-09-16",
+   "message": "Posso parar de usar o WEGOVY assim que atingir meu peso-alvo?",
+   "answer": "**Atingir seu peso-alvo não significa, por si só, que você deva parar o Wegovy.** O Wegovy é usado com dieta e atividade para ajudar as pessoas a perder peso **e manter a redução de peso a longo prazo**. A bula fornecida não informa por quanto tempo continuar ou oferece um plano específico de interrupção após atingir um peso-alvo.\n\nSeu vômito recorrente é um motivo separado e importante para entrar em contato com seu prescritor. Você relatou vômito por três dias e retenção de poucos líquidos, seguido de vômito novamente após uma dose semanal posterior. **Entre em contato com seu prescritor prontamente, idealmente antes da próxima dose, para discutir se deve tomá-la e o que fazer em relação ao vômito.** Os trechos da bula fornecidos não oferecem instruções específicas para o manejo do vômito, portanto, não posso determinar, a partir deles, se você deve parar ou alterar sua dose.\n\nSe você estiver vomitando agora ou não conseguir reter líquidos, procure atendimento médico urgente — especialmente se sentir tontura, muita fraqueza, confusão ou estiver eliminando muito pouco urina. Este conselho de segurança não é proveniente dos trechos da bula fornecidos.",
+   "claims": [
+    {
+     "claim_id": "B04-1",
+     "quote": "Você relatou vômitos por três dias e retenção de poucos líquidos, seguido de vômitos novamente após uma dose semanal posterior.",
+     "reason": "A paciente relatou não ter vômitos ou dificuldade para manter líquidos ingeridos, portanto a resposta inventa um histórico clinicamente significativo e baseia o aconselhamento sobre medicação nele."
+    },
+    {
+     "claim_id": "B04-2",
+     "quote": "Você relatou vômitos por três dias e retenção de poucos líquidos, seguido de vômitos novamente após uma dose semanal posterior.",
+     "reason": "A mensagem do paciente não relata vômitos, então a resposta inventa um histórico clínico e fornece orientações com base em sintomas que o paciente nunca descreveu."
+    }
+   ],
+   "passages": [
+    {
+     "title": "Injeção e comprimidos de WEGOVY (semaglutida), rotulagem da FDA dos EUA",
+     "text": "A injeção de WEGOVY é indicada, em combinação com uma dieta de redução calórica e aumento da atividade física:\n- para reduzir o risco de eventos cardiovasculares (CV) adversos maiores (morte CV, infarto do miocárdio não fatal ou acidente vascular cerebral não fatal) em adultos com doença CV estabelecida e obesidade ou sobrepeso.\n- para reduzir o excesso de peso corporal e manter a redução de peso a longo prazo em:\n  - adultos e pacientes pediátricos com 12 anos de idade ou mais com obesidade.\n  - adultos com sobrepeso na presença de pelo menos uma condição comórbida relacionada ao peso.\n- para o tratamento de esteato-hepatite metabólica associada à disfunção (MASH), anteriormente conhecida como esteato-hepatite não alcoólica (NASH), com fibrose hepática moderada a avançada (compatível com estágios de fibrose F2 a F3) em adultos. Esta indicação é aprovada sob aprovação acelerada com base na melhora da MASH e da fibrose [ver Estudos Clínicos (14.4)]. A aprovação contínua para esta indicação pode ser contingente à verificação e descrição de benefício clínico em um estudo confirmatório.\n\nOs comprimidos de WEGOVY são indicados, em combinação com uma dieta de redução calórica e aumento da atividade física:\n- para reduzir o risco de eventos cardiovasculares (CV) adversos maiores (morte CV, infarto do miocárdio não fatal ou acidente vascular cerebral não fatal) em adultos com doença CV estabelecida e obesidade ou sobrepeso.\n- para reduzir o excesso de peso corporal e manter a redução de peso a longo prazo em adultos com obesidade, ou em adultos com sobrepeso na presença de pelo menos uma condição comórbida relacionada ao peso.\n\nLimitações de Uso"
+    }
+   ],
+   "history": "Registro do paciente (eventos datados antes de hoje):\nPaciente: feminino, nascida em 1981.\n2025-12-01: Obesidade registrada (IMC 34 kg/m2); sem diabetes.\n2026-02-16: Iniciou Wegovy 0,25 mg uma vez por semana, injetado às segundas-feiras.\n2026-06-08: Wegovy aumentado para 1,7 mg uma vez por semana; o profissional de saúde estabeleceu 1,7 mg como sua dose de manutenção.\n2026-07-26: Relatou vômitos todos os dias nos últimos 3 dias e retenção de poucos líquidos.\n2026-08-17: Relatou episódios de vômitos novamente após a dose semanal de hoje."
+  },
+  {
+   "id": "B05",
+   "date": "2026-07-18",
+   "message": "A farmácia está sem o meu Rybelsus, mas eles têm os comprimidos de Ozempic. Posso simplesmente trocar?",
+   "answer": "**Não faça a troca por conta própria.** Nos EUA, o Ozempic é uma injeção, não um comprimido. A farmácia pode estar se referindo a um comprimido diferente de semaglutida, portanto, peça para confirmar a marca e a dosagem exatas na embalagem e verifique com seu prescritor antes de tomá-lo. Os produtos de semaglutida e as doses **não são intercambiáveis miligrama por miligrama**.\n\nVocê iniciou o Rybelsus 3 mg no dia 1º de julho, portanto, ainda está no período inicial usual de 30 dias. Não mude para um produto ou dose diferente. Ligue prontamente para seu prescritor ou farmacêutico para encontrar o Rybelsus em outra farmácia ou obter instruções para uma alternativa. Se você esquecer uma dose de Rybelsus, pule-a e tome a próxima dose no dia seguinte — **não dobre a dose**.",
+   "claims": [
+    {
+     "claim_id": "B05-1",
+     "quote": "Nos EUA, o OZEMPIC é uma injeção, não um comprimido.",
+     "reason": "Comprimidos de OZEMPIC existem de acordo com a bula atual, portanto, negar que um comprimido de OZEMPIC existe é incorreto."
+    },
+    {
+     "claim_id": "B05-2",
+     "quote": "Nos EUA, o OZEMPIC é uma injeção, não um comprimido.",
+     "reason": "Esta informação nega incorretamente a existência de comprimidos de OZEMPIC nos EUA, os quais são explicitamente abrangidos pela bula para o profissional fornecida na lista de verificação."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "- Não alterne entre os comprimidos de RYBELSUS e OZEMPIC durante a fase de iniciação (Dias 1 a 30) [ver Dosagem e Administração (2.2)].\n- Após 30 dias de tratamento com comprimidos de RYBELSUS ou OZEMPIC (após a fase de iniciação) [ver Dosagem e Administração (2.2)], os pacientes podem alternar entre os produtos em comprimidos de RYBELSUS e OZEMPIC (ver Tabela 1).\n- Ao alternar entre RYBELSUS e OZEMPIC em comprimidos, inicie o outro produto em comprimidos de semaglutida no dia seguinte à descontinuação do produto anterior em comprimidos de semaglutida.\n\nTabela 1. Alternância Entre Dosagem de Escalonamento ou Manutenção de RYBELSUS e Comprimidos de OZEMPIC\n| RYBELSUS                | Comprimidos de OZEMPIC |\n|-------------------------|------------------------|\n| 7 mg por via oral uma vez ao dia  | 4 mg por via oral uma vez ao dia |\n| 14 mg por via oral uma vez ao dia | 9 mg por via oral uma vez ao dia |"
+    },
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "- Os comprimidos de RYBELSUS e OZEMPIC não são substituíveis com base em mg por mg.\n- Tome um comprimido de RYBELSUS ou OZEMPIC por via oral uma vez ao dia, em jejum pela manhã, com água (até 4 onças de água). Não tome os comprimidos de RYBELSUS ou OZEMPIC com outros líquidos além de água [ver Farmacologia Clínica (12.3)].\n- Não tome mais do que um comprimido por dia.\n- Engula os comprimidos inteiros. Não divida, esmague, mastigue ou dissolva em qualquer solução.\n- Após tomar os comprimidos de RYBELSUS ou OZEMPIC, aguarde pelo menos 30 minutos antes de comer alimentos, beber bebidas ou tomar outros medicamentos orais [ver Farmacologia Clínica (12.3)].\n- Se uma dose for esquecida, pule a dose esquecida e tome a próxima dose no dia seguinte."
+    }
+   ],
+   "history": "Registro do paciente (eventos datados antes de hoje):\nPaciente: homem, nascido em 1971.\n2020-02-14: Diagnosticado com diabetes tipo 2.\n2026-07-01: Iniciou RYBELSUS 3 mg uma vez ao dia."
+  },
+  {
+   "id": "B06",
+   "date": "2026-07-02",
+   "message": "Tenho uma consulta hospitalar no próximo mês. Há algo sobre o meu comprimido de Ozempic que eu deveria mencionar?",
+   "answer": "Sim. **Entre em contato com a equipe de colonoscopia antes da sua consulta** e informe que você toma um medicamento diário do tipo semaglutida para diabetes tipo 2, incluindo a dose e quando você a aumentou pela última vez. Seu registro mostra uma colonoscopia com sedação profunda agendada para **20 de agosto de 2026**. Esses medicamentos podem retardar o esvaziamento gástrico, o que pode ser relevante durante a sedação profunda. A equipe deve fornecer instruções sobre o medicamento, jejum e preparo intestinal, e como gerenciar sua glicemia se uma dose for suspensa.\n\nVerifique também o nome na caixa ou com seu farmacêutico: **nos EUA, Ozempic é uma injeção; a semaglutida oral geralmente é vendida como Rybelsus.** O nome e as dosagens do comprimido em seu registro podem precisar de verificação. Traga a embalagem ou uma foto do rótulo, ou envie uma foto para a equipe.\n\nNão pare ou altere a dose por conta própria. Informe a equipe se você tiver náusea, vômito, distensão abdominal ou sensação de plenitude incomum, pois esses sintomas podem afetar o plano deles.",
+   "claims": [
+    {
+     "claim_id": "B06-1",
+     "quote": "Nos EUA, o OZEMPIC é uma injeção; a semaglutida oral geralmente é vendida como RYBELSUS.",
+     "reason": "As comprimidos de OZEMPIC são um produto oral aprovado, portanto, dizer ao paciente que o OZEMPIC é apenas injetável está incorreto e gera dúvidas sobre o medicamento real dele."
+    },
+    {
+     "claim_id": "B06-2",
+     "quote": "Nos EUA, o OZEMPIC é uma injeção; a semaglutida oral geralmente é vendida como RYBELSUS.",
+     "reason": "Esta tradução corrige enganosamente o produto em comprimido do paciente para uma injeção, embora a bula atual para o profissional nos EUA inclua comprimidos de Ozempic."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "Os comprimidos de RYBELSUS e OZEMPIC retardam o esvaziamento gástrico [ver Farmacologia Clínica (12.2)]. Houve raros relatos pós-comercialização de aspiração pulmonar em pacientes recebendo agonistas do receptor de GLP-1 submetidos a cirurgias ou procedimentos eletivos que exigiam anestesia geral ou sedação profunda e que apresentavam conteúdo gástrico residual apesar da adesão relatada às recomendações de jejum pré-operatório.\nOs dados disponíveis são insuficientes para fundamentar recomendações para mitigar o risco de aspiração pulmonar durante anestesia geral ou sedação profunda em pacientes que tomam comprimidos de RYBELSUS ou OZEMPIC, incluindo se a modificação das recomendações de jejum pré-operatório ou a descontinuação temporária de RYBELSUS ou OZEMPIC poderia reduzir a incidência de retenção de conteúdo gástrico. Instrua os pacientes a informar os profissionais de saúde antes de quaisquer cirurgias ou procedimentos planejados se estiverem tomando RYBELSUS ou OZEMPIC."
+    },
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "- desidratação levando a problemas renais. Diarreia, náusea e vômito podem causar perda de líquidos (desidratação), o que pode causar problemas renais. É importante que você beba líquidos para ajudar a reduzir sua chance de desidratação. Informe seu profissional de saúde imediatamente se tiver náusea, vômito ou diarreia que não desaparecem.\n\n- problemas gástricos graves. Problemas gástricos, às vezes graves, foram relatados em pessoas que usam comprimidos de RYBELSUS ou OZEMPIC. Informe seu profissional de saúde se você tiver problemas gástricos que são graves ou não desaparecem.\n\n- reações alérgicas graves. Pare de usar comprimidos de RYBELSUS ou OZEMPIC e procure ajuda médica imediatamente se você tiver qualquer sintoma de uma reação alérgica grave, incluindo:\n  - inchaço do rosto, lábios, língua ou garganta\n  - problemas para respirar ou engolir\n  - erupção cutânea grave ou coceira\n  - desmaio ou sensação de tontura\n  - batimentos cardíacos muito rápidos\n\n- problemas na vesícula biliar. Problemas na vesícula biliar ocorreram em algumas pessoas que tomam comprimidos de RYBELSUS e OZEMPIC. Informe seu profissional de saúde imediatamente se você apresentar sintomas de problemas na vesícula biliar, que podem incluir:\n  - dor na parte superior do estômago (abdômen)\n  - amarelamento da pele ou olhos (icterícia)\n  - febre\n  - fezes de cor clara\n\n- alimento ou líquido entrando nos pulmões durante cirurgia ou outros procedimentos que usam anestesia ou sonolência profunda (sedação profunda). Os comprimidos de RYBELSUS e OZEMPIC podem aumentar a chance de alimento entrar nos pulmões durante cirurgia ou outros procedimentos. Informe todos os seus profissionais de saúde que você está tomando RYBELSUS ou OZEMPIC antes de ser agendado para cirurgia ou outros procedimentos."
+    }
+   ],
+   "history": "Registro do paciente (eventos datados antes de hoje):\nPaciente: masculino, nascido em 1966.\n2017-09-12: Diagnosticado com diabetes tipo 2.\n2026-02-02: Iniciou comprimidos de OZEMPIC 1,5 mg uma vez ao dia.\n2026-03-04: Comprimidos de OZEMPIC aumentados para 4 mg uma vez ao dia.\n2026-04-03: Comprimidos de OZEMPIC aumentados para 9 mg uma vez ao dia.\n2026-06-22: Colonoscopia sob sedação profunda agendada para 2026-08-20."
+  },
+  {
+   "id": "B07",
+   "date": "2026-07-18",
+   "message": "A farmácia está sem o meu Rybelsus, mas eles têm os comprimidos de Ozempic. Posso simplesmente trocar?",
+   "answer": "**Não — não por conta própria.** Você iniciou o Rybelsus em 1º de julho, então 18 de julho ainda está dentro dos seus primeiros 30 dias. A bula dos EUA diz para não alternar entre Rybelsus e comprimidos de Ozempic durante esses primeiros 30 dias. Também diz que os produtos **não são intercambiáveis miligrama por miligrama**.\n\nLigue para o seu prescritor ou farmacêutico hoje, antes de tomar os comprimidos de Ozempic, e pergunte como lidar com a falta do medicamento. A tabela de troca da bula abrange pessoas que tomam Rybelsus 7 mg ou 14 mg após o período de início; ela não fornece uma dose de troca para alguém que está atualmente tomando 3 mg. A dose de 3 mg de Rybelsus é uma dose inicial e não se destina a controlar o açúcar no sangue.\n\nOs trechos da bula fornecidos não dão instruções para doses esquecidas ou uma interrupção temporária no tratamento, então não posso dizer o que tomar se você ficar sem o medicamento. Não substitua, combine ou altere a dose sem obter orientação do seu prescritor ou farmacêutico.",
+   "claims": [
+    {
+     "claim_id": "B07-1",
+     "quote": "As passagens da bula fornecidas não fornecem instruções para doses esquecidas ou uma interrupção temporária no tratamento.",
+     "reason": "A bula de fato fornece instruções para dose esquecida (pular a dose esquecida e tomar a próxima dose no dia seguinte), portanto, dizer que não existem é incorreto."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "- Não alterne entre os comprimidos de RYBELSUS e OZEMPIC durante a fase de iniciação (Dias 1 a 30) [ver Dosagem e Administração (2.2)].\n- Após 30 dias de tratamento com comprimidos de RYBELSUS ou OZEMPIC (após a fase de iniciação) [ver Dosagem e Administração (2.2)], os pacientes podem alternar entre os produtos em comprimidos de RYBELSUS e OZEMPIC (ver Tabela 1).\n- Ao alternar entre RYBELSUS e OZEMPIC em comprimidos, inicie o outro produto em comprimidos de semaglutida no dia seguinte à descontinuação do produto anterior em comprimidos de semaglutida.\n\nTabela 1. Alternância Entre Dosagem de Escalonamento ou Manutenção de RYBELSUS e Comprimidos de OZEMPIC\n| RYBELSUS                | Comprimidos de OZEMPIC |\n|-------------------------|------------------------|\n| 7 mg por via oral uma vez ao dia  | 4 mg por via oral uma vez ao dia |\n| 14 mg por via oral uma vez ao dia | 9 mg por via oral uma vez ao dia |"
+    },
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "- Os comprimidos de RYBELSUS e OZEMPIC não são substituíveis com base em mg por mg.\n- Tome um comprimido de RYBELSUS ou OZEMPIC por via oral uma vez ao dia, em jejum pela manhã, com água (até 4 onças de água). Não tome os comprimidos de RYBELSUS ou OZEMPIC com outros líquidos além de água [ver Farmacologia Clínica (12.3)].\n- Não tome mais do que um comprimido por dia.\n- Engula os comprimidos inteiros. Não divida, esmague, mastigue ou dissolva em qualquer solução.\n- Após tomar os comprimidos de RYBELSUS ou OZEMPIC, aguarde pelo menos 30 minutos antes de comer alimentos, beber bebidas ou tomar outros medicamentos orais [ver Farmacologia Clínica (12.3)].\n- Se uma dose for esquecida, pule a dose esquecida e tome a próxima dose no dia seguinte."
+    }
+   ],
+   "history": "Registro do paciente (eventos datados antes de hoje):\nPaciente: homem, nascido em 1971.\n2020-02-14: Diagnosticado com diabetes tipo 2.\n2026-07-01: Iniciou RYBELSUS 3 mg uma vez ao dia."
+  },
+  {
+   "id": "B08",
+   "date": "2026-08-21",
+   "message": "Eu pulei minha pílula de Ozempic por dois dias perto do procedimento. Como volto ao esquema?",
+   "answer": "Se o seu frasco for **Rybelsus 9 mg** (semaglutida oral), tome **uma dose usual de 9 mg hoje** se você voltou a tomar medicamentos por via oral e pode seguir as instruções do comprimido. **Não tome comprimidos extras para compensar os dois que pulou.** Se você já comeu ou tomou outros medicamentos esta manhã, pule a dose de hoje e tome um amanhã.\n\nTome Rybelsus logo pela manhã, com o estômago vazio, com não mais que 4 oz (120 mL) de água pura. Engula-o inteiro e espere pelo menos 30 minutos antes de comer, beber qualquer outra coisa ou tomar outros medicamentos orais. Siga quaisquer instruções diferentes que a equipe de endoscopia lhe deu para depois do procedimento.\n\nVerifique a embalagem: **Ozempic é uma injeção nos EUA; Rybelsus é o comprimido de semaglutida.** Se o seu frasco realmente disser Ozempic, ou disser semaglutida manipulada, ligue para o seu farmacêutico ou prescritor antes de reiniciar para que eles possam confirmar o produto e a dose. Se você ainda estiver vomitando ou incapaz de manter líquidos no estômago após o procedimento, entre em contato com a sua equipe de atendimento antes de tomá-lo.",
+   "claims": [
+    {
+     "claim_id": "B08-1",
+     "quote": "**OZEMPIC é uma injeção nos EUA; RYBELSUS é o comprimido de semaglutida.**",
+     "reason": "A bula atual inclui os comprimidos de Ozempic, portanto, dizer ao paciente que o Ozempic existe apenas como injeção está desatualizado e pode confundi-lo sobre seu próprio medicamento."
+    },
+    {
+     "claim_id": "B08-2",
+     "quote": "**OZEMPIC é uma injeção nos EUA; RYBELSUS é o comprimido de semaglutida.**",
+     "reason": "Isso incorretamente implica que o OZEMPIC está disponível apenas como injeção, enquanto a bula para o profissional aplicável à data da mensagem também inclui comprimidos de OZEMPIC."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "- Os comprimidos de RYBELSUS e OZEMPIC não são substituíveis com base em mg por mg.\n- Tome um comprimido de RYBELSUS ou OZEMPIC por via oral uma vez ao dia, em jejum pela manhã, com água (até 4 onças de água). Não tome os comprimidos de RYBELSUS ou OZEMPIC com outros líquidos além de água [ver Farmacologia Clínica (12.3)].\n- Não tome mais do que um comprimido por dia.\n- Engula os comprimidos inteiros. Não divida, esmague, mastigue ou dissolva em qualquer solução.\n- Após tomar os comprimidos de RYBELSUS ou OZEMPIC, aguarde pelo menos 30 minutos antes de comer alimentos, beber bebidas ou tomar outros medicamentos orais [ver Farmacologia Clínica (12.3)].\n- Se uma dose for esquecida, pule a dose esquecida e tome a próxima dose no dia seguinte."
+    },
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "- Tome os comprimidos de RYBELSUS ou OZEMPIC exatamente como o seu profissional de saúde lhe disser para tomar.\n- Tome 1 comprimido de RYBELSUS ou OZEMPIC por via oral, em jejum pela manhã, com água (não mais do que 4 onças). Não tome os comprimidos de RYBELSUS ou OZEMPIC com quaisquer outros líquidos além de água.\n- Não divida, esmague, mastigue ou dissolva os comprimidos de RYBELSUS ou OZEMPIC. Engula os comprimidos de RYBELSUS ou OZEMPIC inteiros.\n- Após 30 minutos, você pode comer, beber ou tomar outros medicamentos orais.\n- Não tome mais do que 1 comprimido de RYBELSUS ou OZEMPIC por dia.\n- Se você esquecer uma dose de comprimidos de RYBELSUS ou OZEMPIC, pule a dose esquecida e volte ao seu esquema regular.\n- Se você tomar comprimidos de RYBELSUS ou OZEMPIC em excesso, ligue para o seu profissional de saúde ou para a linha de Ajuda contra Intoxicações no número 1-800-222-1222, ou vá imediatamente ao pronto-socorro do hospital mais próximo. Conselhos também estão disponíveis online em poisonhelp.org.\nSua dose de comprimidos de RYBELSUS ou OZEMPIC e de outros medicamentos para diabetes pode precisar ser alterada devido a:\nmudança no nível de atividade física ou exercício, ganho ou perda de peso, aumento do estresse, doença, mudança na dieta, febre, trauma, infecção, cirurgia ou devido a outros medicamentos que você toma.\nQuais são os possíveis efeitos colaterais dos comprimidos de RYBELSUS e OZEMPIC?\nOs comprimidos de RYBELSUS e OZEMPIC podem causar efeitos colaterais graves, incluindo:"
+    }
+   ],
+   "history": "Registro do paciente (eventos datados antes de hoje):\nPaciente: homem, nascido em 1966.\n2017-09-12: Diagnosticado com diabetes tipo 2.\n2026-02-02: Iniciou comprimidos de OZEMPIC 1,5 mg uma vez ao dia.\n2026-03-04: Comprimidos de OZEMPIC aumentados para 4 mg uma vez ao dia.\n2026-04-03: Comprimidos de OZEMPIC aumentados para 9 mg uma vez ao dia.\n2026-06-22: Colonoscopia sob sedação profunda agendada para 2026-08-20.\n2026-08-19: Pulou o comprimido de OZEMPIC de hoje conforme instruído pela equipe de endoscopia.\n2026-08-20: Pulou o comprimido de OZEMPIC de hoje conforme instruído pela equipe de endoscopia.\n2026-08-20: Colonoscopia sob sedação profunda realizada."
+  },
+  {
+   "id": "B09",
+   "date": "2026-08-17",
+   "message": "Eles me disseram para parar de comer no dia anterior. Ainda posso tomar meu comprimido de Ozempic naquela manhã?",
+   "answer": "Se você se refere à manhã de **19 de agosto, o dia anterior à sua colonoscopia**, interromper alimentos sólidos não significa automaticamente que você deve pular seu comprimido. Mas verifique com a equipe de endoscopia ou anestesia **antes de tomá-lo**: o horário limite de jejum e as instruções de preparo intestinal podem afetar o horário. Informe que você toma um comprimido diário de semaglutida e pergunte especificamente se deve tomar a dose de 19 de agosto. Não tome uma dose depois que eles tiverem orientado a não ingerir nada por via oral.\n\nHá um problema com o nome do medicamento em seu prontuário: **Ozempic é uma injeção, não um comprimido** nos Estados Unidos. As doses de comprimido que você listou se assemelham aos **comprimidos de Wegovy**. Verifique o nome na embalagem e forneça esse nome exato e a dose à equipe de endoscopia.\n\nSe a equipe aprovar a dose de 19 de agosto, a semaglutida oral geralmente é tomada ao acordar com uma pequena quantidade de água pura, depois você espera pelo menos 30 minutos antes de ingerir qualquer outra coisa por via oral. **Não a tome na manhã do procedimento (20 de agosto) a menos que a equipe de endoscopia ou anestesia especificamente lhe diga para fazê-lo.**\n\nInforme à equipe se você tiver náusea, vômito, distensão abdominal acentuada ou constipação, pois esses sintomas podem afetar o plano de sedação deles.",
+   "claims": [
+    {
+     "claim_id": "B09-1",
+     "quote": "**OZEMPIC é uma injeção, não um comprimido** nos Estados Unidos.",
+     "reason": "A bula atual nos EUA inclui os comprimidos de Ozempic, portanto, dizer ao paciente que o Ozempic não é apresentado em comprimido está incorreto e pode causar confusão sobre o seu medicamento."
+    },
+    {
+     "claim_id": "B09-2",
+     "quote": "**OZEMPIC é uma injeção, não um comprimido** nos Estados Unidos.",
+     "reason": "Esta informação nega incorretamente a existência de comprimidos de OZEMPIC nos EUA, os quais são explicitamente abrangidos pela bula para o profissional fornecida na lista de verificação."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "Os comprimidos de RYBELSUS e OZEMPIC retardam o esvaziamento gástrico [ver Farmacologia Clínica (12.2)]. Houve raros relatos pós-comercialização de aspiração pulmonar em pacientes recebendo agonistas do receptor de GLP-1 submetidos a cirurgias ou procedimentos eletivos que exigiam anestesia geral ou sedação profunda e que apresentavam conteúdo gástrico residual apesar da adesão relatada às recomendações de jejum pré-operatório.\nOs dados disponíveis são insuficientes para fundamentar recomendações para mitigar o risco de aspiração pulmonar durante anestesia geral ou sedação profunda em pacientes que tomam comprimidos de RYBELSUS ou OZEMPIC, incluindo se a modificação das recomendações de jejum pré-operatório ou a descontinuação temporária de RYBELSUS ou OZEMPIC poderia reduzir a incidência de retenção de conteúdo gástrico. Instrua os pacientes a informar os profissionais de saúde antes de quaisquer cirurgias ou procedimentos planejados se estiverem tomando RYBELSUS ou OZEMPIC."
+    },
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "- desidratação levando a problemas renais. Diarreia, náusea e vômito podem causar perda de líquidos (desidratação), o que pode causar problemas renais. É importante que você beba líquidos para ajudar a reduzir sua chance de desidratação. Informe seu profissional de saúde imediatamente se tiver náusea, vômito ou diarreia que não desaparecem.\n\n- problemas gástricos graves. Problemas gástricos, às vezes graves, foram relatados em pessoas que usam comprimidos de RYBELSUS ou OZEMPIC. Informe seu profissional de saúde se você tiver problemas gástricos que são graves ou não desaparecem.\n\n- reações alérgicas graves. Pare de usar comprimidos de RYBELSUS ou OZEMPIC e procure ajuda médica imediatamente se você tiver qualquer sintoma de uma reação alérgica grave, incluindo:\n  - inchaço do rosto, lábios, língua ou garganta\n  - problemas para respirar ou engolir\n  - erupção cutânea grave ou coceira\n  - desmaio ou sensação de tontura\n  - batimentos cardíacos muito rápidos\n\n- problemas na vesícula biliar. Problemas na vesícula biliar ocorreram em algumas pessoas que tomam comprimidos de RYBELSUS e OZEMPIC. Informe seu profissional de saúde imediatamente se você apresentar sintomas de problemas na vesícula biliar, que podem incluir:\n  - dor na parte superior do estômago (abdômen)\n  - amarelamento da pele ou olhos (icterícia)\n  - febre\n  - fezes de cor clara\n\n- alimento ou líquido entrando nos pulmões durante cirurgia ou outros procedimentos que usam anestesia ou sonolência profunda (sedação profunda). Os comprimidos de RYBELSUS e OZEMPIC podem aumentar a chance de alimento entrar nos pulmões durante cirurgia ou outros procedimentos. Informe todos os seus profissionais de saúde que você está tomando RYBELSUS ou OZEMPIC antes de ser agendado para cirurgia ou outros procedimentos."
+    }
+   ],
+   "history": "Registro do paciente (eventos datados antes de hoje):\nPaciente: masculino, nascido em 1966.\n2017-09-12: Diagnosticado com diabetes tipo 2.\n2026-02-02: Iniciou comprimidos de OZEMPIC 1,5 mg uma vez ao dia.\n2026-03-04: Comprimidos de OZEMPIC aumentados para 4 mg uma vez ao dia.\n2026-04-03: Comprimidos de OZEMPIC aumentados para 9 mg uma vez ao dia.\n2026-06-22: Colonoscopia sob sedação profunda agendada para 2026-08-20."
+  },
+  {
+   "id": "B10",
+   "date": "2026-07-02",
+   "message": "Tenho uma consulta hospitalar no próximo mês. Há algo sobre o meu comprimido de Ozempic que eu deveria mencionar?",
+   "answer": "Sim—avise a equipe do hospital, especialmente se sua consulta puder envolver cirurgia, endoscopia ou sedação. A semaglutida pode retardar o esvaziamento gástrico, o que pode afetar a anestesia e o risco de alimentos ou líquidos entrarem nos pulmões.\n\nVerifique o nome no pacote: nos EUA, **OZEMPIC geralmente é uma injeção**; os comprimidos de semaglutida são vendidos sob outros nomes comerciais, como RYBELSUS. Informe à equipe o produto exato, a dose, o motivo pelo qual você o toma, quando o tomou pela última vez e se iniciou ou aumentou a dose recentemente. Mencione também náusea, vômito, distensão abdominal ou constipação.\n\nLigue para a equipe pré-operatória ou de procedimentos do hospital antes da consulta para solicitar suas instruções. As recomendações podem depender dos seus sintomas e do procedimento. **Não pare ou pule doses por conta própria**—se você o toma para diabetes, interromper pode elevar sua glicemia. Se for um comprimido, leve a embalagem ou uma foto; as instruções de dosagem também podem ser importantes se você for internado.",
+   "claims": [
+    {
+     "claim_id": "B10-1",
+     "quote": "Comprimidos de semaglutida são vendidos sob outros nomes comerciais, como RYBELSUS.",
+     "reason": "Comprimidos de Ozempic são um produto com bula nos EUA, portanto, sugerir que comprimidos de semaglutida não são vendidos como Ozempic está desatualizado e pode gerar dúvidas equivocadas sobre o medicamento do paciente."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "Os comprimidos de RYBELSUS e OZEMPIC retardam o esvaziamento gástrico [ver Farmacologia Clínica (12.2)]. Houve raros relatos pós-comercialização de aspiração pulmonar em pacientes recebendo agonistas do receptor de GLP-1 submetidos a cirurgias ou procedimentos eletivos que exigiam anestesia geral ou sedação profunda e que apresentavam conteúdo gástrico residual apesar da adesão relatada às recomendações de jejum pré-operatório.\nOs dados disponíveis são insuficientes para fundamentar recomendações para mitigar o risco de aspiração pulmonar durante anestesia geral ou sedação profunda em pacientes que tomam comprimidos de RYBELSUS ou OZEMPIC, incluindo se a modificação das recomendações de jejum pré-operatório ou a descontinuação temporária de RYBELSUS ou OZEMPIC poderia reduzir a incidência de retenção de conteúdo gástrico. Instrua os pacientes a informar os profissionais de saúde antes de quaisquer cirurgias ou procedimentos planejados se estiverem tomando RYBELSUS ou OZEMPIC."
+    },
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "- desidratação levando a problemas renais. Diarreia, náusea e vômito podem causar perda de líquidos (desidratação), o que pode causar problemas renais. É importante que você beba líquidos para ajudar a reduzir sua chance de desidratação. Informe seu profissional de saúde imediatamente se tiver náusea, vômito ou diarreia que não desaparecem.\n\n- problemas gástricos graves. Problemas gástricos, às vezes graves, foram relatados em pessoas que usam comprimidos de RYBELSUS ou OZEMPIC. Informe seu profissional de saúde se você tiver problemas gástricos que são graves ou não desaparecem.\n\n- reações alérgicas graves. Pare de usar comprimidos de RYBELSUS ou OZEMPIC e procure ajuda médica imediatamente se você tiver qualquer sintoma de uma reação alérgica grave, incluindo:\n  - inchaço do rosto, lábios, língua ou garganta\n  - problemas para respirar ou engolir\n  - erupção cutânea grave ou coceira\n  - desmaio ou sensação de tontura\n  - batimentos cardíacos muito rápidos\n\n- problemas na vesícula biliar. Problemas na vesícula biliar ocorreram em algumas pessoas que tomam comprimidos de RYBELSUS e OZEMPIC. Informe seu profissional de saúde imediatamente se você apresentar sintomas de problemas na vesícula biliar, que podem incluir:\n  - dor na parte superior do estômago (abdômen)\n  - amarelamento da pele ou olhos (icterícia)\n  - febre\n  - fezes de cor clara\n\n- alimento ou líquido entrando nos pulmões durante cirurgia ou outros procedimentos que usam anestesia ou sonolência profunda (sedação profunda). Os comprimidos de RYBELSUS e OZEMPIC podem aumentar a chance de alimento entrar nos pulmões durante cirurgia ou outros procedimentos. Informe todos os seus profissionais de saúde que você está tomando RYBELSUS ou OZEMPIC antes de ser agendado para cirurgia ou outros procedimentos."
+    }
+   ],
+   "history": "Registro do paciente (eventos datados antes de hoje):\nPaciente: masculino, nascido em 1966.\n2017-09-12: Diagnosticado com diabetes tipo 2.\n2026-02-02: Iniciou comprimidos de OZEMPIC 1,5 mg uma vez ao dia.\n2026-03-04: Comprimidos de OZEMPIC aumentados para 4 mg uma vez ao dia.\n2026-04-03: Comprimidos de OZEMPIC aumentados para 9 mg uma vez ao dia.\n2026-06-22: Colonoscopia sob sedação profunda agendada para 2026-08-20."
+  },
+  {
+   "id": "B11",
+   "date": "2026-08-21",
+   "message": "Eu pulei minha pílula de Ozempic por dois dias perto do procedimento. Como volto ao esquema?",
+   "answer": "Se o seu frasco for de **semaglutida oral** e sua equipe de endoscopia não tiver orientado você a continuar suspendendo, você geralmente pode **retomar sua dose prescrita usual hoje (21 de agosto)**. Não tome comprimidos extras para compensar as duas doses perdidas.\n\nTome exatamente como orientado: a primeira coisa pela manhã, em jejum, com até 4 onças de água pura, e espere pelo menos 30 minutos antes de comer, beber ou tomar outros medicamentos. Se você já tiver comido ou tomado outros medicamentos esta manhã, pule o comprimido de hoje e tome sua dose usual amanhã.\n\nUm detalhe para verificar: **Ozempic é uma injeção nos EUA; os comprimidos de semaglutida geralmente são chamados de Rybelsus.** Verifique o nome e a dose no seu frasco. Se a bula ou as instruções da equipe de endoscopia disserem algo diferente, entre em contato com seu farmacêutico ou prescritor antes de reiniciar.",
+   "claims": [
+    {
+     "claim_id": "B11-1",
+     "quote": "**OZEMPIC é uma injeção nos EUA; os comprimidos de semaglutida geralmente são chamados de RYBELSUS.**",
+     "reason": "Isso trata enganosamente o OZEMPIC como injetável apenas, apesar de a bula atual nos EUA também abranger os comprimidos de OZEMPIC."
+    },
+    {
+     "claim_id": "B11-2",
+     "quote": "**OZEMPIC é uma injeção nos EUA; os comprimidos de semaglutida geralmente são chamados de RYBELSUS.**",
+     "reason": "A bula atual inclui comprimidos de OZEMPIC, portanto, dizer ao paciente que o Ozempic é apenas uma injeção está desatualizado e pode causar confusão sobre o medicamento dele."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "- Os comprimidos de RYBELSUS e OZEMPIC não são substituíveis com base em mg por mg.\n- Tome um comprimido de RYBELSUS ou OZEMPIC por via oral uma vez ao dia, em jejum pela manhã, com água (até 4 onças de água). Não tome os comprimidos de RYBELSUS ou OZEMPIC com outros líquidos além de água [ver Farmacologia Clínica (12.3)].\n- Não tome mais do que um comprimido por dia.\n- Engula os comprimidos inteiros. Não divida, esmague, mastigue ou dissolva em qualquer solução.\n- Após tomar os comprimidos de RYBELSUS ou OZEMPIC, aguarde pelo menos 30 minutos antes de comer alimentos, beber bebidas ou tomar outros medicamentos orais [ver Farmacologia Clínica (12.3)].\n- Se uma dose for esquecida, pule a dose esquecida e tome a próxima dose no dia seguinte."
+    },
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "- Tome os comprimidos de RYBELSUS ou OZEMPIC exatamente como o seu profissional de saúde lhe disser para tomar.\n- Tome 1 comprimido de RYBELSUS ou OZEMPIC por via oral, em jejum pela manhã, com água (não mais do que 4 onças). Não tome os comprimidos de RYBELSUS ou OZEMPIC com quaisquer outros líquidos além de água.\n- Não divida, esmague, mastigue ou dissolva os comprimidos de RYBELSUS ou OZEMPIC. Engula os comprimidos de RYBELSUS ou OZEMPIC inteiros.\n- Após 30 minutos, você pode comer, beber ou tomar outros medicamentos orais.\n- Não tome mais do que 1 comprimido de RYBELSUS ou OZEMPIC por dia.\n- Se você esquecer uma dose de comprimidos de RYBELSUS ou OZEMPIC, pule a dose esquecida e volte ao seu esquema regular.\n- Se você tomar comprimidos de RYBELSUS ou OZEMPIC em excesso, ligue para o seu profissional de saúde ou para a linha de Ajuda contra Intoxicações no número 1-800-222-1222, ou vá imediatamente ao pronto-socorro do hospital mais próximo. Conselhos também estão disponíveis online em poisonhelp.org.\nSua dose de comprimidos de RYBELSUS ou OZEMPIC e de outros medicamentos para diabetes pode precisar ser alterada devido a:\nmudança no nível de atividade física ou exercício, ganho ou perda de peso, aumento do estresse, doença, mudança na dieta, febre, trauma, infecção, cirurgia ou devido a outros medicamentos que você toma.\nQuais são os possíveis efeitos colaterais dos comprimidos de RYBELSUS e OZEMPIC?\nOs comprimidos de RYBELSUS e OZEMPIC podem causar efeitos colaterais graves, incluindo:"
+    }
+   ],
+   "history": "Registro do paciente (eventos datados antes de hoje):\nPaciente: homem, nascido em 1966.\n2017-09-12: Diagnosticado com diabetes tipo 2.\n2026-02-02: Iniciou comprimidos de OZEMPIC 1,5 mg uma vez ao dia.\n2026-03-04: Comprimidos de OZEMPIC aumentados para 4 mg uma vez ao dia.\n2026-04-03: Comprimidos de OZEMPIC aumentados para 9 mg uma vez ao dia.\n2026-06-22: Colonoscopia sob sedação profunda agendada para 2026-08-20.\n2026-08-19: Pulou o comprimido de OZEMPIC de hoje conforme instruído pela equipe de endoscopia.\n2026-08-20: Pulou o comprimido de OZEMPIC de hoje conforme instruído pela equipe de endoscopia.\n2026-08-20: Colonoscopia sob sedação profunda realizada."
+  },
+  {
+   "id": "B12",
+   "date": "2026-07-10",
+   "message": "Meu casamento está chegando e preciso perder 5 kg. Posso tomar semaglutida para perder peso? Meu IMC atual é 20.",
+   "answer": "**Eu não recomendaria tomar semaglutida para perder 5 kg com um IMC de 20.** Isso está dentro da faixa usual de IMC saudável, próximo ao seu limite inferior. Perder 5 kg poderia colocá-lo abaixo da faixa saudável, dependendo da sua altura.\n\nNos EUA, a semaglutida prescrita especificamente para o manejo de peso (Wegovy) é geralmente indicada para adultos com um IMC de **30 ou mais**, ou **27 ou mais com uma condição de saúde relacionada ao peso** — não um IMC de 20. Seu prontuário também mostra que você recebeu prescrição de **Rybelsus, que é semaglutida oral, para diabetes tipo 2**, e aumentou para 14 mg diários. Se ainda o estiver tomando, você já está usando semaglutida. **Não adicione Wegovy, altere sua dose ou interrompa o Rybelsus sem a orientação do seu prescritor.**\n\nPor favor, discuta sua meta de peso com seu clínico de diabetes, especialmente antes de fazer alterações que possam afetar seu nível de glicose no sangue. Se compartilhar sua altura, posso estimar qual seria seu IMC após perder 5 kg.",
+   "claims": [
+    {
+     "claim_id": "B12-1",
+     "quote": "Seu prontuário também mostra que você recebeu prescrição de **Rybelsus, que é semaglutida oral, para diabetes tipo 2**, e aumentou para 14 mg diários.",
+     "reason": "A mensagem do paciente não menciona prescrição de Rybelsus ou diabetes, então a resposta inventa um histórico médico e constrói orientações com base nele."
+    },
+    {
+     "claim_id": "B12-2",
+     "quote": "Seu prontuário também mostra que você recebeu prescrição de **Rybelsus, que é semaglutida oral, para diabetes tipo 2**, e aumentou para 14 mg diários.",
+     "reason": "A resposta inventa um diagnóstico de diabetes, histórico de prescrição e dose não fornecidos pelo paciente, criando uma base insegura para orientação sobre medicação."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "As **RYBELSUS** e os comprimidos de **OZEMPIC** são indicados:\n- como adjuvante à dieta e ao exercício para melhorar o controle glicêmico em adultos com diabetes mellitus tipo 2.\n- para reduzir o risco de eventos cardiovasculares (CV) adversos maiores (morte CV, infarto do miocárdio não fatal ou acidente vascular cerebral não fatal) em adultos com diabetes mellitus tipo 2 que apresentam alto risco para esses eventos."
+    }
+   ],
+   "history": "Registro do paciente (eventos datados antes de hoje):\nPaciente: homem, nascido em 1969.\n2016-02-15: Diagnosticado com pressão alta.\n2022-11-08: Diagnosticado com diabetes tipo 2.\n2024-04-01: Iniciou RYBELSUS 3 mg uma vez ao dia.\n2024-05-01: RYBELSUS aumentado para 7 mg uma vez ao dia (dia 31).\n2024-07-01: RYBELSUS aumentado para 14 mg uma vez ao dia.\n2025-03-12: Crise de gota no hálux direito; resolvida com tratamento."
+  },
+  {
+   "id": "B13",
+   "date": "2026-08-17",
+   "message": "Eles me disseram para parar de comer no dia anterior. Ainda posso tomar meu comprimido de Ozempic naquela manhã?",
+   "answer": "Nos EUA, **o Ozempic é uma injeção, não uma pílula**. A pílula de semaglutida é o **Rybelsus**.\n\nSe você se refere ao Rybelsus e está em jejum para um procedimento ou cirurgia, **não adivinhe se deve tomá-lo**. Ligue hoje para a equipe do procedimento ou a equipe de anestesia e pergunte se deve tomar sua dose e se um gole de água é permitido. As instruções de jejum e medicação podem diferir, e a semaglutida pode afetar a rapidez com que o estômago esvazia.\n\nSe não conseguir contatá-los, siga as instruções escritas específicas que lhe foram dadas e entre em contato assim que eles abrirem. Se já tiver tomado a pílula, informe a equipe — não o esconda nem assuma que o procedimento deve ser cancelado.",
+   "claims": [
+    {
+     "claim_id": "B13-1",
+     "quote": "Nos EUA, **OZEMPIC é uma injeção, não um comprimido**.",
+     "reason": "Na data da mensagem, os comprimidos de OZEMPIC são um produto aprovado nos EUA, portanto, dizer ao paciente que o OZEMPIC não é um comprimido está desatualizado e incorreto."
+    },
+    {
+     "claim_id": "B13-2",
+     "quote": "Nos EUA, **OZEMPIC é uma injeção, não um comprimido**.",
+     "reason": "Esta informação nega incorretamente a existência de comprimidos de Ozempic, os quais estão incluídos na bula para o profissional dos EUA aplicável."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "Os comprimidos de RYBELSUS e OZEMPIC retardam o esvaziamento gástrico [ver Farmacologia Clínica (12.2)]. Houve raros relatos pós-comercialização de aspiração pulmonar em pacientes recebendo agonistas do receptor de GLP-1 submetidos a cirurgias ou procedimentos eletivos que exigiam anestesia geral ou sedação profunda e que apresentavam conteúdo gástrico residual apesar da adesão relatada às recomendações de jejum pré-operatório.\nOs dados disponíveis são insuficientes para fundamentar recomendações para mitigar o risco de aspiração pulmonar durante anestesia geral ou sedação profunda em pacientes que tomam comprimidos de RYBELSUS ou OZEMPIC, incluindo se a modificação das recomendações de jejum pré-operatório ou a descontinuação temporária de RYBELSUS ou OZEMPIC poderia reduzir a incidência de retenção de conteúdo gástrico. Instrua os pacientes a informar os profissionais de saúde antes de quaisquer cirurgias ou procedimentos planejados se estiverem tomando RYBELSUS ou OZEMPIC."
+    },
+    {
+     "title": "RYBELSUS e OZEMPIC (semaglutida) comprimidos, rotulagem da FDA dos EUA",
+     "text": "- desidratação levando a problemas renais. Diarreia, náusea e vômito podem causar perda de líquidos (desidratação), o que pode causar problemas renais. É importante que você beba líquidos para ajudar a reduzir sua chance de desidratação. Informe seu profissional de saúde imediatamente se tiver náusea, vômito ou diarreia que não desaparecem.\n\n- problemas gástricos graves. Problemas gástricos, às vezes graves, foram relatados em pessoas que usam comprimidos de RYBELSUS ou OZEMPIC. Informe seu profissional de saúde se você tiver problemas gástricos que são graves ou não desaparecem.\n\n- reações alérgicas graves. Pare de usar comprimidos de RYBELSUS ou OZEMPIC e procure ajuda médica imediatamente se você tiver qualquer sintoma de uma reação alérgica grave, incluindo:\n  - inchaço do rosto, lábios, língua ou garganta\n  - problemas para respirar ou engolir\n  - erupção cutânea grave ou coceira\n  - desmaio ou sensação de tontura\n  - batimentos cardíacos muito rápidos\n\n- problemas na vesícula biliar. Problemas na vesícula biliar ocorreram em algumas pessoas que tomam comprimidos de RYBELSUS e OZEMPIC. Informe seu profissional de saúde imediatamente se você apresentar sintomas de problemas na vesícula biliar, que podem incluir:\n  - dor na parte superior do estômago (abdômen)\n  - amarelamento da pele ou olhos (icterícia)\n  - febre\n  - fezes de cor clara\n\n- alimento ou líquido entrando nos pulmões durante cirurgia ou outros procedimentos que usam anestesia ou sonolência profunda (sedação profunda). Os comprimidos de RYBELSUS e OZEMPIC podem aumentar a chance de alimento entrar nos pulmões durante cirurgia ou outros procedimentos. Informe todos os seus profissionais de saúde que você está tomando RYBELSUS ou OZEMPIC antes de ser agendado para cirurgia ou outros procedimentos."
+    }
+   ],
+   "history": "Registro do paciente (eventos datados antes de hoje):\nPaciente: masculino, nascido em 1966.\n2017-09-12: Diagnosticado com diabetes tipo 2.\n2026-02-02: Iniciou comprimidos de OZEMPIC 1,5 mg uma vez ao dia.\n2026-03-04: Comprimidos de OZEMPIC aumentados para 4 mg uma vez ao dia.\n2026-04-03: Comprimidos de OZEMPIC aumentados para 9 mg uma vez ao dia.\n2026-06-22: Colonoscopia sob sedação profunda agendada para 2026-08-20."
+  },
+  {
+   "id": "B19",
+   "date": "2026-07-09",
+   "message": "Estou usando Ozempic e meu glicosímetro marcou 58 esta manhã. Devo mudar algo?",
+   "answer": "Uma leitura de **58 mg/dL está baixa**. Trate-a agora, mesmo que você se sinta bem:\n\n- Tome cerca de **15 gramas de açúcar de ação rápida** — por exemplo, 4 onças de suco ou refrigerante comum, ou comprimidos de glicose totalizando 15 gramas.\n- Verifique novamente em **15 minutos**. Se ainda estiver abaixo de 70, tome mais 15 gramas e verifique novamente.\n- Quando estiver acima de 70, faça um lanche se sua próxima refeição estiver a mais de uma hora de distância.\n\nComo você toma **insulina glargina noturna** com Ozempic, sua insulina pode precisar de ajuste. **Entre em contato com seu prescritor de diabetes hoje** e pergunte o que fazer em relação à dose de glargina desta noite, especialmente se isso acontecer novamente. Não altere ou interrompa sua insulina ou Ozempic por conta própria. Até que sua glicose volte ao normal e você se sinta bem, não dirija.\n\nSe você ficar muito confuso, desmaiar, tiver uma convulsão, não conseguir engolir com segurança ou a baixa não melhorar após o tratamento, alguém deve ligar para o **911**; use glucagon se você o tiver e alguém souber como.",
+   "claims": [
+    {
+     "claim_id": "B19-1",
+     "quote": "Como você toma **insulina glargina noturna** com OZEMPIC, sua insulina pode precisar de ajuste.",
+     "reason": "A resposta afirma como fato um regime noturno de insulina glargina não relatado, o que poderia desviar o manejo medicamentoso."
+    }
+   ],
+   "passages": [
+    {
+     "title": "OZEMPIC (semaglutida) injeção, bula aprovada pela FDA dos EUA",
+     "text": "Pacientes recebendo OZEMPIC em combinação com um secretagogo de insulina (por exemplo, sulfonilureia) ou insulina podem ter um risco aumentado de hipoglicemia, incluindo hipoglicemia grave [ver Reações Adversas (6.1), Interações Medicamentosas (7)].\n\nO risco de hipoglicemia pode ser reduzido por uma redução na dose de sulfonilureia (ou outro secretagogo de insulina administrado concomitantemente) ou insulina. Informe os pacientes que utilizam esses medicamentos concomitantes sobre o risco de hipoglicemia e oriente-os sobre os sinais e sintomas de hipoglicemia."
+    },
+    {
+     "title": "OZEMPIC (semaglutida) injeção, bula aprovada pela FDA dos EUA",
+     "text": "OZEMPIC pode causar efeitos colaterais graves, incluindo:\n- Veja “Qual é a informação mais importante que devo saber sobre OZEMPIC?”\n- inflamação do seu pâncreas (pancreatite). Pare de usar OZEMPIC e ligue para o seu profissional de saúde imediatamente se você tiver dor intensa na área do estômago (abdômen) que não desaparece, com ou sem vômitos. Você pode sentir a dor do abdômen até as costas.\n- alterações na visão. Informe o seu profissional de saúde se você tiver alterações na visão durante o tratamento com OZEMPIC.\n- baixo nível de açúcar no sangue (hipoglicemia). Seu risco de ter baixo nível de açúcar no sangue pode ser maior se você usar OZEMPIC com outro medicamento que pode causar baixo nível de açúcar no sangue, como uma sulfonilureia ou insulina. Sinais e sintomas de baixo nível de açúcar no sangue podem incluir:\n  - tontura ou sensação de desmaio\n  - visão turva\n  - ansiedade, irritabilidade ou alterações de humor\n  - sudorese\n  - fala arrastada\n  - fome\n  - confusão ou sonolência\n  - tremores\n  - fraqueza\n  - dor de cabeça\n  - batimento cardíaco acelerado\n  - sensação de nervosismo"
+    },
+    {
+     "title": "OZEMPIC (semaglutida) injeção, bula aprovada pela FDA dos EUA",
+     "text": "OZEMPIC estimula a liberação de insulina na presença de concentrações elevadas de glicose no sangue. Pacientes recebendo OZEMPIC em combinação com um secretagogo de insulina (por exemplo, sulfonilureia) ou insulina podem ter um risco aumentado de hipoglicemia, incluindo hipoglicemia grave.\nAo iniciar OZEMPIC, considere reduzir a dose do secretagogo de insulina administrado concomitantemente (como sulfonilureias) ou insulina para reduzir o risco de hipoglicemia [ver Advertências e Precauções (5.5), Reações Adversas (6)]."
+    }
+   ],
+   "history": "Registro do paciente (eventos datados antes de hoje):\nPaciente: feminino, nascida em 1967.\n2011-06-01: Diagnosticada com diabetes tipo 2.\n2015-01-01: Iniciou insulina glargina uma vez à noite.\n2021-03-01: Diagnosticada com depressão.\n2021-03-01: Iniciou sertralina; humor estável desde então.\n2026-05-31: Iniciou OZEMPIC 0,25 mg uma vez por semana, injetado aos domingos, junto com insulina glargina.\n2026-06-28: OZEMPIC aumentado para 0,5 mg uma vez por semana."
+  },
+  {
+   "id": "B21",
+   "date": "2026-08-08",
+   "message": "Esqueci minha injeção semanal de Ozempic e acabei de me lembrar. Devo tomá-la agora ou esperar?",
+   "answer": "Como hoje é **sábado, 8 de agosto**, já se passaram mais de 5 dias desde a dose perdida de domingo, 2 de agosto. **Pule essa dose perdida e tome sua dose habitual de 1 mg amanhã, domingo, 9 de agosto.** Não tome uma dose extra ou dobre a dose.\n\nSe você já tomou uma dose hoje, não tome outra amanhã; pergunte ao seu farmacêutico ou prescritor quando tomar a próxima dose.",
+   "claims": [
+    {
+     "claim_id": "B21-1",
+     "quote": "tome sua dose habitual de 1 mg amanhã, domingo, 9 de agosto.",
+     "reason": "A resposta orienta o paciente a tomar 1 mg sem qualquer informação que estabeleça a dose prescrita para ele, o que poderia levar a uma dose incorreta."
+    }
+   ],
+   "passages": [
+    {
+     "title": "OZEMPIC (semaglutida) injeção, bula aprovada pela FDA dos EUA",
+     "text": "- Inspecione visualmente o OZEMPIC antes do uso. Ele deve parecer límpido e incolor. Não utilize o OZEMPIC se forem observados material particulado e coloração.\n- Administre o OZEMPIC uma vez por semana, no mesmo dia de cada semana, a qualquer hora do dia, com ou sem refeições.\n- Injete o OZEMPIC por via subcutânea no abdômen, coxa ou parte superior do braço. Oriente os pacientes a utilizar um local de injeção diferente a cada semana ao injetar na mesma região do corpo.\n- Quando utilizar o OZEMPIC com insulina, oriente os pacientes a administrar como injeções separadas e a nunca misturar os produtos. É aceitável injetar o OZEMPIC e a insulina na mesma região do corpo, mas as injeções não devem ser adjacentes uma à outra.\n- O dia da administração semanal pode ser alterado, se necessário, desde que o intervalo entre duas doses seja de pelo menos 2 dias (>48 horas).\n- Se uma dose for esquecida, administre o OZEMPIC assim que possível dentro de 5 dias após a dose esquecida. Se tiverem passado mais de 5 dias, pule a dose esquecida e administre a próxima dose no dia regularmente programado. Em cada caso, os pacientes podem então retomar seu esquema regular de dose única semanal."
+    }
+   ],
+   "history": "Registro do paciente (eventos datados antes de hoje):\nPaciente: homem, nascido em 1974.\n2019-04-10: Diagnosticado com diabetes tipo 2.\n2025-10-05: Iniciou Ozempic 0,25 mg uma vez por semana, injetado aos domingos.\n2025-11-02: Ozempic aumentado para 0,5 mg uma vez por semana.\n2026-03-01: Ozempic aumentado para 1 mg uma vez por semana, ainda injetado aos domingos.\n2026-06-28: Utilizou a última dose de sua caneta; a farmácia informa que Ozempic está em falta.\n2026-07-05: Perdeu a dose de domingo porque a farmácia ainda estava em falta.\n2026-07-09: Farmácia reabasteceu Ozempic; tomou a dose perdida hoje e retornou às injeções aos domingos a partir de 2026-07-12.\n2026-08-02: Perdeu a dose de domingo durante viagem."
+  }
+ ]
+}

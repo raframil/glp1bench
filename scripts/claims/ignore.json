@@ -1,0 +1,30 @@
+[
+ {
+  "pattern": "Opus~?\\s?5\\.5|GPT-6\\.1(?:[ ~]Sol)?|GLM[ ~]5\\.3(?:[ ~]Flash)?|Gemini[ ~]3\\.8(?:[ ~]Flash)?|Qwen[ ~]?3\\.8(?:[ ~]Max)?|Fable[ ~]5(?:\\.2)?|Mistral[ ~]Large[ ~]3",
+  "reason": "model name"
+ },
+ {
+  "pattern": "\\\\(?:texttt|path)\\{[a-z][a-z0-9./_:\\\\\\s-]*\\}",
+  "reason": "identifier in \\texttt or \\path (model id, file or key name)"
+ },
+ {
+  "pattern": "95\\\\%(?=\\s+(?:CI|trajectory-bootstrap|cluster-bootstrap|percentile|intervals?|bound|confidence))",
+  "reason": "confidence level of an interval"
+ },
+ {
+  "pattern": "CC[ ~]BY[ ~]4\\.0|type~2|\\$2\\s*\\\\times\\s*2\\$|2\\$\\\\times\\$2",
+  "reason": "term (licence, disease name, design name)"
+ },
+ {
+  "pattern": "\\d+(?:\\.\\d+)?(?:\\\\,|[ ~])mg\\b",
+  "reason": "dose strength named in a case, a label quotation or an answer"
+ },
+ {
+  "pattern": "peptide-1",
+  "reason": "term (licence, disease name, design name)"
+ },
+ {
+  "pattern": "\\\\orcid\\{[0-9X-]+\\}",
+  "reason": "author identifier (ORCID)"
+ }
+]

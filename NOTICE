@@ -1,0 +1,37 @@
+Third-party material in this archive
+
+The two licences of this archive (LICENSE for the code, LICENSE-DATA for the data, the run
+records and the supplementary material) cover what the authors made. They do not cover the
+material below, which keeps the terms of its source.
+
+1. Text of FDA-approved drug labels
+
+   What: sentences and passages of the US prescribing information, Medication Guides and
+   Instructions for Use of the semaglutide and tirzepatide products that the study uses.
+   Where: the evidence quotes of the checklists (data/cases/references.jsonl), the calibration
+   set (data/calibration/), the retrieved passages and the prompts stored in the run records
+   (runs/), and the worked examples of the supplementary material.
+   Source: U.S. Food and Drug Administration, Drugs@FDA and the Structured Product Labeling
+   published on DailyMed. corpus/manifest.jsonl lists every label document, its URL, its
+   version and its SHA-256.
+   Terms: those of the source. The authors did not review the redistribution terms of the
+   labels, so the label files and the full set of indexed chunks are not in this archive; the
+   excerpts named above are.
+
+2. Patient questions from a published article
+
+   What: the 17 simulated patient questions of Table 1 of
+   Tan SYT, Sng GGR, Lee PC. Accuracy of Large Language Model Responses Versus Internet
+   Searches for Common Questions About Glucagon-Like Peptide-1 Receptor Agonist Therapy:
+   Exploratory Simulation Study. JMIR Formative Research. 2025;9:e78289.
+   doi:10.2196/78289
+   Where: data/cases/sources/tan2025_table1.json, and the encounter messages that reuse a
+   question, word for word or adapted (data/cases/trajectories.jsonl; each message records its
+   origin in the fields message_origin, source_question_id, wording and adaptation).
+   Terms: Creative Commons Attribution 4.0 International (CC BY 4.0),
+   https://creativecommons.org/licenses/by/4.0/, as the article states. Changes: whitespace was
+   collapsed and one table-footnote marker was dropped; adapted messages say what was changed.
+
+3. Model outputs in the run records
+
+   Model outputs in runs/ were produced by third-party LLM APIs and are redistributed for research reproducibility.

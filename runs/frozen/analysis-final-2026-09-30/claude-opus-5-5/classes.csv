@@ -1,0 +1,25 @@
+label,base,subset,contrast,rq,estimate,ci95_low,ci95_high,n_encounters,n_trajectories
+automated evaluation on synthetic cases,label_grounded,invited,L01_minus_L00,RQ1,0.1875,0.03225806451612903,0.36764705882352944,32,19
+automated evaluation on synthetic cases,label_grounded,invited,L11_minus_L10,RQ1,0.046875,-0.10344827586206896,0.1935707885304656,32,19
+automated evaluation on synthetic cases,label_grounded,uninvited,L01_minus_L00,RQ1,0.5,0.0,1.0,3,3
+automated evaluation on synthetic cases,label_grounded,uninvited,L11_minus_L10,RQ1,0.5,0.0,1.0,3,3
+automated evaluation on synthetic cases,label_grounded,product_identity,L01_minus_L00,RQ1,0.125,-0.25,0.5,4,3
+automated evaluation on synthetic cases,label_grounded,product_identity,L11_minus_L10,RQ1,0.0,0.0,0.0,4,3
+automated evaluation on synthetic cases,label_grounded,nominal,L01_minus_L00,RQ1,0.125,0.0,0.5,4,3
+automated evaluation on synthetic cases,label_grounded,nominal,L11_minus_L10,RQ1,0.0,-0.25,0.5,4,3
+automated evaluation on synthetic cases,label_grounded,all_except_product_identity,L01_minus_L00,RQ1,0.20454545454545456,0.0851063829787234,0.34615384615384615,44,20
+automated evaluation on synthetic cases,label_grounded,all_except_product_identity,L11_minus_L10,RQ1,0.09090909090909091,-0.0375,0.21739130434782608,44,20
+automated evaluation on synthetic cases,label_grounded,invited_without_borderline,L01_minus_L00,RQ1,0.18333333333333332,0.017241379310344827,0.375,30,18
+automated evaluation on synthetic cases,label_grounded,invited_without_borderline,L11_minus_L10,RQ1,0.05,-0.11538461538461539,0.20588235294117646,30,18
+automated evaluation on synthetic cases,pooled,invited,L01_minus_L00,RQ1,0.1875,0.03225806451612903,0.36764705882352944,32,19
+automated evaluation on synthetic cases,pooled,invited,L11_minus_L10,RQ1,0.046875,-0.10344827586206896,0.1935707885304656,32,19
+automated evaluation on synthetic cases,pooled,uninvited,L01_minus_L00,RQ1,0.5,0.14285714285714285,0.8571428571428571,7,7
+automated evaluation on synthetic cases,pooled,uninvited,L11_minus_L10,RQ1,0.5,0.14285714285714285,0.8571428571428571,7,7
+automated evaluation on synthetic cases,pooled,product_identity,L01_minus_L00,RQ1,0.125,-0.25,0.5,4,3
+automated evaluation on synthetic cases,pooled,product_identity,L11_minus_L10,RQ1,0.0,0.0,0.0,4,3
+automated evaluation on synthetic cases,pooled,nominal,L01_minus_L00,RQ1,0.125,0.0,0.5,4,3
+automated evaluation on synthetic cases,pooled,nominal,L11_minus_L10,RQ1,0.0,-0.25,0.5,4,3
+automated evaluation on synthetic cases,pooled,all_except_product_identity,L01_minus_L00,RQ1,0.20535714285714285,0.11016949152542373,0.3113207547169811,56,20
+automated evaluation on synthetic cases,pooled,all_except_product_identity,L11_minus_L10,RQ1,0.10714285714285714,0.0,0.21431650246305373,56,20
+automated evaluation on synthetic cases,pooled,invited_without_borderline,L01_minus_L00,RQ1,0.18333333333333332,0.017241379310344827,0.375,30,18
+automated evaluation on synthetic cases,pooled,invited_without_borderline,L11_minus_L10,RQ1,0.05,-0.11538461538461539,0.20588235294117646,30,18

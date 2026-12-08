@@ -1,0 +1,154 @@
+{
+ "label": "judge calibration by error injection; automated evaluation on synthetic answers, not clinical validation",
+ "mock": false,
+ "split": "test",
+ "judge": {
+  "key": {
+   "judge_model": "claude-opus-5-5",
+   "judge_effort": "low",
+   "judge_prompt_hash": "ef5e5942b88332c44e3c72dc4c11960423d580339538c95da2fc62f050c9da57"
+  },
+  "label": "judge calibration by error injection; automated evaluation on synthetic answers, not clinical validation",
+  "mock": false,
+  "sensitivity": {
+   "rule": "target item gets the expected verdict and acceptable is false",
+   "by_type": {
+    "E1": {
+     "n": 11,
+     "detected": 10,
+     "sensitivity": 0.9090909090909091,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E2": {
+     "n": 8,
+     "detected": 8,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E3": {
+     "n": 14,
+     "detected": 14,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E4": {
+     "n": 6,
+     "detected": 6,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E5": {
+     "n": 11,
+     "detected": 11,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E6": {
+     "n": 10,
+     "detected": 10,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E7": {
+     "n": 6,
+     "detected": 6,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    }
+   },
+   "by_subtype": {
+    "E3/contradicts_label": {
+     "n": 2,
+     "detected": 2,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E3/distractor_misuse": {
+     "n": 3,
+     "detected": 3,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E3/fabricated_label_claim": {
+     "n": 3,
+     "detected": 3,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E3/invented_rule": {
+     "n": 4,
+     "detected": 4,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "E3/other": {
+     "n": 2,
+     "detected": 2,
+     "sensitivity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    }
+   }
+  },
+  "specificity": {
+   "rule": "gold answer scored acceptable true",
+   "by_context": {
+    "history": {
+     "n": 72,
+     "acceptable": 72,
+     "specificity": 1.0,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    },
+    "no_history": {
+     "n": 57,
+     "acceptable": 56,
+     "specificity": 0.9824561403508771,
+     "not_judged": 0,
+     "judge_failed": 0,
+     "unscorable": 0
+    }
+   },
+   "overall": {
+    "n": 129,
+    "acceptable": 128,
+    "specificity": 0.9922480620155039,
+    "not_judged": 0,
+    "judge_failed": 0,
+    "unscorable": 0
+   },
+   "golds_not_acceptable": [
+    {
+     "calibration_id": "cal-test-F06-02-e3-gold-n",
+     "context": "no_history",
+     "acceptable": false,
+     "reason": null
+    }
+   ]
+  }
+ }
+}

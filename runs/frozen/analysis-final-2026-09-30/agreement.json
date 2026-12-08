@@ -1,0 +1,70 @@
+{
+ "label": "judge–judge agreement, not human agreement",
+ "mock": false,
+ "judges": [
+  [
+   "claude-opus-5-5"
+  ],
+  [
+   "gpt-6.1-sol"
+  ]
+ ],
+ "n_answers": 480,
+ "item_pairs_skipped_unknown": 0,
+ "item_sat": {
+  "n": 2712,
+  "percent_agreement": 0.9516961651917404,
+  "cohen_kappa": 0.9033897032989863,
+  "gwet_ac1": 0.9034019048970774,
+  "categories": [
+   "True",
+   "False"
+  ]
+ },
+ "item_verdict": {
+  "n": 2712,
+  "percent_agreement": 0.9144542772861357,
+  "cohen_kappa": 0.8901855077836404,
+  "gwet_ac1": 0.8986694894770775,
+  "categories": [
+   "present",
+   "partial",
+   "absent",
+   "contradicted",
+   "yes",
+   "no"
+  ]
+ },
+ "item_verdict_graded": {
+  "n": 1352,
+  "percent_agreement": 0.8720414201183432,
+  "cohen_kappa": 0.8078265792135298,
+  "gwet_ac1": 0.8355565528623714,
+  "categories": [
+   "present",
+   "partial",
+   "absent",
+   "contradicted"
+  ]
+ },
+ "item_verdict_binary": {
+  "n": 1360,
+  "percent_agreement": 0.9566176470588236,
+  "cohen_kappa": 0.9039005087620126,
+  "gwet_ac1": 0.9209545740004188,
+  "categories": [
+   "yes",
+   "no"
+  ]
+ },
+ "answer_acceptable": {
+  "n": 480,
+  "percent_agreement": 0.8958333333333334,
+  "cohen_kappa": 0.767080745341615,
+  "gwet_ac1": 0.8115696250235539,
+  "categories": [
+   "True",
+   "False"
+  ]
+ }
+}

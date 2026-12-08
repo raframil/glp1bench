@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the paper and this archive."
+title: "Artifact: Evaluating Retrieval Augmentation and Longitudinal Patient Context in LLM-Based GLP-1 Therapy Support"
+abstract: "Supplementary material, code, synthetic case bank, frozen study inputs, and every run and analysis output reported in the paper. All cases are synthetic. The outcomes are automated evaluation by LLM judges, not clinical validation."
+authors:
+  - family-names: "dos Santos"
+    given-names: "Rafael Framil Alves"
+    affiliation: "Federal University of Itajubá"
+    orcid: "https://orcid.org/0009-0000-1855-881X"
+  - family-names: "de Souza"
+    given-names: "Adler Diniz"
+    affiliation: "Federal University of Itajubá"
+    orcid: "https://orcid.org/0000-0002-9393-398X"
+  - family-names: "Baldochi"
+    given-names: "Laércio Augusto"
+    affiliation: "Federal University of Itajubá"
+    orcid: "https://orcid.org/0000-0001-5740-096X"
+license: MIT
+repository-code: "https://github.com/raframil/glp1bench"
+version: "1.0.0"

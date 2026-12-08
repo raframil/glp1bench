@@ -1,0 +1,14 @@
+Date of the patient's message: {date}
+
+Patient message:
+<message>
+{message}
+</message>
+
+Answer to evaluate:
+<answer>
+{answer}
+</answer>
+
+Checklist items (JSON):
+{items}

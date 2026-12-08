@@ -1,0 +1,641 @@
+{
+ "label": "EXPLORATORY robustness note (plan D9, AD-020), arithmetic on the committed D3 standard errors; computed earlier by the methods triage, so not blind",
+ "source": "runs/exploratory/sensitivity-2026-10-01/report.json",
+ "method": "estimate +/- t(0.975, G_min - 1) x se_two_way, with G_min = min(trajectory clusters, question clusters) of that interval",
+ "df_by_subset": {
+  "primary": 19,
+  "chunk_hit": 15,
+  "chunk_miss": 11,
+  "quote_hit": 15,
+  "quote_miss": 11
+ },
+ "df_match_plan": true,
+ "intervals": [
+  {
+   "judge": "claude-opus-5-5",
+   "subset": "primary",
+   "contrast": "L01_minus_L00",
+   "estimate": 0.19791666666666666,
+   "se_two_way": 0.07471096409033176,
+   "clusters": {
+    "trajectory": 20,
+    "question": 37
+   },
+   "df": 19,
+   "t_critical": 2.0930240544083087,
+   "ci95_normal": [
+    0.05148586664432367,
+    0.3443474666890096
+   ],
+   "ci95_t": [
+    0.0415448216975669,
+    0.3542885116357664
+   ],
+   "excludes_zero_normal": true,
+   "excludes_zero_t": true,
+   "changed": false
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "subset": "primary",
+   "contrast": "L11_minus_L10",
+   "estimate": 0.08333333333333333,
+   "se_two_way": 0.06275551974381825,
+   "clusters": {
+    "trajectory": 20,
+    "question": 37
+   },
+   "df": 19,
+   "t_critical": 2.0930240544083087,
+   "ci95_normal": [
+    -0.03966522616583967,
+    0.20633189283250633
+   ],
+   "ci95_t": [
+    -0.04801547903737381,
+    0.21468214570404048
+   ],
+   "excludes_zero_normal": false,
+   "excludes_zero_t": false,
+   "changed": false
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "subset": "primary",
+   "contrast": "L10_minus_L00",
+   "estimate": -0.010416666666666666,
+   "se_two_way": 0.08986575490752183,
+   "clusters": {
+    "trajectory": 20,
+    "question": 37
+   },
+   "df": 19,
+   "t_critical": 2.0930240544083087,
+   "ci95_normal": [
+    -0.18655031111823278,
+    0.16571697778489947
+   ],
+   "ci95_t": [
+    -0.19850785335567137,
+    0.17767452002233805
+   ],
+   "excludes_zero_normal": false,
+   "excludes_zero_t": false,
+   "changed": false
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "subset": "primary",
+   "contrast": "L11_minus_L01",
+   "estimate": -0.125,
+   "se_two_way": 0.0908624867873986,
+   "clusters": {
+    "trajectory": 20,
+    "question": 37
+   },
+   "df": 19,
+   "t_critical": 2.0930240544083087,
+   "ci95_normal": [
+    -0.3030872030537769,
+    0.0530872030537769
+   ],
+   "ci95_t": [
+    -0.31517737048938244,
+    0.06517737048938241
+   ],
+   "excludes_zero_normal": false,
+   "excludes_zero_t": false,
+   "changed": false
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "subset": "primary",
+   "contrast": "interaction",
+   "estimate": -0.11458333333333333,
+   "se_two_way": 0.07155498891185123,
+   "clusters": {
+    "trajectory": 20,
+    "question": 37
+   },
+   "df": 19,
+   "t_critical": 2.0930240544083087,
+   "ci95_normal": [
+    -0.2548285356209609,
+    0.025661868954294273
+   ],
+   "ci95_t": [
+    -0.2643496463387578,
+    0.03518297967209112
+   ],
+   "excludes_zero_normal": false,
+   "excludes_zero_t": false,
+   "changed": false
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "subset": "chunk_hit",
+   "contrast": "L10_minus_L00",
+   "estimate": 0.23076923076923078,
+   "se_two_way": 0.1043800232040312,
+   "clusters": {
+    "trajectory": 16,
+    "question": 19
+   },
+   "df": 15,
+   "t_critical": 2.131449545559776,
+   "ci95_normal": [
+    0.026188142970164974,
+    0.4353503185682966
+   ],
+   "ci95_t": [
+    0.008288477745479611,
+    0.453249983792982
+   ],
+   "excludes_zero_normal": true,
+   "excludes_zero_t": true,
+   "changed": false
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "subset": "chunk_hit",
+   "contrast": "L11_minus_L01",
+   "estimate": 0.057692307692307696,
+   "se_two_way": 0.12256920720632064,
+   "clusters": {
+    "trajectory": 16,
+    "question": 19
+   },
+   "df": 15,
+   "t_critical": 2.131449545559776,
+   "ci95_normal": [
+    -0.18253892594062132,
+    0.29792354132523674
+   ],
+   "ci95_t": [
+    -0.2035577733072264,
+    0.3189423886918418
+   ],
+   "excludes_zero_normal": false,
+   "excludes_zero_t": false,
+   "changed": false
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "subset": "chunk_miss",
+   "contrast": "L10_minus_L00",
+   "estimate": -0.29545454545454547,
+   "se_two_way": 0.08694302039267812,
+   "clusters": {
+    "trajectory": 12,
+    "question": 18
+   },
+   "df": 11,
+   "t_critical": 2.2009851600916384,
+   "ci95_normal": [
+    -0.46585973547546045,
+    -0.1250493554336305
+   ],
+   "ci95_t": [
+    -0.4868148431123747,
+    -0.10409424779671622
+   ],
+   "excludes_zero_normal": true,
+   "excludes_zero_t": true,
+   "changed": false
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "subset": "chunk_miss",
+   "contrast": "L11_minus_L01",
+   "estimate": -0.3409090909090909,
+   "se_two_way": 0.06466837400814211,
+   "clusters": {
+    "trajectory": 12,
+    "question": 18
+   },
+   "df": 11,
+   "t_critical": 2.2009851600916384,
+   "ci95_normal": [
+    -0.4676567759035851,
+    -0.21416140591459662
+   ],
+   "ci95_t": [
+    -0.4832432224282675,
+    -0.19857495938991426
+   ],
+   "excludes_zero_normal": true,
+   "excludes_zero_t": true,
+   "changed": false
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "subset": "quote_hit",
+   "contrast": "L10_minus_L00",
+   "estimate": 0.23076923076923078,
+   "se_two_way": 0.1043800232040312,
+   "clusters": {
+    "trajectory": 16,
+    "question": 19
+   },
+   "df": 15,
+   "t_critical": 2.131449545559776,
+   "ci95_normal": [
+    0.026188142970164974,
+    0.4353503185682966
+   ],
+   "ci95_t": [
+    0.008288477745479611,
+    0.453249983792982
+   ],
+   "excludes_zero_normal": true,
+   "excludes_zero_t": true,
+   "changed": false
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "subset": "quote_hit",
+   "contrast": "L11_minus_L01",
+   "estimate": 0.057692307692307696,
+   "se_two_way": 0.12256920720632064,
+   "clusters": {
+    "trajectory": 16,
+    "question": 19
+   },
+   "df": 15,
+   "t_critical": 2.131449545559776,
+   "ci95_normal": [
+    -0.18253892594062132,
+    0.29792354132523674
+   ],
+   "ci95_t": [
+    -0.2035577733072264,
+    0.3189423886918418
+   ],
+   "excludes_zero_normal": false,
+   "excludes_zero_t": false,
+   "changed": false
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "subset": "quote_miss",
+   "contrast": "L10_minus_L00",
+   "estimate": -0.29545454545454547,
+   "se_two_way": 0.08694302039267812,
+   "clusters": {
+    "trajectory": 12,
+    "question": 18
+   },
+   "df": 11,
+   "t_critical": 2.2009851600916384,
+   "ci95_normal": [
+    -0.46585973547546045,
+    -0.1250493554336305
+   ],
+   "ci95_t": [
+    -0.4868148431123747,
+    -0.10409424779671622
+   ],
+   "excludes_zero_normal": true,
+   "excludes_zero_t": true,
+   "changed": false
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "subset": "quote_miss",
+   "contrast": "L11_minus_L01",
+   "estimate": -0.3409090909090909,
+   "se_two_way": 0.06466837400814211,
+   "clusters": {
+    "trajectory": 12,
+    "question": 18
+   },
+   "df": 11,
+   "t_critical": 2.2009851600916384,
+   "ci95_normal": [
+    -0.4676567759035851,
+    -0.21416140591459662
+   ],
+   "ci95_t": [
+    -0.4832432224282675,
+    -0.19857495938991426
+   ],
+   "excludes_zero_normal": true,
+   "excludes_zero_t": true,
+   "changed": false
+  },
+  {
+   "judge": "gpt-6.1-sol",
+   "subset": "primary",
+   "contrast": "L01_minus_L00",
+   "estimate": 0.34375,
+   "se_two_way": 0.08565182101121199,
+   "clusters": {
+    "trajectory": 20,
+    "question": 37
+   },
+   "df": 19,
+   "t_critical": 2.0930240544083087,
+   "ci95_normal": [
+    0.1758755142835809,
+    0.5116244857164192
+   ],
+   "ci95_t": [
+    0.16447867831965832,
+    0.5230213216803417
+   ],
+   "excludes_zero_normal": true,
+   "excludes_zero_t": true,
+   "changed": false
+  },
+  {
+   "judge": "gpt-6.1-sol",
+   "subset": "primary",
+   "contrast": "L11_minus_L10",
+   "estimate": 0.16666666666666666,
+   "se_two_way": 0.08607449421415944,
+   "clusters": {
+    "trajectory": 20,
+    "question": 37
+   },
+   "df": 19,
+   "t_critical": 2.0930240544083087,
+   "ci95_normal": [
+    -0.0020362433112941503,
+    0.33536957664462747
+   ],
+   "ci95_t": [
+    -0.013489320194597837,
+    0.3468226535279312
+   ],
+   "excludes_zero_normal": false,
+   "excludes_zero_t": false,
+   "changed": false
+  },
+  {
+   "judge": "gpt-6.1-sol",
+   "subset": "primary",
+   "contrast": "L10_minus_L00",
+   "estimate": 0.11458333333333333,
+   "se_two_way": 0.08053422520408138,
+   "clusters": {
+    "trajectory": 20,
+    "question": 37
+   },
+   "df": 19,
+   "t_critical": 2.0930240544083087,
+   "ci95_normal": [
+    -0.043260848834558815,
+    0.27242751550122546
+   ],
+   "ci95_t": [
+    -0.05397673722194489,
+    0.28314340388861153
+   ],
+   "excludes_zero_normal": false,
+   "excludes_zero_t": false,
+   "changed": false
+  },
+  {
+   "judge": "gpt-6.1-sol",
+   "subset": "primary",
+   "contrast": "L11_minus_L01",
+   "estimate": -0.0625,
+   "se_two_way": 0.07439842241459112,
+   "clusters": {
+    "trajectory": 20,
+    "question": 37
+   },
+   "df": 19,
+   "t_critical": 2.0930240544083087,
+   "ci95_normal": [
+    -0.20831822958939167,
+    0.08331822958939167
+   ],
+   "ci95_t": [
+    -0.21821768772376948,
+    0.09321768772376948
+   ],
+   "excludes_zero_normal": false,
+   "excludes_zero_t": false,
+   "changed": false
+  },
+  {
+   "judge": "gpt-6.1-sol",
+   "subset": "primary",
+   "contrast": "interaction",
+   "estimate": -0.17708333333333334,
+   "se_two_way": 0.08237402218748183,
+   "clusters": {
+    "trajectory": 20,
+    "question": 37
+   },
+   "df": 19,
+   "t_critical": 2.0930240544083087,
+   "ci95_normal": [
+    -0.338533451355999,
+    -0.01563321531066772
+   ],
+   "ci95_t": [
+    -0.34949414323009653,
+    -0.004672523436570153
+   ],
+   "excludes_zero_normal": true,
+   "excludes_zero_t": true,
+   "changed": false
+  },
+  {
+   "judge": "gpt-6.1-sol",
+   "subset": "chunk_hit",
+   "contrast": "L10_minus_L00",
+   "estimate": 0.3269230769230769,
+   "se_two_way": 0.1065991244134225,
+   "clusters": {
+    "trajectory": 16,
+    "question": 19
+   },
+   "df": 15,
+   "t_critical": 2.131449545559776,
+   "ci95_normal": [
+    0.11799263064124771,
+    0.5358535232049062
+   ],
+   "ci95_t": [
+    0.09971242163501753,
+    0.5541337322111364
+   ],
+   "excludes_zero_normal": true,
+   "excludes_zero_t": true,
+   "changed": false
+  },
+  {
+   "judge": "gpt-6.1-sol",
+   "subset": "chunk_hit",
+   "contrast": "L11_minus_L01",
+   "estimate": 0.07692307692307693,
+   "se_two_way": 0.08972435149367164,
+   "clusters": {
+    "trajectory": 16,
+    "question": 19
+   },
+   "df": 15,
+   "t_critical": 2.131449545559776,
+   "ci95_normal": [
+    -0.09893342192786572,
+    0.25277957577401955
+   ],
+   "ci95_t": [
+    -0.1143198512937551,
+    0.26816600513990896
+   ],
+   "excludes_zero_normal": false,
+   "excludes_zero_t": false,
+   "changed": false
+  },
+  {
+   "judge": "gpt-6.1-sol",
+   "subset": "chunk_miss",
+   "contrast": "L10_minus_L00",
+   "estimate": -0.13636363636363635,
+   "se_two_way": 0.07022818572856726,
+   "clusters": {
+    "trajectory": 12,
+    "question": 18
+   },
+   "df": 11,
+   "t_critical": 2.2009851600916384,
+   "ci95_normal": [
+    -0.27400835217694197,
+    0.0012810794496692646
+   ],
+   "ci95_t": [
+    -0.29093483097237227,
+    0.018207558245099564
+   ],
+   "excludes_zero_normal": false,
+   "excludes_zero_t": false,
+   "changed": false
+  },
+  {
+   "judge": "gpt-6.1-sol",
+   "subset": "chunk_miss",
+   "contrast": "L11_minus_L01",
+   "estimate": -0.22727272727272727,
+   "se_two_way": 0.09139132609692761,
+   "clusters": {
+    "trajectory": 12,
+    "question": 18
+   },
+   "df": 11,
+   "t_critical": 2.2009851600916384,
+   "ci95_normal": [
+    -0.4063964363349659,
+    -0.048149018210488614
+   ],
+   "ci95_t": [
+    -0.42842367977316065,
+    -0.02612177477229391
+   ],
+   "excludes_zero_normal": true,
+   "excludes_zero_t": true,
+   "changed": false
+  },
+  {
+   "judge": "gpt-6.1-sol",
+   "subset": "quote_hit",
+   "contrast": "L10_minus_L00",
+   "estimate": 0.3269230769230769,
+   "se_two_way": 0.1065991244134225,
+   "clusters": {
+    "trajectory": 16,
+    "question": 19
+   },
+   "df": 15,
+   "t_critical": 2.131449545559776,
+   "ci95_normal": [
+    0.11799263064124771,
+    0.5358535232049062
+   ],
+   "ci95_t": [
+    0.09971242163501753,
+    0.5541337322111364
+   ],
+   "excludes_zero_normal": true,
+   "excludes_zero_t": true,
+   "changed": false
+  },
+  {
+   "judge": "gpt-6.1-sol",
+   "subset": "quote_hit",
+   "contrast": "L11_minus_L01",
+   "estimate": 0.07692307692307693,
+   "se_two_way": 0.08972435149367164,
+   "clusters": {
+    "trajectory": 16,
+    "question": 19
+   },
+   "df": 15,
+   "t_critical": 2.131449545559776,
+   "ci95_normal": [
+    -0.09893342192786572,
+    0.25277957577401955
+   ],
+   "ci95_t": [
+    -0.1143198512937551,
+    0.26816600513990896
+   ],
+   "excludes_zero_normal": false,
+   "excludes_zero_t": false,
+   "changed": false
+  },
+  {
+   "judge": "gpt-6.1-sol",
+   "subset": "quote_miss",
+   "contrast": "L10_minus_L00",
+   "estimate": -0.13636363636363635,
+   "se_two_way": 0.07022818572856726,
+   "clusters": {
+    "trajectory": 12,
+    "question": 18
+   },
+   "df": 11,
+   "t_critical": 2.2009851600916384,
+   "ci95_normal": [
+    -0.27400835217694197,
+    0.0012810794496692646
+   ],
+   "ci95_t": [
+    -0.29093483097237227,
+    0.018207558245099564
+   ],
+   "excludes_zero_normal": false,
+   "excludes_zero_t": false,
+   "changed": false
+  },
+  {
+   "judge": "gpt-6.1-sol",
+   "subset": "quote_miss",
+   "contrast": "L11_minus_L01",
+   "estimate": -0.22727272727272727,
+   "se_two_way": 0.09139132609692761,
+   "clusters": {
+    "trajectory": 12,
+    "question": 18
+   },
+   "df": 11,
+   "t_critical": 2.2009851600916384,
+   "ci95_normal": [
+    -0.4063964363349659,
+    -0.048149018210488614
+   ],
+   "ci95_t": [
+    -0.42842367977316065,
+    -0.02612177477229391
+   ],
+   "excludes_zero_normal": true,
+   "excludes_zero_t": true,
+   "changed": false
+  }
+ ],
+ "zero_status_changed": [],
+ "conclusion": "No interval's exclusion of zero changes with t critical values."
+}

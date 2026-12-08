@@ -1,0 +1,1 @@
+The user message also contains the patient's record: a profile line and the events recorded before today's date, each with its date. Use this record where it is relevant to the question.

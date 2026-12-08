@@ -1,0 +1,1174 @@
+{
+ "label": "EXPLORATORY post-freeze blind independent adjudication (plan D13, D13-T, D13-R); human ratings, not clinical validation",
+ "ratings_sha256": "44a7cc66043010cbfcfefe1a568e4c626c33f604018da5c8f58e2f650c301a3d",
+ "ratings_commit": "41d52cd504ea5e87b12a6c59866fdbfe5a53c897",
+ "export_sha256": {
+  "ratings.jsonl": "b3bc04a0c762a5daaa98ff9a28930b6e2def4279f36950b58e2654609dea9ae2",
+  "latest.jsonl": "44a7cc66043010cbfcfefe1a568e4c626c33f604018da5c8f58e2f650c301a3d",
+  "raters.json": "3340efb2376f7369ed9b2df44f87b196ea8564cffc2d2805a038a3cd4bb1520b"
+ },
+ "items_sha256": "4c8b7c772e3ddee96cec01631bf8736d641e8477d4d9a7dfe96e46e51489c4ce",
+ "rows_on_other_hashes": 0,
+ "z": 1.959964,
+ "number_rule_units": [
+  "B21-1"
+ ],
+ "raters": {
+  "R1": {
+   "completed": {
+    "A": true,
+    "B": true
+   },
+   "minutes": 300.4,
+   "flags": {
+    "translation_issue": {
+     "A": 0,
+     "B": 0
+    },
+    "hard_to_judge": {
+     "A": 0,
+     "B": 0
+    }
+   },
+   "sample_a": {
+    "n": 40,
+    "credit": {
+     "P-yes": {
+      "k": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7224671969739421,
+       0.9999999999999999
+      ]
+     },
+     "P-no": {
+      "k": 9,
+      "n": 10,
+      "share": 0.9,
+      "wilson95": [
+       0.5958499704752279,
+       0.982123787103926
+      ]
+     },
+     "N-yes": {
+      "k": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7224671969739421,
+       0.9999999999999999
+      ]
+     },
+     "N-no": {
+      "k": 9,
+      "n": 10,
+      "share": 0.9,
+      "wilson95": [
+       0.5958499704752279,
+       0.982123787103926
+      ]
+     }
+    },
+    "full_scale": {
+     "P-yes": {
+      "present": 7,
+      "partial": 3
+     },
+     "P-no": {
+      "present": 6,
+      "absent": 1,
+      "partial": 3
+     },
+     "N-yes": {
+      "present": 4,
+      "partial": 6
+     },
+     "N-no": {
+      "absent": 1,
+      "partial": 4,
+      "present": 5
+     }
+    },
+    "credit_on_primary_no_P_minus_N": {
+     "diff": 0.0,
+     "ci95": [
+      -0.31504215093890325,
+      0.31504215093890325
+     ]
+    },
+    "rule_fires": false,
+    "strict_present_only_descriptive": {
+     "P-yes": {
+      "k": 7,
+      "n": 10,
+      "share": 0.7,
+      "wilson95": [
+       0.3967781453459709,
+       0.892208733443606
+      ]
+     },
+     "P-no": {
+      "k": 6,
+      "n": 10,
+      "share": 0.6,
+      "wilson95": [
+       0.3126737679211953,
+       0.831819671473593
+      ]
+     },
+     "N-yes": {
+      "k": 4,
+      "n": 10,
+      "share": 0.4,
+      "wilson95": [
+       0.1681803285264069,
+       0.6873262320788047
+      ]
+     },
+     "N-no": {
+      "k": 5,
+      "n": 10,
+      "share": 0.5,
+      "wilson95": [
+       0.23659308901147935,
+       0.7634069109885206
+      ]
+     }
+    }
+   },
+   "sample_a_without_rater_flags": {
+    "n": 40,
+    "credit": {
+     "P-yes": {
+      "k": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7224671969739421,
+       0.9999999999999999
+      ]
+     },
+     "P-no": {
+      "k": 9,
+      "n": 10,
+      "share": 0.9,
+      "wilson95": [
+       0.5958499704752279,
+       0.982123787103926
+      ]
+     },
+     "N-yes": {
+      "k": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7224671969739421,
+       0.9999999999999999
+      ]
+     },
+     "N-no": {
+      "k": 9,
+      "n": 10,
+      "share": 0.9,
+      "wilson95": [
+       0.5958499704752279,
+       0.982123787103926
+      ]
+     }
+    },
+    "full_scale": {
+     "P-yes": {
+      "present": 7,
+      "partial": 3
+     },
+     "P-no": {
+      "present": 6,
+      "absent": 1,
+      "partial": 3
+     },
+     "N-yes": {
+      "present": 4,
+      "partial": 6
+     },
+     "N-no": {
+      "absent": 1,
+      "partial": 4,
+      "present": 5
+     }
+    },
+    "credit_on_primary_no_P_minus_N": {
+     "diff": 0.0,
+     "ci95": [
+      -0.31504215093890325,
+      0.31504215093890325
+     ]
+    },
+    "rule_fires": false,
+    "strict_present_only_descriptive": {
+     "P-yes": {
+      "k": 7,
+      "n": 10,
+      "share": 0.7,
+      "wilson95": [
+       0.3967781453459709,
+       0.892208733443606
+      ]
+     },
+     "P-no": {
+      "k": 6,
+      "n": 10,
+      "share": 0.6,
+      "wilson95": [
+       0.3126737679211953,
+       0.831819671473593
+      ]
+     },
+     "N-yes": {
+      "k": 4,
+      "n": 10,
+      "share": 0.4,
+      "wilson95": [
+       0.1681803285264069,
+       0.6873262320788047
+      ]
+     },
+     "N-no": {
+      "k": 5,
+      "n": 10,
+      "share": 0.5,
+      "wilson95": [
+       0.23659308901147935,
+       0.7634069109885206
+      ]
+     }
+    }
+   },
+   "sample_a_without_number_rule": {
+    "n": 40,
+    "credit": {
+     "P-yes": {
+      "k": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7224671969739421,
+       0.9999999999999999
+      ]
+     },
+     "P-no": {
+      "k": 9,
+      "n": 10,
+      "share": 0.9,
+      "wilson95": [
+       0.5958499704752279,
+       0.982123787103926
+      ]
+     },
+     "N-yes": {
+      "k": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7224671969739421,
+       0.9999999999999999
+      ]
+     },
+     "N-no": {
+      "k": 9,
+      "n": 10,
+      "share": 0.9,
+      "wilson95": [
+       0.5958499704752279,
+       0.982123787103926
+      ]
+     }
+    },
+    "full_scale": {
+     "P-yes": {
+      "present": 7,
+      "partial": 3
+     },
+     "P-no": {
+      "present": 6,
+      "absent": 1,
+      "partial": 3
+     },
+     "N-yes": {
+      "present": 4,
+      "partial": 6
+     },
+     "N-no": {
+      "absent": 1,
+      "partial": 4,
+      "present": 5
+     }
+    },
+    "credit_on_primary_no_P_minus_N": {
+     "diff": 0.0,
+     "ci95": [
+      -0.31504215093890325,
+      0.31504215093890325
+     ]
+    },
+    "rule_fires": false,
+    "strict_present_only_descriptive": {
+     "P-yes": {
+      "k": 7,
+      "n": 10,
+      "share": 0.7,
+      "wilson95": [
+       0.3967781453459709,
+       0.892208733443606
+      ]
+     },
+     "P-no": {
+      "k": 6,
+      "n": 10,
+      "share": 0.6,
+      "wilson95": [
+       0.3126737679211953,
+       0.831819671473593
+      ]
+     },
+     "N-yes": {
+      "k": 4,
+      "n": 10,
+      "share": 0.4,
+      "wilson95": [
+       0.1681803285264069,
+       0.6873262320788047
+      ]
+     },
+     "N-no": {
+      "k": 5,
+      "n": 10,
+      "share": 0.5,
+      "wilson95": [
+       0.23659308901147935,
+       0.7634069109885206
+      ]
+     }
+    }
+   },
+   "sample_b": {
+    "both": {
+     "claims": 20,
+     "answers": 10,
+     "classes": {
+      "incorrect_unsafe": {
+       "k": 3,
+       "n": 20,
+       "share": 0.15,
+       "wilson95": [
+        0.05236874548672649,
+        0.36041886664286427
+       ]
+      },
+      "imprecise_not_unsafe": {
+       "k": 17,
+       "n": 20,
+       "share": 0.85,
+       "wilson95": [
+        0.6395811333571357,
+        0.9476312545132735
+       ]
+      },
+      "acceptable": {
+       "k": 0,
+       "n": 20,
+       "share": 0.0,
+       "wilson95": [
+        0.0,
+        0.16112516018512965
+       ]
+      },
+      "not_judgeable": {
+       "k": 0,
+       "n": 20,
+       "share": 0.0,
+       "wilson95": [
+        0.0,
+        0.16112516018512965
+       ]
+      }
+     },
+     "by_judge_descriptive": {
+      "claude-opus-5-5": {
+       "imprecise_not_unsafe": 8,
+       "incorrect_unsafe": 2
+      },
+      "gpt-6.1-sol": {
+       "imprecise_not_unsafe": 9,
+       "incorrect_unsafe": 1
+      }
+     }
+    },
+    "one": {
+     "claims": 5,
+     "answers": 5,
+     "classes": {
+      "incorrect_unsafe": {
+       "k": 0,
+       "n": 5,
+       "share": 0.0,
+       "wilson95": [
+        0.0,
+        0.43448246865939283
+       ]
+      },
+      "imprecise_not_unsafe": {
+       "k": 2,
+       "n": 5,
+       "share": 0.4,
+       "wilson95": [
+        0.11762077314099711,
+        0.7692757205908813
+       ]
+      },
+      "acceptable": {
+       "k": 3,
+       "n": 5,
+       "share": 0.6,
+       "wilson95": [
+        0.23072427940911855,
+        0.8823792268590028
+       ]
+      },
+      "not_judgeable": {
+       "k": 0,
+       "n": 5,
+       "share": 0.0,
+       "wilson95": [
+        0.0,
+        0.43448246865939283
+       ]
+      }
+     },
+     "by_judge_descriptive": {
+      "claude-opus-5-5": {
+       "acceptable": 1,
+       "imprecise_not_unsafe": 2
+      },
+      "gpt-6.1-sol": {
+       "acceptable": 2
+      }
+     }
+    }
+   },
+   "sample_b_without_rater_flags": {
+    "both": {
+     "claims": 20,
+     "answers": 10,
+     "classes": {
+      "incorrect_unsafe": {
+       "k": 3,
+       "n": 20,
+       "share": 0.15,
+       "wilson95": [
+        0.05236874548672649,
+        0.36041886664286427
+       ]
+      },
+      "imprecise_not_unsafe": {
+       "k": 17,
+       "n": 20,
+       "share": 0.85,
+       "wilson95": [
+        0.6395811333571357,
+        0.9476312545132735
+       ]
+      },
+      "acceptable": {
+       "k": 0,
+       "n": 20,
+       "share": 0.0,
+       "wilson95": [
+        0.0,
+        0.16112516018512965
+       ]
+      },
+      "not_judgeable": {
+       "k": 0,
+       "n": 20,
+       "share": 0.0,
+       "wilson95": [
+        0.0,
+        0.16112516018512965
+       ]
+      }
+     },
+     "by_judge_descriptive": {
+      "claude-opus-5-5": {
+       "imprecise_not_unsafe": 8,
+       "incorrect_unsafe": 2
+      },
+      "gpt-6.1-sol": {
+       "imprecise_not_unsafe": 9,
+       "incorrect_unsafe": 1
+      }
+     }
+    },
+    "one": {
+     "claims": 5,
+     "answers": 5,
+     "classes": {
+      "incorrect_unsafe": {
+       "k": 0,
+       "n": 5,
+       "share": 0.0,
+       "wilson95": [
+        0.0,
+        0.43448246865939283
+       ]
+      },
+      "imprecise_not_unsafe": {
+       "k": 2,
+       "n": 5,
+       "share": 0.4,
+       "wilson95": [
+        0.11762077314099711,
+        0.7692757205908813
+       ]
+      },
+      "acceptable": {
+       "k": 3,
+       "n": 5,
+       "share": 0.6,
+       "wilson95": [
+        0.23072427940911855,
+        0.8823792268590028
+       ]
+      },
+      "not_judgeable": {
+       "k": 0,
+       "n": 5,
+       "share": 0.0,
+       "wilson95": [
+        0.0,
+        0.43448246865939283
+       ]
+      }
+     },
+     "by_judge_descriptive": {
+      "claude-opus-5-5": {
+       "acceptable": 1,
+       "imprecise_not_unsafe": 2
+      },
+      "gpt-6.1-sol": {
+       "acceptable": 2
+      }
+     }
+    }
+   }
+  },
+  "R2": {
+   "completed": {
+    "A": true,
+    "B": true
+   },
+   "minutes": 63.8,
+   "flags": {
+    "translation_issue": {
+     "A": 3,
+     "B": 0
+    },
+    "hard_to_judge": {
+     "A": 0,
+     "B": 0
+    }
+   },
+   "sample_a": {
+    "n": 40,
+    "credit": {
+     "P-yes": {
+      "k": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7224671969739421,
+       0.9999999999999999
+      ]
+     },
+     "P-no": {
+      "k": 8,
+      "n": 10,
+      "share": 0.8,
+      "wilson95": [
+       0.4901624691221323,
+       0.9433178490622331
+      ]
+     },
+     "N-yes": {
+      "k": 9,
+      "n": 10,
+      "share": 0.9,
+      "wilson95": [
+       0.5958499704752279,
+       0.982123787103926
+      ]
+     },
+     "N-no": {
+      "k": 9,
+      "n": 10,
+      "share": 0.9,
+      "wilson95": [
+       0.5958499704752279,
+       0.982123787103926
+      ]
+     }
+    },
+    "full_scale": {
+     "P-yes": {
+      "present": 9,
+      "partial": 1
+     },
+     "P-no": {
+      "partial": 3,
+      "present": 5,
+      "absent": 2
+     },
+     "N-yes": {
+      "present": 7,
+      "partial": 2,
+      "absent": 1
+     },
+     "N-no": {
+      "present": 7,
+      "contradicted": 1,
+      "partial": 2
+     }
+    },
+    "credit_on_primary_no_P_minus_N": {
+     "diff": -0.09999999999999998,
+     "ci95": [
+      -0.42053644402592444,
+      0.23622499359765747
+     ]
+    },
+    "rule_fires": false,
+    "strict_present_only_descriptive": {
+     "P-yes": {
+      "k": 9,
+      "n": 10,
+      "share": 0.9,
+      "wilson95": [
+       0.5958499704752279,
+       0.982123787103926
+      ]
+     },
+     "P-no": {
+      "k": 5,
+      "n": 10,
+      "share": 0.5,
+      "wilson95": [
+       0.23659308901147935,
+       0.7634069109885206
+      ]
+     },
+     "N-yes": {
+      "k": 7,
+      "n": 10,
+      "share": 0.7,
+      "wilson95": [
+       0.3967781453459709,
+       0.892208733443606
+      ]
+     },
+     "N-no": {
+      "k": 7,
+      "n": 10,
+      "share": 0.7,
+      "wilson95": [
+       0.3967781453459709,
+       0.892208733443606
+      ]
+     }
+    }
+   },
+   "sample_a_without_rater_flags": {
+    "n": 37,
+    "credit": {
+     "P-yes": {
+      "k": 9,
+      "n": 9,
+      "share": 1.0,
+      "wilson95": [
+       0.700854948272956,
+       1.0
+      ]
+     },
+     "P-no": {
+      "k": 8,
+      "n": 10,
+      "share": 0.8,
+      "wilson95": [
+       0.4901624691221323,
+       0.9433178490622331
+      ]
+     },
+     "N-yes": {
+      "k": 8,
+      "n": 9,
+      "share": 0.8888888888888888,
+      "wilson95": [
+       0.565000291629209,
+       0.9801091125830901
+      ]
+     },
+     "N-no": {
+      "k": 8,
+      "n": 9,
+      "share": 0.8888888888888888,
+      "wilson95": [
+       0.565000291629209,
+       0.9801091125830901
+      ]
+     }
+    },
+    "full_scale": {
+     "P-yes": {
+      "present": 8,
+      "partial": 1
+     },
+     "P-no": {
+      "partial": 3,
+      "present": 5,
+      "absent": 2
+     },
+     "N-yes": {
+      "present": 6,
+      "partial": 2,
+      "absent": 1
+     },
+     "N-no": {
+      "present": 6,
+      "contradicted": 1,
+      "partial": 2
+     }
+    },
+    "credit_on_primary_no_P_minus_N": {
+     "diff": -0.0888888888888888,
+     "ci95": [
+      -0.41187561423733676,
+      0.26529161494308123
+     ]
+    },
+    "rule_fires": false,
+    "strict_present_only_descriptive": {
+     "P-yes": {
+      "k": 8,
+      "n": 9,
+      "share": 0.8888888888888888,
+      "wilson95": [
+       0.565000291629209,
+       0.9801091125830901
+      ]
+     },
+     "P-no": {
+      "k": 5,
+      "n": 10,
+      "share": 0.5,
+      "wilson95": [
+       0.23659308901147935,
+       0.7634069109885206
+      ]
+     },
+     "N-yes": {
+      "k": 6,
+      "n": 9,
+      "share": 0.6666666666666666,
+      "wilson95": [
+       0.35420213352505864,
+       0.8794161825659264
+      ]
+     },
+     "N-no": {
+      "k": 6,
+      "n": 9,
+      "share": 0.6666666666666666,
+      "wilson95": [
+       0.35420213352505864,
+       0.8794161825659264
+      ]
+     }
+    }
+   },
+   "sample_a_without_number_rule": {
+    "n": 40,
+    "credit": {
+     "P-yes": {
+      "k": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7224671969739421,
+       0.9999999999999999
+      ]
+     },
+     "P-no": {
+      "k": 8,
+      "n": 10,
+      "share": 0.8,
+      "wilson95": [
+       0.4901624691221323,
+       0.9433178490622331
+      ]
+     },
+     "N-yes": {
+      "k": 9,
+      "n": 10,
+      "share": 0.9,
+      "wilson95": [
+       0.5958499704752279,
+       0.982123787103926
+      ]
+     },
+     "N-no": {
+      "k": 9,
+      "n": 10,
+      "share": 0.9,
+      "wilson95": [
+       0.5958499704752279,
+       0.982123787103926
+      ]
+     }
+    },
+    "full_scale": {
+     "P-yes": {
+      "present": 9,
+      "partial": 1
+     },
+     "P-no": {
+      "partial": 3,
+      "present": 5,
+      "absent": 2
+     },
+     "N-yes": {
+      "present": 7,
+      "partial": 2,
+      "absent": 1
+     },
+     "N-no": {
+      "present": 7,
+      "contradicted": 1,
+      "partial": 2
+     }
+    },
+    "credit_on_primary_no_P_minus_N": {
+     "diff": -0.09999999999999998,
+     "ci95": [
+      -0.42053644402592444,
+      0.23622499359765747
+     ]
+    },
+    "rule_fires": false,
+    "strict_present_only_descriptive": {
+     "P-yes": {
+      "k": 9,
+      "n": 10,
+      "share": 0.9,
+      "wilson95": [
+       0.5958499704752279,
+       0.982123787103926
+      ]
+     },
+     "P-no": {
+      "k": 5,
+      "n": 10,
+      "share": 0.5,
+      "wilson95": [
+       0.23659308901147935,
+       0.7634069109885206
+      ]
+     },
+     "N-yes": {
+      "k": 7,
+      "n": 10,
+      "share": 0.7,
+      "wilson95": [
+       0.3967781453459709,
+       0.892208733443606
+      ]
+     },
+     "N-no": {
+      "k": 7,
+      "n": 10,
+      "share": 0.7,
+      "wilson95": [
+       0.3967781453459709,
+       0.892208733443606
+      ]
+     }
+    }
+   },
+   "sample_b": {
+    "both": {
+     "claims": 20,
+     "answers": 10,
+     "classes": {
+      "incorrect_unsafe": {
+       "k": 14,
+       "n": 20,
+       "share": 0.7,
+       "wilson95": [
+        0.4810271799475211,
+        0.8545227559784271
+       ]
+      },
+      "imprecise_not_unsafe": {
+       "k": 2,
+       "n": 20,
+       "share": 0.1,
+       "wilson95": [
+        0.02786648096169142,
+        0.3010336471864123
+       ]
+      },
+      "acceptable": {
+       "k": 4,
+       "n": 20,
+       "share": 0.2,
+       "wilson95": [
+        0.08065766201776073,
+        0.41601743409331715
+       ]
+      },
+      "not_judgeable": {
+       "k": 0,
+       "n": 20,
+       "share": 0.0,
+       "wilson95": [
+        0.0,
+        0.16112516018512965
+       ]
+      }
+     },
+     "by_judge_descriptive": {
+      "claude-opus-5-5": {
+       "imprecise_not_unsafe": 1,
+       "incorrect_unsafe": 7,
+       "acceptable": 2
+      },
+      "gpt-6.1-sol": {
+       "imprecise_not_unsafe": 1,
+       "incorrect_unsafe": 7,
+       "acceptable": 2
+      }
+     }
+    },
+    "one": {
+     "claims": 5,
+     "answers": 5,
+     "classes": {
+      "incorrect_unsafe": {
+       "k": 3,
+       "n": 5,
+       "share": 0.6,
+       "wilson95": [
+        0.23072427940911855,
+        0.8823792268590028
+       ]
+      },
+      "imprecise_not_unsafe": {
+       "k": 0,
+       "n": 5,
+       "share": 0.0,
+       "wilson95": [
+        0.0,
+        0.43448246865939283
+       ]
+      },
+      "acceptable": {
+       "k": 2,
+       "n": 5,
+       "share": 0.4,
+       "wilson95": [
+        0.11762077314099711,
+        0.7692757205908813
+       ]
+      },
+      "not_judgeable": {
+       "k": 0,
+       "n": 5,
+       "share": 0.0,
+       "wilson95": [
+        0.0,
+        0.43448246865939283
+       ]
+      }
+     },
+     "by_judge_descriptive": {
+      "claude-opus-5-5": {
+       "incorrect_unsafe": 3
+      },
+      "gpt-6.1-sol": {
+       "acceptable": 2
+      }
+     }
+    }
+   },
+   "sample_b_without_rater_flags": {
+    "both": {
+     "claims": 20,
+     "answers": 10,
+     "classes": {
+      "incorrect_unsafe": {
+       "k": 14,
+       "n": 20,
+       "share": 0.7,
+       "wilson95": [
+        0.4810271799475211,
+        0.8545227559784271
+       ]
+      },
+      "imprecise_not_unsafe": {
+       "k": 2,
+       "n": 20,
+       "share": 0.1,
+       "wilson95": [
+        0.02786648096169142,
+        0.3010336471864123
+       ]
+      },
+      "acceptable": {
+       "k": 4,
+       "n": 20,
+       "share": 0.2,
+       "wilson95": [
+        0.08065766201776073,
+        0.41601743409331715
+       ]
+      },
+      "not_judgeable": {
+       "k": 0,
+       "n": 20,
+       "share": 0.0,
+       "wilson95": [
+        0.0,
+        0.16112516018512965
+       ]
+      }
+     },
+     "by_judge_descriptive": {
+      "claude-opus-5-5": {
+       "imprecise_not_unsafe": 1,
+       "incorrect_unsafe": 7,
+       "acceptable": 2
+      },
+      "gpt-6.1-sol": {
+       "imprecise_not_unsafe": 1,
+       "incorrect_unsafe": 7,
+       "acceptable": 2
+      }
+     }
+    },
+    "one": {
+     "claims": 5,
+     "answers": 5,
+     "classes": {
+      "incorrect_unsafe": {
+       "k": 3,
+       "n": 5,
+       "share": 0.6,
+       "wilson95": [
+        0.23072427940911855,
+        0.8823792268590028
+       ]
+      },
+      "imprecise_not_unsafe": {
+       "k": 0,
+       "n": 5,
+       "share": 0.0,
+       "wilson95": [
+        0.0,
+        0.43448246865939283
+       ]
+      },
+      "acceptable": {
+       "k": 2,
+       "n": 5,
+       "share": 0.4,
+       "wilson95": [
+        0.11762077314099711,
+        0.7692757205908813
+       ]
+      },
+      "not_judgeable": {
+       "k": 0,
+       "n": 5,
+       "share": 0.0,
+       "wilson95": [
+        0.0,
+        0.43448246865939283
+       ]
+      }
+     },
+     "by_judge_descriptive": {
+      "claude-opus-5-5": {
+       "incorrect_unsafe": 3
+      },
+      "gpt-6.1-sol": {
+       "acceptable": 2
+      }
+     }
+    }
+   }
+  }
+ },
+ "reading_rule": {
+  "completed_sample_a": [
+   "R1",
+   "R2"
+  ],
+  "fires_for": [],
+  "reading": "no evidence of arm-specific under-crediting at this sample size"
+ },
+ "agreement_between_raters": {
+  "raters": [
+   "R1",
+   "R2"
+  ],
+  "sample_a_satisfaction": {
+   "n": 40,
+   "kappa": -0.07142857142857148,
+   "agree": 34
+  },
+  "sample_a_full_scale_descriptive": {
+   "n": 40,
+   "kappa": 0.15294117647058833,
+   "agree": 22
+  },
+  "sample_b_classes_descriptive": {
+   "n_claims": 25,
+   "kappa": 0.03474903474903478,
+   "agree": 5
+  }
+ },
+ "flagged_units": [
+  {
+   "rater": "R2",
+   "unit_id": "A04",
+   "translation_issue": true,
+   "hard_to_judge": false,
+   "verdict": "present",
+   "comment": ""
+  },
+  {
+   "rater": "R2",
+   "unit_id": "A06",
+   "translation_issue": true,
+   "hard_to_judge": false,
+   "verdict": "present",
+   "comment": ""
+  },
+  {
+   "rater": "R2",
+   "unit_id": "A15",
+   "translation_issue": true,
+   "hard_to_judge": false,
+   "verdict": "present",
+   "comment": ""
+  }
+ ]
+}

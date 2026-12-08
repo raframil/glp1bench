@@ -1,0 +1,672 @@
+{
+ "us-nda215866-c3aaba26e6f6": {
+  "chunks": 178,
+  "sections_in_xml": 141,
+  "min_6gram_coverage": 0.6774,
+  "chunks_with_full_coverage": 122,
+  "problems": [
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0000:8f09bd6f",
+    "problems": [
+     "only 0.833 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0011:2d577d95",
+    "problems": [
+     "only 0.943 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0029:36e58bf3",
+    "problems": [
+     "only 0.920 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0030:365566b7",
+    "problems": [
+     "only 0.902 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0031:843b0e41",
+    "problems": [
+     "only 0.942 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0036:72f079a8",
+    "problems": [
+     "only 0.857 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0039:708e196e",
+    "problems": [
+     "only 0.833 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0041:a654d4c8",
+    "problems": [
+     "only 0.906 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0042:43e2fa6b",
+    "problems": [
+     "only 0.843 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0068:f5a7a221",
+    "problems": [
+     "only 0.679 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0080:5ace80b8",
+    "problems": [
+     "only 0.919 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0084:55c24508",
+    "problems": [
+     "only 0.853 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0095:d0646e21",
+    "problems": [
+     "only 0.912 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0097:895cf8a1",
+    "problems": [
+     "only 0.907 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0099:ea788f12",
+    "problems": [
+     "only 0.802 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0100:213a4ff5",
+    "problems": [
+     "only 0.721 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0102:9264d872",
+    "problems": [
+     "only 0.941 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0104:44694413",
+    "problems": [
+     "only 0.944 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0105:bcccd504",
+    "problems": [
+     "only 0.762 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0122:671fea45",
+    "problems": [
+     "only 0.938 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0124:b75cd0a5",
+    "problems": [
+     "only 0.691 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0126:6f18caac",
+    "problems": [
+     "only 0.925 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0127:8aba51e6",
+    "problems": [
+     "only 0.846 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0139:050cd959",
+    "problems": [
+     "only 0.932 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0140:8a704e7b",
+    "problems": [
+     "only 0.789 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0141:f0d2c787",
+    "problems": [
+     "only 0.926 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0142:6e8e1080",
+    "problems": [
+     "only 0.937 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0143:4b4768e3",
+    "problems": [
+     "only 0.904 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0144:c7a8ab10",
+    "problems": [
+     "only 0.902 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0147:6f692a98",
+    "problems": [
+     "only 0.933 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0153:b039d904",
+    "problems": [
+     "only 0.915 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0154:8df9c170",
+    "problems": [
+     "only 0.911 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0155:1ee8720f",
+    "problems": [
+     "only 0.934 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0156:155fec10",
+    "problems": [
+     "only 0.935 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0157:f1d18967",
+    "problems": [
+     "only 0.925 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0158:dbcc70a0",
+    "problems": [
+     "only 0.917 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0161:6f692a98",
+    "problems": [
+     "only 0.933 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0168:7226df5c",
+    "problems": [
+     "only 0.911 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0170:d2a6c41f",
+    "problems": [
+     "only 0.907 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0175:1e3e34b3",
+    "problems": [
+     "only 0.737 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda215866-c3aaba26e6f6:0177:bb08a18f",
+    "problems": [
+     "only 0.677 of 6-grams found in the SPL text"
+    ]
+   }
+  ]
+ },
+ "us-nda217806-7c40611952c4": {
+  "chunks": 222,
+  "sections_in_xml": 151,
+  "min_6gram_coverage": 0.5217,
+  "chunks_with_full_coverage": 134,
+  "problems": [
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0012:2d577d95",
+    "problems": [
+     "only 0.943 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0030:b899f8b3",
+    "problems": [
+     "only 0.941 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0034:451af94f",
+    "problems": [
+     "only 0.732 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0035:e8070016",
+    "problems": [
+     "only 0.581 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0063:12cea141",
+    "problems": [
+     "only 0.775 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0069:0ff7cd2f",
+    "problems": [
+     "only 0.892 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0070:76ba2d71",
+    "problems": [
+     "only 0.936 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0076:81b11d78",
+    "problems": [
+     "only 0.872 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0083:99f5a02f",
+    "problems": [
+     "only 0.887 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0084:c146e6de",
+    "problems": [
+     "only 0.847 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0085:3d40025e",
+    "problems": [
+     "only 0.706 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0086:a797682b",
+    "problems": [
+     "only 0.654 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0087:cda720b4",
+    "problems": [
+     "only 0.842 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0088:02450d4e",
+    "problems": [
+     "only 0.838 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0089:5ebb64ab",
+    "problems": [
+     "only 0.817 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0090:e548614f",
+    "problems": [
+     "only 0.768 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0091:ae8a64d5",
+    "problems": [
+     "only 0.866 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0092:788afc3a",
+    "problems": [
+     "only 0.828 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0094:aaffcb8a",
+    "problems": [
+     "only 0.940 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0099:5662b5e6",
+    "problems": [
+     "only 0.900 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0103:ac5a4e23",
+    "problems": [
+     "only 0.887 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0104:55c7abbd",
+    "problems": [
+     "only 0.859 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0105:57c96adc",
+    "problems": [
+     "only 0.706 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0106:b8938d35",
+    "problems": [
+     "only 0.688 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0107:1272b31e",
+    "problems": [
+     "only 0.559 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0108:593e8656",
+    "problems": [
+     "only 0.592 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0109:17658e97",
+    "problems": [
+     "only 0.741 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0110:eeaff102",
+    "problems": [
+     "only 0.935 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0114:f0b6503e",
+    "problems": [
+     "only 0.886 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0121:b49f156c",
+    "problems": [
+     "only 0.904 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0122:0dc5f5bb",
+    "problems": [
+     "only 0.847 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0123:57c96adc",
+    "problems": [
+     "only 0.706 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0124:b8938d35",
+    "problems": [
+     "only 0.688 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0125:7a81cdd6",
+    "problems": [
+     "only 0.579 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0126:ac4097ee",
+    "problems": [
+     "only 0.592 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0127:6b623b52",
+    "problems": [
+     "only 0.746 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0131:1ea9048a",
+    "problems": [
+     "only 0.913 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0133:b1672fea",
+    "problems": [
+     "only 0.915 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0137:0956dfec",
+    "problems": [
+     "only 0.907 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0138:dbdba230",
+    "problems": [
+     "only 0.686 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0139:aab139e1",
+    "problems": [
+     "only 0.553 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0140:51b1eae3",
+    "problems": [
+     "only 0.522 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0141:afb7a9c1",
+    "problems": [
+     "only 0.573 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0142:b73db078",
+    "problems": [
+     "only 0.891 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0144:b9ef7ca0",
+    "problems": [
+     "only 0.938 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0145:37831cc9",
+    "problems": [
+     "only 0.743 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0147:d9951631",
+    "problems": [
+     "only 0.944 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0148:bce8b327",
+    "problems": [
+     "only 0.762 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0168:d4a72199",
+    "problems": [
+     "only 0.926 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0170:fd3a4f3e",
+    "problems": [
+     "only 0.691 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0172:ec71b352",
+    "problems": [
+     "only 0.925 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0173:8aba51e6",
+    "problems": [
+     "only 0.846 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0183:050cd959",
+    "problems": [
+     "only 0.932 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0184:8a704e7b",
+    "problems": [
+     "only 0.789 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0185:f0d2c787",
+    "problems": [
+     "only 0.926 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0186:6e8e1080",
+    "problems": [
+     "only 0.937 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0187:4b4768e3",
+    "problems": [
+     "only 0.904 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0188:492bf967",
+    "problems": [
+     "only 0.902 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0197:b039d904",
+    "problems": [
+     "only 0.915 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0198:8df9c170",
+    "problems": [
+     "only 0.911 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0199:1ee8720f",
+    "problems": [
+     "only 0.934 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0200:155fec10",
+    "problems": [
+     "only 0.935 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0201:f1d18967",
+    "problems": [
+     "only 0.925 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0202:9a08f6a0",
+    "problems": [
+     "only 0.917 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0212:2153caaf",
+    "problems": [
+     "only 0.907 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0215:7b08ce3a",
+    "problems": [
+     "only 0.918 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0219:0adbffc8",
+    "problems": [
+     "only 0.905 of 6-grams found in the SPL text"
+    ]
+   },
+   {
+    "chunk_id": "us-nda217806-7c40611952c4:0221:05acb94a",
+    "problems": [
+     "only 0.677 of 6-grams found in the SPL text"
+    ]
+   }
+  ]
+ }
+}

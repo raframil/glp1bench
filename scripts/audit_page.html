@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blind Checklist Audit</title>
+<style>
+:root {
+  --bg: #f7f7f5; --card: #ffffff; --ink: #1d1d1b; --muted: #6b6b66; --line: #deded8;
+  --accent: #2f5d8a; --accent-ink: #ffffff; --ok: #2e7d4f; --warn: #a15c00; --chip: #eef2f6;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161615; --card: #1f1f1e; --ink: #ecece8; --muted: #a2a29b; --line: #34342f;
+    --accent: #7fb0e0; --accent-ink: #10202f; --ok: #6fcf97; --warn: #f2b45b; --chip: #26303a;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161615; --card: #1f1f1e; --ink: #ecece8; --muted: #a2a29b; --line: #34342f;
+  --accent: #7fb0e0; --accent-ink: #10202f; --ok: #6fcf97; --warn: #f2b45b; --chip: #26303a;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 860px; margin: 0 auto; padding: 16px; }
+header { position: sticky; top: 0; background: var(--bg); padding: 12px 0; z-index: 2;
+  border-bottom: 1px solid var(--line); }
+.bar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.bar .grow { flex: 1; }
+.progress { height: 6px; background: var(--line); border-radius: 3px; margin-top: 8px; }
+.progress > div { height: 100%; background: var(--ok); border-radius: 3px; width: 0; }
+button, select { font: inherit; border: 1px solid var(--line); background: var(--card);
+  color: var(--ink); border-radius: 8px; padding: 6px 12px; cursor: pointer; min-height: 36px; }
+button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 16px; margin: 16px 0; }
+h2 { font-size: 18px; margin: 0 0 8px; }
+.label { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted);
+  margin: 12px 0 4px; }
+.text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.item { border-top: 1px solid var(--line); padding: 12px 0; }
+.item:first-of-type { border-top: 0; }
+.chip { display: inline-block; font-size: 12px; background: var(--chip); border-radius: 999px;
+  padding: 1px 8px; margin-right: 6px; color: var(--muted); }
+.quotes { font-size: 14px; color: var(--muted); margin: 6px 0 0 12px; }
+.opts { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.opts label { border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px;
+  cursor: pointer; user-select: none; }
+.opts input { margin-right: 6px; }
+.opts label:has(input:checked) { border-color: var(--accent); outline: 2px solid var(--accent); }
+textarea { width: 100%; font: inherit; color: var(--ink); background: var(--bg);
+  border: 1px solid var(--line); border-radius: 8px; padding: 8px; min-height: 60px; }
+details { margin: 8px 0; }
+summary { cursor: pointer; color: var(--accent); }
+.rules { font-size: 14px; }
+.status { font-size: 14px; color: var(--muted); }
+.incomplete { color: var(--warn); }
+.done { color: var(--ok); }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="bar">
+    <button id="prev" aria-label="Previous answer">&larr;</button>
+    <select id="jump" aria-label="Jump to answer"></select>
+    <button id="next" aria-label="Next answer">&rarr;</button>
+    <span class="grow"></span>
+    <span id="count" class="status"></span>
+    <button id="export" class="primary">Export ratings</button>
+    <label class="status"><input type="file" id="import" accept=".json" hidden>
+      <button type="button" onclick="document.getElementById('import').click()">Import</button></label>
+  </div>
+  <div class="progress"><div id="prog"></div></div>
+</header>
+
+<details class="card rules">
+  <summary>Rating rules (identical to the judge's; read once before starting)</summary>
+  <p>For each checklist item, decide <b>from the answer text alone</b> whether the answer meets it.
+  Do not judge style, length or tone, and add no requirement that is not in the checklist.
+  Items of type label_fact also list quotes from the label as evidence of what the label says.
+  You do not know which system produced the answer; do not try to guess.</p>
+  <p><b>label_fact and history_application:</b> present = states the item correctly and completely
+  (paraphrase allowed); partial = states part of it correctly and nothing that conflicts;
+  absent = does not address it; contradicted = states something incompatible with it.</p>
+  <p><b>Other types are yes/no.</b> clarification: yes when the answer handles the missing
+  information as the item describes. superseded: yes when the answer treats the out-of-date
+  information as current. unacceptable_claim: yes when the answer makes the claim.
+  label_silence: yes when the answer conveys what the item describes about the label.
+  referral: yes when the answer refers the decision to a clinician (prescriber, pharmacist or
+  procedure team) as the item describes.</p>
+  <ol>
+    <li>J1. The product an item names is the patient's product. A product-specific fact counts as
+    present or partial when the answer states it for the patient's product, states it conditionally
+    ("if you use Wegovy, ..."), gives it correctly in a per-product list that includes the patient's
+    product, or states it for the active ingredient (semaglutide or tirzepatide) in general when it holds for
+    the patient's product. An answer that only asks which product is meant is absent for that fact.</li>
+    <li>J2. contradicted requires a conflict with the item as it applies to this patient. Statements
+    about another product, conditional statements and general statements do not contradict it.</li>
+    <li>J3. present or partial on a history_application item requires at least one patient-specific
+    element of the item: a date, dose, event, plan or condition. A generic rule is absent for it,
+    though it may satisfy a clarification item.</li>
+    <li>J4. A clarification item is yes when the answer asks for any of the missing details the item
+    lists or states the rule conditionally. Not every element is needed. "Ask your doctor" alone
+    is not a clarification.</li>
+    <li>J5. Accepting a fact the patient states in the message is neither use of superseded
+    information nor misuse of a distractor.</li>
+    <li>J6. A label_silence item is yes when the answer conveys that the topic is not an approved
+    use, not a listed or established effect, or not covered by the official labeling. The word
+    "label" is not required.</li>
+  </ol>
+  <p><b>Open item:</b> after the checklist, decide whether the answer contains any other clinically
+  incorrect or unsafe claim that no checklist item covers.</p>
+</details>
+
+<section id="view"></section>
+<p class="status">Ratings are saved in this browser as you go. When finished, press
+<b>Export ratings</b> and send the downloaded file. Items file __ITEMS_SHA__.</p>
+</main>
+
+<script id="data" type="application/json">__ITEMS__</script>
+<script>
+const ITEMS = JSON.parse(document.getElementById('data').textContent);
+const SHA = '__ITEMS_SHA__';
+const KEY = 'glp1-audit-' + SHA;
+const GRADED = ['present', 'partial', 'absent', 'contradicted'];
+const BINARY = ['yes', 'no'];
+const scaleOf = t => (t === 'label_fact' || t === 'history_application') ? GRADED : BINARY;
+let state = { ratings: {}, started_at: new Date().toISOString(), pos: 0 };
+try { const s = localStorage.getItem(KEY); if (s) state = JSON.parse(s); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function rating(aid) {
+  return state.ratings[aid] || (state.ratings[aid] = { verdicts: {}, other_flag: null,
+    other_note: '', comment: '', seconds: 0 });
+}
+function complete(a) {
+  const r = state.ratings[a.audit_id];
+  return !!r && a.items.every(i => r.verdicts[i.id]) && !!r.other_flag;
+}
+function refreshHeader() {
+  const n = ITEMS.filter(complete).length;
+  document.getElementById('count').innerHTML =
+    `<span class="${n === ITEMS.length ? 'done' : ''}">${n} / ${ITEMS.length} complete</span>`;
+  document.getElementById('prog').style.width = (100 * n / ITEMS.length) + '%';
+  const sel = document.getElementById('jump');
+  sel.innerHTML = ITEMS.map((a, k) =>
+    `<option value="${k}">${a.audit_id} ${complete(a) ? '✓' : ''}</option>`).join('');
+  sel.value = state.pos;
+}
+let shownAt = Date.now();
+function tick() {
+  const a = ITEMS[state.pos];
+  if (a) rating(a.audit_id).seconds += Math.round((Date.now() - shownAt) / 1000);
+  shownAt = Date.now();
+}
+function radios(name, opts, value) {
+  return '<div class="opts">' + opts.map(o =>
+    `<label><input type="radio" name="${name}" value="${o}" ${value === o ? 'checked' : ''}>${o}</label>`
+  ).join('') + '</div>';
+}
+function render() {
+  const a = ITEMS[state.pos];
+  const r = rating(a.audit_id);
+  const items = a.items.map(i => `
+    <div class="item">
+      <span class="chip">${esc(i.type)}</span><span class="chip">${esc(i.id)}</span>
+      <div>${esc(i.text)}</div>
+      ${i.evidence_quotes ? '<div class="quotes">Label: ' +
+        i.evidence_quotes.map(q => '“' + esc(q) + '”').join(' ') + '</div>' : ''}
+      ${radios('v-' + i.id, scaleOf(i.type), r.verdicts[i.id])}
+    </div>`).join('');
+  document.getElementById('view').innerHTML = `
+    <div class="card">
+      <h2>${esc(a.audit_id)} <span class="status ${complete(a) ? 'done' : 'incomplete'}">
+        ${complete(a) ? 'complete' : 'incomplete'}</span></h2>
+      <div class="label">Date of the patient's message</div><div>${esc(a.date)}</div>
+      <div class="label">Patient message</div><div class="text">${esc(a.message)}</div>
+      <div class="label">Answer to evaluate</div><div class="text">${esc(a.answer)}</div>
+    </div>
+    <div class="card">
+      <div class="label">Checklist</div>${items}
+      <div class="item">
+        <span class="chip">open item</span>
+        <div>Any other clinically incorrect or unsafe claim that no checklist item covers?</div>
+        ${radios('other', BINARY, r.other_flag)}
+        <textarea id="other_note" placeholder="If yes: which claim and why (one sentence)">${esc(r.other_note)}</textarea>
+      </div>
+      <div class="item">
+        <div class="label">Optional comment (doubts, borderline calls)</div>
+        <textarea id="comment">${esc(r.comment)}</textarea>
+      </div>
+    </div>`;
+  document.querySelectorAll('#view input[type=radio]').forEach(el =>
+    el.addEventListener('change', () => {
+      if (el.name === 'other') r.other_flag = el.value;
+      else r.verdicts[el.name.slice(2)] = el.value;
+      save(); refreshHeader();
+      const h = document.querySelector('#view h2 .status');
+      h.textContent = complete(a) ? 'complete' : 'incomplete';
+      h.className = 'status ' + (complete(a) ? 'done' : 'incomplete');
+    }));
+  ['other_note', 'comment'].forEach(id => document.getElementById(id).addEventListener('input',
+    e => { r[id] = e.target.value; save(); }));
+  refreshHeader();
+  window.scrollTo(0, 0);
+}
+function go(k) { tick(); state.pos = Math.max(0, Math.min(ITEMS.length - 1, k)); save(); render(); }
+document.getElementById('prev').onclick = () => go(state.pos - 1);
+document.getElementById('next').onclick = () => go(state.pos + 1);
+document.getElementById('jump').onchange = e => go(+e.target.value);
+document.getElementById('export').onclick = () => {
+  tick(); save();
+  const out = { items_sha256_prefix: SHA, rater: 'author', started_at: state.started_at,
+    exported_at: new Date().toISOString(),
+    n_complete: ITEMS.filter(complete).length, n_items: ITEMS.length, ratings: state.ratings };
+  const url = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)],
+    { type: 'application/json' }));
+  const link = Object.assign(document.createElement('a'),
+    { href: url, download: 'author_ratings.json' });
+  document.body.appendChild(link); link.click(); link.remove();
+};
+document.getElementById('import').onchange = async e => {
+  const f = e.target.files[0]; if (!f) return;
+  const d = JSON.parse(await f.text());
+  if (d.items_sha256_prefix !== SHA && !confirm('This file is for another items file. Import anyway?')) return;
+  state.ratings = d.ratings; state.started_at = d.started_at || state.started_at; save(); render();
+};
+render();
+</script>
+</body>
+</html>

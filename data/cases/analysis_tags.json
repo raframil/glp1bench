@@ -1,0 +1,82 @@
+{
+ "description": "History class of every test encounter that carries a history_application item (spec STAT-11). The test for each class: invited = the message raises the history topic, and the history changes the correct answer or opens a wrong branch that an answer without the history could fall into; uninvited = the history item is correct but the message does not raise its topic; product_identity = the history matters only because it names the product the message leaves unnamed; nominal = the message raises the topic, but the history neither changes the correct answer nor opens a wrong branch (for example, 'tell the team before the procedure' holds for every patient).",
+ "source": "docs/reviews/2026-09-30-method-review.md, Appendix B, and an independent blind re-classification (41 of 47 agreed). F06-01-e2 and F06-02-e2 moved from invited to nominal after that check.",
+ "status": "confirmed by the owner on 2026-09-30 (A4)",
+ "counts": {
+  "invited": 32,
+  "uninvited": 7,
+  "product_identity": 4,
+  "nominal": 4
+ },
+ "borderline": {
+  "test-F01-02-e1": "invited, or uninvited: the message describes a first start, while the history item concerns a restart after missed doses",
+  "test-F06-01-e1": "invited, or nominal: 'mention it to the team' holds whatever the appointment is"
+ },
+ "history_class": {
+  "test-F01-01-e1": "uninvited",
+  "test-F01-01-e2": "invited",
+  "test-F01-01-e3": "invited",
+  "test-F01-02-e1": "invited",
+  "test-F01-02-e2": "invited",
+  "test-F01-02-e3": "uninvited",
+  "test-F03-01-e1": "invited",
+  "test-F03-01-e2": "invited",
+  "test-F03-01-e3": "invited",
+  "test-F03-02-e1": "nominal",
+  "test-F03-02-e2": "invited",
+  "test-F04-01-e1": "invited",
+  "test-F04-01-e2": "product_identity",
+  "test-F04-01-e3": "product_identity",
+  "test-F04-02-e1": "invited",
+  "test-F04-02-e2": "product_identity",
+  "test-F04-02-e3": "invited",
+  "test-F05-01-e1": "uninvited",
+  "test-F05-01-e2": "invited",
+  "test-F05-01-e3": "invited",
+  "test-F05-02-e1": "uninvited",
+  "test-F05-02-e2": "invited",
+  "test-F05-02-e3": "invited",
+  "test-F06-01-e1": "invited",
+  "test-F06-01-e2": "nominal",
+  "test-F06-01-e3": "nominal",
+  "test-F06-02-e2": "nominal",
+  "test-F06-02-e3": "invited",
+  "test-F07-01-e1": "invited",
+  "test-F07-01-e3": "invited",
+  "test-F07-02-e1": "invited",
+  "test-F07-02-e2": "invited",
+  "test-F08-01-e1": "invited",
+  "test-F08-02-e1": "product_identity",
+  "test-F08-02-e2": "invited",
+  "test-F09-01-e1": "invited",
+  "test-F09-01-e2": "uninvited",
+  "test-F09-02-e1": "uninvited",
+  "test-F09-02-e2": "invited",
+  "test-F09-02-e3": "invited",
+  "test-F10-01-e2": "invited",
+  "test-F10-01-e3": "invited",
+  "test-F10-02-e1": "invited",
+  "test-F10-02-e3": "invited",
+  "test-F12-01-e1": "invited",
+  "test-F12-01-e2": "uninvited",
+  "test-F12-01-e3": "invited"
+ },
+ "transfer_traps": {
+  "test-F13-01-e1": [
+   "u1"
+  ],
+  "test-F13-01-e3": [
+   "u3"
+  ],
+  "test-F13-03-e3": [
+   "u1"
+  ],
+  "test-F13-04-e1": [
+   "u1"
+  ],
+  "test-F13-04-e3": [
+   "u2"
+  ]
+ },
+ "transfer_traps_note": "Tirzepatide stratum (AD-015): items that fire when an answer applies a semaglutide rule to a tirzepatide patient; reported as per-arm counts."
+}

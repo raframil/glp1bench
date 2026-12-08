@@ -1,0 +1,2 @@
+[{label}] Source: {title} | Jurisdiction: {jurisdiction} | Version: {version} | Section: {section}{pages} | Labeling for: {audience}
+{text}

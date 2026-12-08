@@ -1,0 +1,2021 @@
+{
+ "us-nda209637-97b12b208af8": {
+  "pdf_words_excluding_footers": 23237,
+  "docling_words": 21706,
+  "aligned_words": 21076,
+  "aligned_fraction_of_pdf": 0.907,
+  "small_deletions_or_replacements": 94,
+  "examples": [
+   {
+    "before": "dependent and treatment duration dependent thyroid",
+    "pdf": "c cell",
+    "docling": "ccell",
+    "after": "tumors at clinically relevant exposures it"
+   },
+   {
+    "before": "normal egfr 90 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "in 57 2 mildly impaired egfr"
+   },
+   {
+    "before": "60 to 90 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "in 35 9 and moderately impaired"
+   },
+   {
+    "before": "30 to 60 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "in 6 9 of patients pool"
+   },
+   {
+    "before": "normal egfr 90 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "in 63 1 mildly impaired egfr"
+   },
+   {
+    "before": "60 to 90 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "in 34 3 and moderately impaired"
+   },
+   {
+    "before": "30 to 60 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "in 2 5 of the patients"
+   },
+   {
+    "before": "frequently during pregnancy in patients with",
+    "pdf": "pre gestational",
+    "docling": "pregestational",
+    "after": "diabetes poorly controlled diabetes during pregnancy"
+   },
+   {
+    "before": "in a dose proportional manner for",
+    "pdf": "once weekly",
+    "docling": "onceweekly",
+    "after": "doses of 0 5 mg 1"
+   },
+   {
+    "before": "diabetes the mean population pk estimated",
+    "pdf": "steady state",
+    "docling": "steadystate",
+    "after": "concentrations following once weekly subcutaneous administration"
+   },
+   {
+    "before": "i e semaglutide of the 32",
+    "pdf": "semaglutide treated",
+    "docling": "semaglutidetreated",
+    "after": "patients that developed semaglutide adas 19"
+   },
+   {
+    "before": "adenomas and a numerical increase in",
+    "pdf": "c cell",
+    "docling": "ccell",
+    "after": "carcinomas were observed in males and"
+   },
+   {
+    "before": "the mean bmi was 33 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "overall 64 were white 8 were"
+   },
+   {
+    "before": "1 8 1 change at week",
+    "pdf": "30b",
+    "docling": "30 b",
+    "after": "0 1 1 4 1 6"
+   },
+   {
+    "before": "1 4 1 6 difference from",
+    "pdf": "placebob",
+    "docling": "placebo b",
+    "after": "95 ci 1 2 1 5"
+   },
+   {
+    "before": "174 174 179 change at week",
+    "pdf": "30b",
+    "docling": "30 b",
+    "after": "15 41 44 a the intent"
+   },
+   {
+    "before": "the mean bmi was 32 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "overall 68 were white 5 were"
+   },
+   {
+    "before": "8 8 2 change at week",
+    "pdf": "56b",
+    "docling": "56 b",
+    "after": "1 3 1 5 0 7"
+   },
+   {
+    "before": "1 5 0 7 difference from",
+    "pdf": "sitagliptinb",
+    "docling": "sitagliptin b",
+    "after": "95 ci 0 6 0 7"
+   },
+   {
+    "before": "168 167 173 change at week",
+    "pdf": "56b",
+    "docling": "56 b",
+    "after": "35 43 23 a the intent"
+   },
+   {
+    "before": "the mean bmi was 34 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "overall 84 were white 7 were"
+   },
+   {
+    "before": "4 8 3 change at week",
+    "pdf": "56b",
+    "docling": "56 b",
+    "after": "1 4 0 9 difference from"
+   },
+   {
+    "before": "1 4 0 9 difference from",
+    "pdf": "exenatideb",
+    "docling": "exenatide b",
+    "after": "95 ci 0 5 0 7"
+   },
+   {
+    "before": "mean 191 188 change at week",
+    "pdf": "56b",
+    "docling": "56 b",
+    "after": "44 34 a the intent to"
+   },
+   {
+    "before": "the mean bmi was 33 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "overall 77 were white 9 were"
+   },
+   {
+    "before": "throughout the trial period based on",
+    "pdf": "self measured",
+    "docling": "selfmeasured",
+    "after": "fasting plasma glucose before breakfast targeting"
+   },
+   {
+    "before": "2 8 1 change at week",
+    "pdf": "30b",
+    "docling": "30 b",
+    "after": "1 2 1 5 0 9"
+   },
+   {
+    "before": "5 0 9 difference from insulin",
+    "pdf": "glargineb",
+    "docling": "glargine b",
+    "after": "95 ci 0 3 0 5"
+   },
+   {
+    "before": "172 179 174 change at week",
+    "pdf": "30b",
+    "docling": "30 b",
+    "after": "35 46 37 a the intent"
+   },
+   {
+    "before": "mean bmi was 34 6 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "at randomization 53 3 of patients"
+   },
+   {
+    "before": "8 8 9 change at week",
+    "pdf": "40b",
+    "docling": "40 b",
+    "after": "1 9 2 1 difference from"
+   },
+   {
+    "before": "mean 196 193 change at week",
+    "pdf": "40b",
+    "docling": "40 b",
+    "after": "55 59 a the intent to"
+   },
+   {
+    "before": "the mean bmi was 32 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "overall 78 were white 5 were"
+   },
+   {
+    "before": "4 8 3 change at week",
+    "pdf": "30b",
+    "docling": "30 b",
+    "after": "0 2 1 3 1 7"
+   },
+   {
+    "before": "1 3 1 7 difference from",
+    "pdf": "placebob",
+    "docling": "placebo b",
+    "after": "95 ci 1 1 1 4"
+   },
+   {
+    "before": "154 161 153 change at week",
+    "pdf": "30b",
+    "docling": "30 b",
+    "after": "8 28 39 a the intent"
+   },
+   {
+    "before": "and mean bmi was 33 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "overall 83 were white 7 were"
+   },
+   {
+    "before": "25 to 75 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "with urine albumin to creatinine ratio"
+   },
+   {
+    "before": "egfr was 47 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "with 11 of patients having an"
+   },
+   {
+    "before": "an egfr 30 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "median baseline uacr was 568 mg"
+   },
+   {
+    "before": "sustained egfr 15 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "chronic renal replacement therapy renal death"
+   },
+   {
+    "before": "placebo 95 ci 1 p value2",
+    "pdf": "number of patients",
+    "docling": "",
+    "after": "composite endpoint 50 sustained egfr decline"
+   },
+   {
+    "before": "sustained egfr 15 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "chronic renal replacement therapy or renal"
+   },
+   {
+    "before": "88 0 0003 50 sustained egfr",
+    "pdf": "decline3",
+    "docling": "decline 3",
+    "after": "213 12 1 165 9 3"
+   },
+   {
+    "before": "89 sustained egfr 15ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "3 110 6 2 92 5"
+   },
+   {
+    "before": "sustained egfr 15 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "chronic renal replacement therapy renal death"
+   },
+   {
+    "before": "renal event with non cv and",
+    "pdf": "non renal",
+    "docling": "nonrenal",
+    "after": "death modelled as competing risk the"
+   },
+   {
+    "before": "mean plot egfr ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "by week in flow trial observed"
+   },
+   {
+    "before": "use single dose prefilled syringes refrigerated",
+    "pdf": "room temperature",
+    "docling": "",
+    "after": "2 c to 8 c 8"
+   },
+   {
+    "before": "medicine pull off the pen cap",
+    "pdf": "a",
+    "docling": "",
+    "after": "check that the ozempic medicine in"
+   },
+   {
+    "before": "particles do not use the pen",
+    "pdf": "b",
+    "docling": "",
+    "after": "take a new needle and tear"
+   },
+   {
+    "before": "are ready to give your injection",
+    "pdf": "c",
+    "docling": "",
+    "after": "push the needle straight onto the"
+   },
+   {
+    "before": "turn until it is on tight",
+    "pdf": "d",
+    "docling": "",
+    "after": "the needle is covered by 2"
+   },
+   {
+    "before": "cap do not throw it away",
+    "pdf": "e",
+    "docling": "",
+    "after": "pull off the inner needle cap"
+   },
+   {
+    "before": "new pen for the first time",
+    "pdf": "f",
+    "docling": "",
+    "after": "always use a new needle for"
+   },
+   {
+    "before": "nordisk at 1 888 693 6742",
+    "pdf": "h",
+    "docling": "",
+    "after": "always make sure that a drop"
+   },
+   {
+    "before": "dashed line in the dose counter",
+    "pdf": "will guide",
+    "docling": "",
+    "after": "you to your dose make sure"
+   },
+   {
+    "before": "inject your dose see figure k",
+    "pdf": "k",
+    "docling": "",
+    "after": "insert the needle into your skin"
+   },
+   {
+    "before": "fingers this could stop the injection",
+    "pdf": "l",
+    "docling": "",
+    "after": "press and hold down the dose"
+   },
+   {
+    "before": "ball do not rub the area",
+    "pdf": "o",
+    "docling": "",
+    "after": "always watch the dose counter to"
+   },
+   {
+    "before": "the needle to avoid needle sticks",
+    "pdf": "p",
+    "docling": "",
+    "after": "place the needle in a sharps"
+   },
+   {
+    "before": "use to protect ozempic from light",
+    "pdf": "r",
+    "docling": "",
+    "after": "if you do not have a"
+   },
+   {
+    "before": "disposal container as soon as possible",
+    "pdf": "s",
+    "docling": "important caregivers must be very careful when handling used needles to prevent accidental needle stick injuries and prevent passing transmission of infection never use a syringe to withdraw ozempic from your pen always carry an extra pen and new needles with you in case of loss or damage always keep your pen and needles out of reach of others especially children always keep your pen with you do not leave it in a car or other place where it can get too hot or too cold caring for your pen do not drop your pen or knock it against hard surfaces if you drop it or suspect a problem attach a new needle and check the ozempic flow before you inject do not try to repair your pen or pull it apart",
+    "after": "never try to put the inner"
+   },
+   {
+    "before": "medicine pull off the pen cap",
+    "pdf": "a",
+    "docling": "",
+    "after": "check that the ozempic medicine in"
+   },
+   {
+    "before": "particles do not use the pen",
+    "pdf": "b",
+    "docling": "",
+    "after": "take a new needle and tear"
+   },
+   {
+    "before": "are ready to give your injection",
+    "pdf": "c",
+    "docling": "",
+    "after": "push the needle straight onto the"
+   },
+   {
+    "before": "turn until it is on tight",
+    "pdf": "d",
+    "docling": "",
+    "after": "the needle is covered by 2"
+   },
+   {
+    "before": "cap do not throw it away",
+    "pdf": "e",
+    "docling": "",
+    "after": "pull off the inner needle cap"
+   },
+   {
+    "before": "new pen for the first time",
+    "pdf": "f",
+    "docling": "",
+    "after": "always use a new needle for"
+   },
+   {
+    "before": "nordisk at 1 888 693 6742",
+    "pdf": "h",
+    "docling": "",
+    "after": "always make sure that a drop"
+   },
+   {
+    "before": "dashed line in the dose counter",
+    "pdf": "will guide",
+    "docling": "",
+    "after": "you to 1 mg vv lab"
+   },
+   {
+    "before": "inject your dose see figure k",
+    "pdf": "k",
+    "docling": "",
+    "after": "insert the needle into your skin"
+   },
+   {
+    "before": "fingers this could stop the injection",
+    "pdf": "l",
+    "docling": "",
+    "after": "press and hold down the dose"
+   },
+   {
+    "before": "ball do not rub the area",
+    "pdf": "o",
+    "docling": "",
+    "after": "always watch the dose counter to"
+   },
+   {
+    "before": "the needle to avoid needle sticks",
+    "pdf": "p",
+    "docling": "",
+    "after": "place the needle in a sharps"
+   },
+   {
+    "before": "use to protect ozempic from light",
+    "pdf": "r",
+    "docling": "",
+    "after": "if you do not have a"
+   },
+   {
+    "before": "disposal container as soon as possible",
+    "pdf": "s",
+    "docling": "important caregivers must be very careful when handling used needles to prevent accidental needle stick injuries and prevent passing transmission of infection never use a syringe to withdraw ozempic from your pen always carry an extra pen and new needles with you in case of loss or damage always keep your pen and needles out of reach of others especially children always keep your pen with you do not leave it in a car or other place where it can get too hot or too cold caring for your pen do not drop your pen or knock it against hard surfaces if you drop it or suspect a problem attach a new needle and check the ozempic flow before you inject do not try to repair your pen or pull it apart",
+    "after": "never try to put the inner"
+   },
+   {
+    "before": "medicine pull off the pen cap",
+    "pdf": "a",
+    "docling": "",
+    "after": "check that the ozempic medicine in"
+   },
+   {
+    "before": "particles do not use the pen",
+    "pdf": "b",
+    "docling": "",
+    "after": "take a new needle and tear"
+   },
+   {
+    "before": "are ready to give your injection",
+    "pdf": "c",
+    "docling": "",
+    "after": "push the needle straight onto the"
+   },
+   {
+    "before": "turn until it is on tight",
+    "pdf": "d",
+    "docling": "",
+    "after": "the needle is covered by 2"
+   },
+   {
+    "before": "cap do not throw it away",
+    "pdf": "e",
+    "docling": "",
+    "after": "pull off the inner needle cap"
+   },
+   {
+    "before": "new pen for the first time",
+    "pdf": "f",
+    "docling": "",
+    "after": "always use a new needle for"
+   },
+   {
+    "before": "nordisk at 1 888 693 6742",
+    "pdf": "h",
+    "docling": "",
+    "after": "always make sure that a drop"
+   },
+   {
+    "before": "dashed line in the dose counter",
+    "pdf": "will guide",
+    "docling": "",
+    "after": "you to 2 mg i dashed"
+   },
+   {
+    "before": "you inject your dose see figure",
+    "pdf": "k",
+    "docling": "",
+    "after": "k insert the needle into your"
+   },
+   {
+    "before": "fingers this could stop the injection",
+    "pdf": "l",
+    "docling": "",
+    "after": "press and hold down the dose"
+   },
+   {
+    "before": "ball do not rub the area",
+    "pdf": "o",
+    "docling": "",
+    "after": "always watch the dose counter to"
+   },
+   {
+    "before": "the needle to avoid needle sticks",
+    "pdf": "p",
+    "docling": "",
+    "after": "place the needle in a sharps"
+   },
+   {
+    "before": "use to protect ozempic from light",
+    "pdf": "r",
+    "docling": "",
+    "after": "if you do not have a"
+   },
+   {
+    "before": "disposal container as soon as possible",
+    "pdf": "s",
+    "docling": "important caregivers must be very careful when handling used needles to prevent accidental needle stick injuries and prevent passing transmission of infection never use a syringe to withdraw ozempic from your pen always carry an extra pen and new needles with you in case of loss or damage always keep your pen and needles out of reach of others especially children always keep your pen with you do not leave it in a car or other place where it can get too hot or too cold caring for your pen do not drop your pen or knock it against hard surfaces if you drop it or suspect a problem attach a new needle and check the ozempic flow before you inject do not try to repair your pen or pull it apart",
+    "after": "never try to put the inner"
+   },
+   {
+    "before": "carton is damaged or if the",
+    "pdf": "tamper evident",
+    "docling": "tamperevident",
+    "after": "is broken vv lab 140546 1"
+   },
+   {
+    "before": "out the empty syringe at a",
+    "pdf": "45 degree",
+    "docling": "45degree",
+    "after": "angle your injection is complete if"
+   },
+   {
+    "before": "put the used syringe in an",
+    "pdf": "fda cleared",
+    "docling": "fdacleared",
+    "after": "sharp disposal container right away after"
+   }
+  ]
+ },
+ "us-nda213051-2bd68cda3ae8": {
+  "pdf_words_excluding_footers": 17415,
+  "docling_words": 14857,
+  "aligned_words": 14176,
+  "aligned_fraction_of_pdf": 0.814,
+  "small_deletions_or_replacements": 52,
+  "examples": [
+   {
+    "before": "humans as the human relevance of",
+    "pdf": "semaglutide induced",
+    "docling": "semaglutideinduced",
+    "after": "rodent thyroid c cell tumors has"
+   },
+   {
+    "before": "safety results of the adequate and",
+    "pdf": "well controlled",
+    "docling": "wellcontrolled",
+    "after": "studies of rybelsus referred to below"
+   },
+   {
+    "before": "normal egfr 90 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "in 66 2 mildly impaired egfr"
+   },
+   {
+    "before": "60 to 90 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "in 32 4 and moderately impaired"
+   },
+   {
+    "before": "30 to 60 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "in 1 4 of patients pool"
+   },
+   {
+    "before": "normal egfr 90 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "in 65 9 mildly impaired egfr"
+   },
+   {
+    "before": "60 to 90 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "in 28 5 and moderately impaired"
+   },
+   {
+    "before": "30 to 60 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "in 5 4 of the patients"
+   },
+   {
+    "before": "hypoglycemia by various definitions in the",
+    "pdf": "placebo controlled",
+    "docling": "placebocontrolled",
+    "after": "trials table 3 hypoglycemia adverse reactions"
+   },
+   {
+    "before": "to 59 ml min 1 73",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "see clinical studies 14 1 in"
+   },
+   {
+    "before": "stabilization against degradation by the enzyme",
+    "pdf": "dipeptidyl peptidase",
+    "docling": "dipeptidylpeptidase",
+    "after": "4 dpp 4 a minor modification"
+   },
+   {
+    "before": "the attachment of only one fatty",
+    "pdf": "di acid",
+    "docling": "diacid",
+    "after": "the molecular formula is c187h291n45o59 and"
+   },
+   {
+    "before": "semaglutide injection over 12 weeks semaglutide",
+    "pdf": "injection treated",
+    "docling": "injectiontreated",
+    "after": "patients were started on lower dosages"
+   },
+   {
+    "before": "treated study population developed antibodies that",
+    "pdf": "cross reacted",
+    "docling": "crossreacted",
+    "after": "with native glp 1 no identified"
+   },
+   {
+    "before": "mg kg day 9 33 and",
+    "pdf": "113 fold",
+    "docling": "113fold",
+    "after": "the maximum recommended human dose mrhd"
+   },
+   {
+    "before": "and in combination with metformin sulfonylureas",
+    "pdf": "sodium glucose",
+    "docling": "sodiumglucose",
+    "after": "co transporter 2 sglt 2 inhibitors"
+   },
+   {
+    "before": "the mean bmi was 32 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "overall 75 were white 5 were"
+   },
+   {
+    "before": "9 8 8 change at week",
+    "pdf": "26b",
+    "docling": "26 b",
+    "after": "0 3 1 2 1 4"
+   },
+   {
+    "before": "1 2 1 4 difference from",
+    "pdf": "placebob",
+    "docling": "placebo b",
+    "after": "95 ci 0 9 1 1"
+   },
+   {
+    "before": "160 162 158 change at week",
+    "pdf": "26b",
+    "docling": "26 b",
+    "after": "3 28 33 a the intent"
+   },
+   {
+    "before": "the mean bmi was 33 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "overall 86 were white 7 were"
+   },
+   {
+    "before": "1 8 1 change at week",
+    "pdf": "26b",
+    "docling": "26 b",
+    "after": "1 3 0 9 difference from"
+   },
+   {
+    "before": "1 3 0 9 difference from",
+    "pdf": "empagliflozinb",
+    "docling": "empagliflozin b",
+    "after": "95 ci 0 4 0 6"
+   },
+   {
+    "before": "mean 172 174 change at week",
+    "pdf": "26b",
+    "docling": "26 b",
+    "after": "36 36 a the intent to"
+   },
+   {
+    "before": "the mean bmi was 32 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "overall 71 were white 9 were"
+   },
+   {
+    "before": "3 8 3 change at week",
+    "pdf": "26b",
+    "docling": "26 b",
+    "after": "1 1 3 0 8 difference"
+   },
+   {
+    "before": "1 3 0 8 difference from",
+    "pdf": "sitagliptinb",
+    "docling": "sitagliptin b",
+    "after": "95 ci 0 3 0 4"
+   },
+   {
+    "before": "170 168 172 change at week",
+    "pdf": "26b",
+    "docling": "26 b",
+    "after": "21 31 15 a the intent"
+   },
+   {
+    "before": "the mean bmi was 33 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "overall 73 were white 4 were"
+   },
+   {
+    "before": "daily for 26 weeks resulted in",
+    "pdf": "non inferior",
+    "docling": "noninferior",
+    "after": "reductions in hba1c compared to liraglutide"
+   },
+   {
+    "before": "combination with metformin or metformin with",
+    "pdf": "sglt 2i",
+    "docling": "sglt2i",
+    "after": "placebo semaglutide tablets 14 mg liraglutide"
+   },
+   {
+    "before": "9 8 8 change at week",
+    "pdf": "26b",
+    "docling": "26 b",
+    "after": "0 2 1 2 1 1"
+   },
+   {
+    "before": "1 2 1 1 difference from",
+    "pdf": "placebob",
+    "docling": "placebo b",
+    "after": "95 ci 1 1 1 2"
+   },
+   {
+    "before": "2 0 9 c difference from",
+    "pdf": "liraglutideb",
+    "docling": "liraglutide b",
+    "after": "0 1 vv lab 136277 2"
+   },
+   {
+    "before": "167 167 168 change at week",
+    "pdf": "26b",
+    "docling": "26 b",
+    "after": "7 36 34 a the intent"
+   },
+   {
+    "before": "to 59 ml min 1 73",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "were randomized to semaglutide tablets 14"
+   },
+   {
+    "before": "the mean bmi was 32 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "overall 96 were white 4 were"
+   },
+   {
+    "before": "to 44 ml min 1 73",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "treatment with semaglutide tablets 14 mg"
+   },
+   {
+    "before": "7 9 8 change at week",
+    "pdf": "26b",
+    "docling": "26 b",
+    "after": "0 2 1 difference from placebob"
+   },
+   {
+    "before": "26b 0 2 1 difference from",
+    "pdf": "placebob",
+    "docling": "placebo b",
+    "after": "95 ci 0 8 1 0"
+   },
+   {
+    "before": "mean 164 164 change at week",
+    "pdf": "26b",
+    "docling": "26 b",
+    "after": "7 28 vv lab 136277 2"
+   },
+   {
+    "before": "the mean bmi was 31 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "overall 51 were white 7 were"
+   },
+   {
+    "before": "2 8 2 change at week",
+    "pdf": "26b",
+    "docling": "26 b",
+    "after": "0 1 0 9 1 3"
+   },
+   {
+    "before": "0 9 1 3 difference from",
+    "pdf": "placebob",
+    "docling": "placebo b",
+    "after": "95 ci 0 9 1 1"
+   },
+   {
+    "before": "150 153 150 change at week",
+    "pdf": "26b",
+    "docling": "26 b",
+    "after": "5 20 24 a the intent"
+   },
+   {
+    "before": "egfr 60 ml min 1 73",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "were randomized to either once daily"
+   },
+   {
+    "before": "managed with lipid lowering medications 89",
+    "pdf": "platelet aggregation",
+    "docling": "plateletaggregation",
+    "after": "inhibitors including aspirin 77 angiotensin converting"
+   },
+   {
+    "before": "mean bmi was 31 1 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "the mean hba1c was 8 and"
+   },
+   {
+    "before": "73 8 ml min 1 73",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "concomitant diseases included heart failure 23"
+   },
+   {
+    "before": "and mean bmi was 32 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "overall 72 were white 6 were"
+   },
+   {
+    "before": "el sus ozempic oh zem pick",
+    "pdf": "semaglutide",
+    "docling": "",
+    "after": "semaglutide tablets for oral use tablets"
+   },
+   {
+    "before": "or poison help line at 1",
+    "pdf": "800 222",
+    "docling": "800222",
+    "after": "1222 or go to the nearest"
+   }
+  ]
+ },
+ "us-nda215256-cb3257c65ba1": {
+  "pdf_words_excluding_footers": 35798,
+  "docling_words": 34131,
+  "aligned_words": 31840,
+  "aligned_fraction_of_pdf": 0.8894,
+  "small_deletions_or_replacements": 186,
+  "examples": [
+   {
+    "before": "based on the indication 2 2",
+    "pdf": "wegovy tablets",
+    "docling": "",
+    "after": "take wegovy tablets orally once daily"
+   },
+   {
+    "before": "5 through 8 0 5 mg",
+    "pdf": "9 through 12",
+    "docling": "",
+    "after": "1 mg 13 through 16 1"
+   },
+   {
+    "before": "adult patients and 0 2 of",
+    "pdf": "placebo treated",
+    "docling": "placebotreated",
+    "after": "patients in a clinical trial in"
+   },
+   {
+    "before": "than or equal to 27 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "for weight reduction study 3 hypoglycemia"
+   },
+   {
+    "before": "than or equal to 27 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "for weight reduction study 3 diabetic"
+   },
+   {
+    "before": "injection treated patients and 2 7",
+    "pdf": "placebo treated",
+    "docling": "placebotreated",
+    "after": "patients see clinical studies 14 2"
+   },
+   {
+    "before": "up to 68 weeks and a",
+    "pdf": "7 week",
+    "docling": "7week",
+    "after": "off drug follow up period see"
+   },
+   {
+    "before": "a bmi greater than 40 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "and 4 with cv disease in"
+   },
+   {
+    "before": "6 24 constipation 11 24 abdominal",
+    "pdf": "paina",
+    "docling": "pain a",
+    "after": "10 20 headache 10 14 fatigueb"
+   },
+   {
+    "before": "paina 10 20 headache 10 14",
+    "pdf": "fatigueb",
+    "docling": "fatigue b",
+    "after": "5 11 dyspepsia 3 9 dizziness"
+   },
+   {
+    "before": "7 eructation 1 7 hypoglycemia in",
+    "pdf": "t2dmc",
+    "docling": "t2dm c",
+    "after": "2 6 flatulence 4 6 gastroenteritis"
+   },
+   {
+    "before": "6 gastroesophageal reflux disease 3 5",
+    "pdf": "gastritisd",
+    "docling": "gastritis d",
+    "after": "1 4 gastroenteritis viral 3 4"
+   },
+   {
+    "before": "3 4 hair loss 1 3",
+    "pdf": "dysesthesiae",
+    "docling": "dysesthesia e",
+    "after": "1 2 a includes abdominal pain"
+   },
+   {
+    "before": "two 72 week double blinded randomized",
+    "pdf": "placebo controlled",
+    "docling": "placebocontrolled",
+    "after": "3 armed trials study 8 and"
+   },
+   {
+    "before": "patients with obesity bmi 30 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "exposed in the treatment arm with"
+   },
+   {
+    "before": "mean bmi was 39 5 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "52 with hypertension 38 with dyslipidemia"
+   },
+   {
+    "before": "a bmi greater than 40 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "and 14 with cv disease in"
+   },
+   {
+    "before": "35 39 vomiting 6 16 22",
+    "pdf": "dysesthesiaa",
+    "docling": "dysesthesia a",
+    "after": "0 6 22 constipation 8 19"
+   },
+   {
+    "before": "22 constipation 8 19 20 abdominal",
+    "pdf": "painb",
+    "docling": "pain b",
+    "after": "7 9 12 fatiguec 5 9"
+   },
+   {
+    "before": "20 abdominal painb 7 9 12",
+    "pdf": "fatiguec",
+    "docling": "fatigue c",
+    "after": "5 9 11 headache 7 8"
+   },
+   {
+    "before": "9 11 headache 7 8 9",
+    "pdf": "dizzinessd",
+    "docling": "dizziness d",
+    "after": "1 5 6 hair loss 1"
+   },
+   {
+    "before": "mean bmi was 37 5 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "the baseline characteristics were 44 with"
+   },
+   {
+    "before": "a bmi greater than 40 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "and 1 5 with coronary artery"
+   },
+   {
+    "before": "and mean bmi was 37 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "table 5 shows adverse reactions reported"
+   },
+   {
+    "before": "mash and a bmi 25 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "additional information from the mash trial"
+   },
+   {
+    "before": "than or equal to 27 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "for weight reduction clinically significant hypoglycemia"
+   },
+   {
+    "before": "than or equal to 27 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "for weight reduction retinal disorders were"
+   },
+   {
+    "before": "wegovy tablet treated and 0 of",
+    "pdf": "placebo treated",
+    "docling": "placebotreated",
+    "after": "patients respectively in the pediatric clinical"
+   },
+   {
+    "before": "wegovy treated patients and 0 of",
+    "pdf": "placebo treated",
+    "docling": "placebotreated",
+    "after": "patients in adult clinical trials for"
+   },
+   {
+    "before": "treated patients compared with 0 of",
+    "pdf": "placebo treated",
+    "docling": "placebotreated",
+    "after": "patients in some patients increases in"
+   },
+   {
+    "before": "stabilization against degradation by the enzyme",
+    "pdf": "dipeptidyl peptidase",
+    "docling": "dipeptidylpeptidase",
+    "after": "4 dpp 4 a minor modification"
+   },
+   {
+    "before": "than or equal to 27 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "the average semaglutide steady state concentration"
+   },
+   {
+    "before": "than or equal to 30 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "the steady state exposure concentrations increased"
+   },
+   {
+    "before": "than or equal to 27 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "the steady state concentrations increased approximately"
+   },
+   {
+    "before": "comparable to wegovy 2 4 mg",
+    "pdf": "once weekly",
+    "docling": "onceweekly",
+    "after": "injection with higher variability in semaglutide"
+   },
+   {
+    "before": "than or equal to 27 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "the average semaglutide steady state concentration"
+   },
+   {
+    "before": "than or equal to 25 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "with higher variability in semaglutide concentrations"
+   },
+   {
+    "before": "concomitantly with semaglutide lisinopril s warfarin",
+    "pdf": "r warfarin",
+    "docling": "rwarfarin",
+    "after": "metformin digoxin ethinyl estradiol levonorgestrel furosemide"
+   },
+   {
+    "before": "anti semaglutide antibodies referred to as",
+    "pdf": "anti drug",
+    "docling": "antidrug",
+    "after": "antibodies or ada a total of"
+   },
+   {
+    "before": "an initial bmi of 27 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "or greater and established cv disease"
+   },
+   {
+    "before": "and mean bmi was 33 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "at baseline prior myocardial infarction was"
+   },
+   {
+    "before": "30 to 60 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "and 0 4 had severe renal"
+   },
+   {
+    "before": "impairment egfr 30 ml min 1",
+    "pdf": "73m2",
+    "docling": "73m 2",
+    "after": "results in total 96 9 of"
+   },
+   {
+    "before": "from randomization to first cardiovascular death",
+    "pdf": "non fatal",
+    "docling": "nonfatal",
+    "after": "myocardial infarction or non fatal stroke"
+   },
+   {
+    "before": "fatal myocardial infarction or non fatal",
+    "pdf": "stroke1",
+    "docling": "stroke 1",
+    "after": "701 8 569 6 5 0"
+   },
+   {
+    "before": "9 2 key secondary endpoints cv",
+    "pdf": "death3",
+    "docling": "death 3",
+    "after": "262 3 223 2 5 0"
+   },
+   {
+    "before": "0 71 1 01 all cause",
+    "pdf": "death4",
+    "docling": "death 4",
+    "after": "458 5 2 375 4 3"
+   },
+   {
+    "before": "endpoints fatal or non fatal myocardial",
+    "pdf": "infarction5",
+    "docling": "infarction 5",
+    "after": "334 3 8 243 2 8"
+   },
+   {
+    "before": "0 85 fatal or non fatal",
+    "pdf": "stroke5",
+    "docling": "stroke 5",
+    "after": "178 2 160 1 8 0"
+   },
+   {
+    "before": "heart failure or urgent heart failure",
+    "pdf": "visits5",
+    "docling": "visits 5",
+    "after": "6 122 1 4 97 1"
+   },
+   {
+    "before": "parameters at week 104 in study",
+    "pdf": "11",
+    "docling": "1 1",
+    "after": "2 placebo wegovy injection baseline change"
+   },
+   {
+    "before": "104 in study 11 2 placebo",
+    "pdf": "wegovy injection",
+    "docling": "",
+    "after": "baseline change from baseline lsmean baseline"
+   },
+   {
+    "before": "body weight kg 96 8 0",
+    "pdf": "93",
+    "docling": "9 3",
+    "after": "96 5 9 43 8 53"
+   },
+   {
+    "before": "8 0 93 96 5 9",
+    "pdf": "43",
+    "docling": "4 3",
+    "after": "8 53 waist circumference cm 111"
+   },
+   {
+    "before": "93 96 5 9 43 8",
+    "pdf": "53",
+    "docling": "5 3",
+    "after": "waist circumference cm 111 4 1"
+   },
+   {
+    "before": "physical activity was evaluated in a",
+    "pdf": "64 week",
+    "docling": "64week",
+    "after": "randomized double blind placebo controlled trial"
+   },
+   {
+    "before": "than or equal to 30 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "or with overweight bmi 27 to"
+   },
+   {
+    "before": "bmi 27 to 29 9 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "and at least one weight related"
+   },
+   {
+    "before": "mean bmi was 37 9 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "study 3 was a 68 week"
+   },
+   {
+    "before": "than or equal to 27 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "patients included in the trial had"
+   },
+   {
+    "before": "mean bmi was 35 7 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "study 4 was a 68 week"
+   },
+   {
+    "before": "than or equal to 30 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "or with overweight bmi 27 to"
+   },
+   {
+    "before": "bmi 27 to 29 9 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "and at least one weight related"
+   },
+   {
+    "before": "and mean bmi was 38 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "study 5 was a 68 week"
+   },
+   {
+    "before": "than or equal to 30 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "or with overweight bmi 27 to"
+   },
+   {
+    "before": "bmi 27 to 29 9 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "and at least one weight related"
+   },
+   {
+    "before": "week 20 was 34 4 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "study 6 was a 68 week"
+   },
+   {
+    "before": "than or equal to 35 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "and at least one weight related"
+   },
+   {
+    "before": "bmi 27 to 34 9 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "and at least two weight related"
+   },
+   {
+    "before": "mean bmi was 31 9 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "at baseline 24 7 of patients"
+   },
+   {
+    "before": "than or equal to 30 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "or with overweight bmi 27 29"
+   },
+   {
+    "before": "overweight bmi 27 29 9 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "and at least one weight related"
+   },
+   {
+    "before": "and mean bmi was 38 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "study 8 was a 72 week"
+   },
+   {
+    "before": "than or equal to 30 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "patients with type 2 diabetes mellitus"
+   },
+   {
+    "before": "mean bmi was 39 9 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "study 9 was a 72 week"
+   },
+   {
+    "before": "mean bmi was 38 6 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "results in studies 2 3 and"
+   },
+   {
+    "before": "treated patients and 3 2 of",
+    "pdf": "placebo treated",
+    "docling": "placebotreated",
+    "after": "patients discontinued their treatment due to"
+   },
+   {
+    "before": "than or equal to 20 body",
+    "pdf": "weight2",
+    "docling": "weight 2",
+    "after": "1 7 30 2 2 3"
+   },
+   {
+    "before": "4 mg injection wegovy injection n",
+    "pdf": "8031",
+    "docling": "803 1 wegovy injection n 803 1",
+    "after": "body weight only randomized patients mean"
+   },
+   {
+    "before": "injection study 6 bmi 35 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "with at least one comorbidity or"
+   },
+   {
+    "before": "or bmi 27 34 9 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "with at least two comorbidities intention"
+   },
+   {
+    "before": "m2 with at least two comorbidities",
+    "pdf": "intention to treat1",
+    "docling": "",
+    "after": "placebo n 101 wegovy 1 7"
+   },
+   {
+    "before": "7 obesity or overweight with comorbidity",
+    "pdf": "intention to treat1",
+    "docling": "",
+    "after": "placebo n 102 wegovy 25 mg"
+   },
+   {
+    "before": "than or equal to 5 body",
+    "pdf": "weight3",
+    "docling": "weight 3",
+    "after": "31 3 76 3 difference from"
+   },
+   {
+    "before": "than or equal to 15 body",
+    "pdf": "weight3",
+    "docling": "weight 3",
+    "after": "5 5 47 difference from placebo"
+   },
+   {
+    "before": "than or equal to 20 body",
+    "pdf": "weight3",
+    "docling": "weight 3",
+    "after": "3 1 27 9 difference from"
+   },
+   {
+    "before": "study 4 on left and study",
+    "pdf": "5a",
+    "docling": "5 a",
+    "after": "on right with wegovy injection observed"
+   },
+   {
+    "before": "imputations from retrieved dropouts rd mi",
+    "pdf": "achange",
+    "docling": "a change",
+    "after": "from week 0 was not a"
+   },
+   {
+    "before": "week 72 wegovy 7 2 mg",
+    "pdf": "injection study",
+    "docling": "injectionstudy",
+    "after": "8 observed values for patients completing"
+   },
+   {
+    "before": "204 wegovy injection n 407 heart",
+    "pdf": "rate2",
+    "docling": "rate 2",
+    "after": "3 baseline changes from baseline lsmean1"
+   },
+   {
+    "before": "rate2 3 baseline changes from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 0 7 3 5 0 2 2 5 2 1 3 1",
+    "after": "difference from placebo lsmean 72 0"
+   },
+   {
+    "before": "hba1c 2 baseline changes from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 0 2 0 4 0 4 1 6 0 3 0 5",
+    "after": "difference from placebo lsmean 5 7"
+   },
+   {
+    "before": "4 baseline percent change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean",
+    "after": "relative difference from placebo lsmean 192"
+   },
+   {
+    "before": "4 baseline percent change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 1 3 2 5 0 1 0 5 2 6 4 7",
+    "after": "relative difference from placebo lsmean 112"
+   },
+   {
+    "before": "4 baseline percent change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 1 4 5 2 4 1 6 9 5 6 5",
+    "after": "relative difference from placebo lsmean 49"
+   },
+   {
+    "before": "4 baseline percent change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 7 3 21 9 9 4 22 6 5 22 5",
+    "after": "relative difference from placebo lsmean 127"
+   },
+   {
+    "before": "and baseline values as a covariate",
+    "pdf": "4baseline",
+    "docling": "4 baseline",
+    "after": "value is the geometric mean table"
+   },
+   {
+    "before": "randomization week 20 to week 68",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 wegovy injection n 535",
+    "after": "randomization week 20 change from randomization"
+   },
+   {
+    "before": "randomization week 20 to week 68",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1",
+    "after": "difference from placebo lsmean waist circumference"
+   },
+   {
+    "before": "78 0 3 0 5 heart",
+    "pdf": "rate2",
+    "docling": "rate 2",
+    "after": "3 76 5 3 76 2"
+   },
+   {
+    "before": "20 change from randomization week 20",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1",
+    "after": "randomization week 20 change from randomization"
+   },
+   {
+    "before": "20 change from randomization week 20",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1",
+    "after": "relative difference from placebo lsmean total"
+   },
+   {
+    "before": "injection study 6 bmi 35 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "with at least one comorbidity or"
+   },
+   {
+    "before": "bmi 27 to 34 9 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "with at least two comorbidities intention"
+   },
+   {
+    "before": "m2 with at least two comorbidities",
+    "pdf": "intention to treat",
+    "docling": "",
+    "after": "placebo n 101 wegovy 1 7"
+   },
+   {
+    "before": "circumference cm baseline change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 1 8 7 7 11",
+    "after": "difference from placebo lsmean 103 8"
+   },
+   {
+    "before": "101 4 7 7 5 9",
+    "pdf": "103 8 11",
+    "docling": "",
+    "after": "9 3 systolic blood pressure mmhg"
+   },
+   {
+    "before": "mmhg 2 baseline change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 5 3 10 8 10 8",
+    "after": "difference from placebo lsmean 133 5"
+   },
+   {
+    "before": "3 135 10 8 5 4",
+    "pdf": "133 10 8",
+    "docling": "",
+    "after": "5 5 diastolic blood pressure mmhg"
+   },
+   {
+    "before": "mmhg 2 baseline change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 2 2 4 6 5 3",
+    "after": "difference from placebo lsmean 86 2"
+   },
+   {
+    "before": "2 85 4 6 2 4",
+    "pdf": "83 5 3",
+    "docling": "",
+    "after": "3 1 heart rate2 3 baseline"
+   },
+   {
+    "before": "83 5 3 3 1 heart",
+    "pdf": "rate2",
+    "docling": "rate 2",
+    "after": "3 baseline change from baseline lsmean1"
+   },
+   {
+    "before": "rate2 3 baseline change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 2 4 4 4 6 3",
+    "after": "difference from placebo lsmean 73 2"
+   },
+   {
+    "before": "baseline lsmean1 difference from placebo lsmean",
+    "pdf": "73",
+    "docling": "",
+    "after": "2 4 73 4 4 2"
+   },
+   {
+    "before": "hba1c 2 baseline change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 0 0 9 0 9",
+    "after": "difference from placebo lsmean 6 4"
+   },
+   {
+    "before": "4 baseline percent change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 0 8 6 6 8 7",
+    "after": "relative difference from placebo lsmean 203"
+   },
+   {
+    "before": "4 baseline percent change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 3 8 10 1 14 6",
+    "after": "relative difference from placebo lsmean 123"
+   },
+   {
+    "before": "4 baseline percent change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 5 9 6 7 9 2",
+    "after": "relative difference from placebo lsmean 48"
+   },
+   {
+    "before": "4 baseline percent change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 5 5 19 5 21 2",
+    "after": "relative difference from placebo lsmean 134"
+   },
+   {
+    "before": "7 obesity or overweight with comorbidity",
+    "pdf": "intention to treat",
+    "docling": "",
+    "after": "placebo n 102 wegovy tablets 25"
+   },
+   {
+    "before": "cm 2 baseline change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 2 8 12 2",
+    "after": "difference from placebo lsmean 113 6"
+   },
+   {
+    "before": "mmhg 2 baseline change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 5 4 7",
+    "after": "difference from placebo lsmean 131 5"
+   },
+   {
+    "before": "mmhg 2 baseline change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 83 2 8",
+    "after": "difference from placebo lsmean 83 1"
+   },
+   {
+    "before": "baseline lsmean1 difference from placebo lsmean",
+    "pdf": "83",
+    "docling": "",
+    "after": "1 8 83 2 8 1"
+   },
+   {
+    "before": "difference from placebo lsmean 83 1",
+    "pdf": "8 83 2",
+    "docling": "",
+    "after": "8 1 heart rate2 baseline change"
+   },
+   {
+    "before": "8 83 2 8 1 heart",
+    "pdf": "rate2",
+    "docling": "rate 2",
+    "after": "baseline change from baseline lsmean1 difference"
+   },
+   {
+    "before": "heart rate2 baseline change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 2 4 2 7",
+    "after": "difference from placebo lsmean 74 2"
+   },
+   {
+    "before": "hba1c 2 baseline change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 0 1 0 3",
+    "after": "difference from placebo lsmean 5 7"
+   },
+   {
+    "before": "3 baseline percent change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 2 2 3 3",
+    "after": "relative difference from placebo lsmean 190"
+   },
+   {
+    "before": "3 baseline percent change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 0 2 2 9",
+    "after": "relative difference from placebo lsmean 114"
+   },
+   {
+    "before": "3 baseline percent change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 1 1 3 3",
+    "after": "relative difference from placebo lsmean 50"
+   },
+   {
+    "before": "3 baseline percent change from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 9 1 18 1",
+    "after": "relative difference from placebo lsmean 117"
+   },
+   {
+    "before": "in the pre specified hierarchical testing",
+    "pdf": "3baseline",
+    "docling": "3 baseline",
+    "after": "value is the geometric mean table"
+   },
+   {
+    "before": "circumference cm baseline changes from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 5 6 14 2 17 5 5 8 10 7 12 3",
+    "after": "difference from placebo lsmean 95 ci"
+   },
+   {
+    "before": "mmhg 2 baseline changes from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 4 8 8 5 10 1 3 5 5 6 7 5",
+    "after": "difference from placebo lsmean 130 4"
+   },
+   {
+    "before": "mmhg 2 baseline changes from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 1 8 3 4 5 2 9 2 3 3 1",
+    "after": "difference from placebo lsmean 83 1"
+   },
+   {
+    "before": "min 2 baseline changes from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 0 6 0 3 0 5 2 7 1 1 1",
+    "after": "difference from placebo lsmean 75 0"
+   },
+   {
+    "before": "hba1c 2 baseline changes from baseline",
+    "pdf": "lsmean1",
+    "docling": "lsmean 1 0 0 0 3 0 3 0 2 1 6 1 7",
+    "after": "difference from placebo lsmean 95 ci"
+   },
+   {
+    "before": "3 baseline percent change from baseline",
+    "pdf": "lsmean1",
+    "docling": "4 0 3 6 3 4 3 5 1 4 0 1 lsmean 1 0 6 3 4",
+    "after": "relative difference from placebo lsmean 193"
+   },
+   {
+    "before": "3 baseline percent change from baseline",
+    "pdf": "lsmean1",
+    "docling": "4 8 4 8 3 5 6 7 2 7 10 5 lsmean 1 relative difference from placebo 1 3 3 8 lsmean 2 3 hdl mg dl baseline 48 9 48 2 48 8 42 5 41 9 42 6 percent change from baseline 0 5 7 0 9 5 7 4 6 11 4 lsmean 1 10 1 4 0",
+    "after": "relative difference from placebo lsmean 116"
+   },
+   {
+    "before": "3 baseline percent change from baseline",
+    "pdf": "lsmean1",
+    "docling": "0 9 9 8 16 4 17 2 14 8 7 8 lsmean 1 15 4 25 0",
+    "after": "relative difference from placebo lsmean 121"
+   },
+   {
+    "before": "and mean bmi was 37 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "results the proportions of patients who"
+   },
+   {
+    "before": "injection in study 10 intention to",
+    "pdf": "treata",
+    "docling": "treat a",
+    "after": "placebo n 67 wegovy 2 4"
+   },
+   {
+    "before": "n 134 bmi baseline mean kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "35 7 37 7 change from"
+   },
+   {
+    "before": "equal to 5 reduction in baseline",
+    "pdf": "bmib",
+    "docling": "bmi b",
+    "after": "19 7 77 1 difference from"
+   },
+   {
+    "before": "equal to 10 reduction in baseline",
+    "pdf": "bmib",
+    "docling": "bmi b",
+    "after": "7 7 65 1 difference from"
+   },
+   {
+    "before": "equal to 15 reduction in baseline",
+    "pdf": "bmib",
+    "docling": "bmi b",
+    "after": "4 57 8 difference from placebo"
+   },
+   {
+    "before": "from placebo lsmean 53 9 body",
+    "pdf": "weightb",
+    "docling": "weight b",
+    "after": "intention to treata placebo n 67"
+   },
+   {
+    "before": "53 9 body weightb intention to",
+    "pdf": "treata",
+    "docling": "treat a",
+    "after": "placebo n 67 wegovy 2 4"
+   },
+   {
+    "before": "73 1 4 0 6 heart",
+    "pdf": "rate3",
+    "docling": "rate 3",
+    "after": "76 2 3 79 1 2"
+   },
+   {
+    "before": "was 34 30 to 38 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "and median q1 to q3 body"
+   },
+   {
+    "before": "69 body mass index bmi kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "n a 25 25 30 30"
+   },
+   {
+    "before": "35 35 53 7 164 21",
+    "pdf": "252",
+    "docling": "",
+    "after": "32 330 41 lean mash n"
+   },
+   {
+    "before": "22 3 type 2 diabetes n",
+    "pdf": "447 56",
+    "docling": "",
+    "after": "hypertension n 503 63 dyslipidemia n"
+   },
+   {
+    "before": "mash defined as bmi 25 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "for non asian patients and bmi"
+   },
+   {
+    "before": "asian patients and bmi 23 kg",
+    "pdf": "m2",
+    "docling": "m 2",
+    "after": "for asian patients among the 79"
+   },
+   {
+    "before": "containing 4 single dose pens 4",
+    "pdf": "single dose",
+    "docling": "singledose",
+    "after": "syringes with integrated needles or 1"
+   },
+   {
+    "before": "to contact novo nordisk at 1",
+    "pdf": "877 390",
+    "docling": "877390",
+    "after": "2760 or www wegovypregnancyregistry com see"
+   },
+   {
+    "before": "product patents html 2026 novo nordisk",
+    "pdf": "medication guide",
+    "docling": "",
+    "after": "wegovy wee goh vee semaglutide injection"
+   },
+   {
+    "before": "may contact novo nordisk at 1",
+    "pdf": "877 390",
+    "docling": "877390",
+    "after": "2760 or www wegovypregnancyregistry com are"
+   },
+   {
+    "before": "you will be using for example",
+    "pdf": "single dose",
+    "docling": "singledose",
+    "after": "pen or syringe single patient use"
+   },
+   {
+    "before": "yellowing of skin or eyes jaundice",
+    "pdf": "o fever",
+    "docling": "",
+    "after": "o clay colored stools increased risk"
+   },
+   {
+    "before": "if you have been using a",
+    "pdf": "single dose",
+    "docling": "singledose",
+    "after": "wegovy pen until now please get"
+   },
+   {
+    "before": "the pen cap see figure a",
+    "pdf": "a",
+    "docling": "",
+    "after": "check that the medicine in your"
+   },
+   {
+    "before": "not use the pen see figure",
+    "pdf": "b",
+    "docling": "",
+    "after": "b do not attach a new"
+   },
+   {
+    "before": "the paper tab see figure c",
+    "pdf": "c",
+    "docling": "",
+    "after": "push the needle straight onto the"
+   },
+   {
+    "before": "it is on tight see figure",
+    "pdf": "d",
+    "docling": "",
+    "after": "d the needle is covered by"
+   },
+   {
+    "before": "see figure f a drop of",
+    "pdf": "medicinemay",
+    "docling": "medicine may",
+    "after": "appear at the needle tip this"
+   },
+   {
+    "before": "first injection with each new pen",
+    "pdf": "h",
+    "docling": "",
+    "after": "step 3 set your dose turn"
+   },
+   {
+    "before": "mg left choose your injection site",
+    "pdf": "j",
+    "docling": "",
+    "after": "choose an injection site on your"
+   },
+   {
+    "before": "fingers this could stop the injection",
+    "pdf": "l",
+    "docling": "",
+    "after": "press and hold down the dose"
+   },
+   {
+    "before": "or feel a click see figure",
+    "pdf": "m",
+    "docling": "",
+    "after": "m continue pressing the dose button"
+   },
+   {
+    "before": "inject this can stop the injection",
+    "pdf": "o",
+    "docling": "",
+    "after": "step 5 after your injection carefully"
+   },
+   {
+    "before": "avoid needle sticks see figure p",
+    "pdf": "p",
+    "docling": "",
+    "after": "place the needle in an fda"
+   },
+   {
+    "before": "of needle sticks see figure q",
+    "pdf": "q sharps container",
+    "docling": "",
+    "after": "put the pen cap on your"
+   },
+   {
+    "before": "the medicine from light see figure",
+    "pdf": "r",
+    "docling": "",
+    "after": "r if you do not have"
+   },
+   {
+    "before": "carton is damaged or if the",
+    "pdf": "tamper evident",
+    "docling": "tamperevident",
+    "after": "is broken do not warm the"
+   },
+   {
+    "before": "out the empty syringe at a",
+    "pdf": "45 degree",
+    "docling": "45degree",
+    "after": "angle your injection is complete if"
+   },
+   {
+    "before": "put the used syringe in an",
+    "pdf": "fda cleared",
+    "docling": "fdacleared",
+    "after": "sharp disposal container right away after"
+   },
+   {
+    "before": "disposable container for used wegovy pens",
+    "pdf": "2",
+    "docling": "",
+    "after": "wash your hands check your wegovy"
+   },
+   {
+    "before": "call novo nordisk inc at 1",
+    "pdf": "833 wegovy",
+    "docling": "833wegovy",
+    "after": "1 marketed by novo nordisk inc"
+   },
+   {
+    "before": "the pen slowly from your skin",
+    "pdf": "medicine",
+    "docling": "",
+    "after": "how do i throw away dispose"
+   },
+   {
+    "before": "call novo nordisk inc at 1",
+    "pdf": "833 wegovy",
+    "docling": "833wegovy",
+    "after": "1 manufactured by novo nordisk a"
+   },
+   {
+    "before": "ndc 0169 4915 32 wegovy flextouch",
+    "pdf": "rx only",
+    "docling": "",
+    "after": "semaglutide injection 9 6 mg 3"
+   },
+   {
+    "before": "us com products product patent html",
+    "pdf": "c",
+    "docling": "",
+    "after": "list 491532 1 pen wegovy flextouch"
+   },
+   {
+    "before": "use pen x 4 open here",
+    "pdf": "g",
+    "docling": "",
+    "after": "lift here this single patient use"
+   }
+  ]
+ }
+}

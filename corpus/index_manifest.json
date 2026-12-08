@@ -1,0 +1,12 @@
+{
+  "corpus_hash": "2db240217f3e2e035a62884baa5dbc09984fe3ee04e316bf6bed68785a04139e",
+  "chunk_count": 920,
+  "embedding_model": "BAAI/bge-base-en-v1.5",
+  "embedding_dim": 768,
+  "table": "data_chunks_v2",
+  "text_search_config": "english",
+  "vector_search": "exact (no ANN index)",
+  "created_at": "2026-09-30T18:06:15Z",
+  "embedding_provider": "huggingface",
+  "query_instruction": "Represent this sentence for searching relevant passages: "
+}

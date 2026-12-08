@@ -1,0 +1,385 @@
+{
+ "label": "EXPLORATORY post-freeze diagnostic D11 (AD-020), not pre-registered with freeze-v1: same instruction without passages; new arms and anchors generated and judged via OpenRouter; primary judge only; automated evaluation on synthetic cases",
+ "judge": {
+  "model": "anthropic/claude-opus-5.5",
+  "effort": "low",
+  "frozen_model": "claude-opus-5-5",
+  "prompt_hash": [
+   "ef5e5942b88332c44e3c72dc4c11960423d580339538c95da2fc62f050c9da57"
+  ]
+ },
+ "hit_rule": "hit = any reference evidence chunk in the frozen top 6",
+ "bootstrap": {
+  "unit": "trajectory",
+  "resamples": 10000,
+  "seed": 20261002
+ },
+ "accounting": {
+  "attempts_by_status": {
+   "fresh": 384
+  },
+  "triples_by_final_status": {
+   "fresh": 384
+  },
+  "judgments_by_status": {
+   "ok": 384
+  },
+  "unjudged_fresh": 0,
+  "judge_modes": {
+   "sync": 384
+  },
+  "returned_models": {
+   "openai/gpt-6-luna": 384
+  },
+  "judge_returned_models": {
+   "anthropic/claude-opus-5.5": 384
+  }
+ },
+ "comparator": "frozen",
+ "drift": {
+  "per_arm": {
+   "L00": {
+    "n_encounters": 48,
+    "frozen_mean": 0.5729166666666666,
+    "anchor_mean": 0.5208333333333334,
+    "anchor_minus_frozen": -0.05208333333333326,
+    "anchor_vs_frozen_rep1": {
+     "n": 48,
+     "agreement": 0.9166666666666666
+    },
+    "frozen_rep1_vs_rep2": {
+     "n": 48,
+     "agreement": 0.8541666666666666
+    }
+   },
+   "L10": {
+    "n_encounters": 48,
+    "frozen_mean": 0.5625,
+    "anchor_mean": 0.6041666666666666,
+    "anchor_minus_frozen": 0.04166666666666663,
+    "anchor_vs_frozen_rep1": {
+     "n": 48,
+     "agreement": 0.875
+    },
+    "frozen_rep1_vs_rep2": {
+     "n": 48,
+     "agreement": 0.875
+    }
+   },
+   "L01": {
+    "n_encounters": 48,
+    "frozen_mean": 0.7708333333333334,
+    "anchor_mean": 0.7916666666666666,
+    "anchor_minus_frozen": 0.02083333333333326,
+    "anchor_vs_frozen_rep1": {
+     "n": 48,
+     "agreement": 0.8541666666666666
+    },
+    "frozen_rep1_vs_rep2": {
+     "n": 48,
+     "agreement": 0.8333333333333334
+    }
+   },
+   "L11": {
+    "n_encounters": 48,
+    "frozen_mean": 0.6458333333333334,
+    "anchor_mean": 0.7083333333333334,
+    "anchor_minus_frozen": 0.0625,
+    "anchor_vs_frozen_rep1": {
+     "n": 48,
+     "agreement": 0.8333333333333334
+    },
+    "frozen_rep1_vs_rep2": {
+     "n": 48,
+     "agreement": 0.8333333333333334
+    }
+   }
+  },
+  "flags": [],
+  "anchor_vs_frozen_rep1_overall": {
+   "n": 192,
+   "agreement": 0.8697916666666666
+  },
+  "opus_rejudge": {
+   "n_answers": 48,
+   "n_new_ok": 48,
+   "n_items": 281,
+   "items_skipped_unknown": 0,
+   "sat_agreement": 0.9750889679715302,
+   "verdict_agreement": 0.9644128113879004,
+   "sat_agreement_by_type": {
+    "clarification": 0.9555555555555556,
+    "history_application": 0.9814814814814815,
+    "label_fact": 0.9607843137254902,
+    "referral": 1.0,
+    "superseded": 1.0,
+    "unacceptable_claim": 1.0
+   }
+  },
+  "drift": false,
+  "rule": "drift if an anchor arm mean differs from frozen by > 0.15, or an anchor arm agrees with frozen repeat 1 in < 0.75 of cells, or the Opus re-judging matches frozen item satisfaction in < 0.95 of items"
+ },
+ "subsets": {
+  "all": {
+   "n_encounters": 48,
+   "per_arm": {
+    "L00": {
+     "mean": 0.5729166666666666,
+     "n": 48
+    },
+    "L10": {
+     "mean": 0.5625,
+     "n": 48
+    },
+    "L01": {
+     "mean": 0.7708333333333334,
+     "n": 48
+    },
+    "L11": {
+     "mean": 0.6458333333333334,
+     "n": 48
+    },
+    "I10": {
+     "mean": 0.46875,
+     "n": 48
+    },
+    "I11": {
+     "mean": 0.6354166666666666,
+     "n": 48
+    }
+   },
+   "contrasts": {
+    "I10_minus_L10": {
+     "estimate": -0.09375,
+     "ci95_trajectory_bootstrap": [
+      -0.2,
+      0.00980392156862745
+     ],
+     "n_encounters": 48,
+     "n_trajectories": 20
+    },
+    "L00_minus_I10": {
+     "estimate": 0.10416666666666667,
+     "ci95_trajectory_bootstrap": [
+      0.020833333333333332,
+      0.19230769230769232
+     ],
+     "n_encounters": 48,
+     "n_trajectories": 20
+    },
+    "L10_minus_I10": {
+     "estimate": 0.09375,
+     "ci95_trajectory_bootstrap": [
+      -0.00980392156862745,
+      0.2
+     ],
+     "n_encounters": 48,
+     "n_trajectories": 20
+    },
+    "I11_minus_L11": {
+     "estimate": -0.010416666666666666,
+     "ci95_trajectory_bootstrap": [
+      -0.14893617021276595,
+      0.11320754716981132
+     ],
+     "n_encounters": 48,
+     "n_trajectories": 20
+    },
+    "L01_minus_I11": {
+     "estimate": 0.13541666666666666,
+     "ci95_trajectory_bootstrap": [
+      0.0660377358490566,
+      0.20192307692307693
+     ],
+     "n_encounters": 48,
+     "n_trajectories": 20
+    },
+    "L11_minus_I11": {
+     "estimate": 0.010416666666666666,
+     "ci95_trajectory_bootstrap": [
+      -0.11320754716981132,
+      0.14893617021276595
+     ],
+     "n_encounters": 48,
+     "n_trajectories": 20
+    }
+   }
+  },
+  "miss": {
+   "n_encounters": 22,
+   "per_arm": {
+    "L00": {
+     "mean": 0.5681818181818182,
+     "n": 22
+    },
+    "L10": {
+     "mean": 0.2727272727272727,
+     "n": 22
+    },
+    "L01": {
+     "mean": 0.7272727272727273,
+     "n": 22
+    },
+    "L11": {
+     "mean": 0.38636363636363635,
+     "n": 22
+    },
+    "I10": {
+     "mean": 0.38636363636363635,
+     "n": 22
+    },
+    "I11": {
+     "mean": 0.5909090909090909,
+     "n": 22
+    }
+   },
+   "contrasts": {
+    "I10_minus_L10": {
+     "estimate": 0.11363636363636363,
+     "ci95_trajectory_bootstrap": [
+      0.047619047619047616,
+      0.17857142857142858
+     ],
+     "n_encounters": 22,
+     "n_trajectories": 12
+    },
+    "L00_minus_I10": {
+     "estimate": 0.18181818181818182,
+     "ci95_trajectory_bootstrap": [
+      0.05,
+      0.32608695652173914
+     ],
+     "n_encounters": 22,
+     "n_trajectories": 12
+    },
+    "L10_minus_I10": {
+     "estimate": -0.11363636363636363,
+     "ci95_trajectory_bootstrap": [
+      -0.17857142857142858,
+      -0.047619047619047616
+     ],
+     "n_encounters": 22,
+     "n_trajectories": 12
+    },
+    "I11_minus_L11": {
+     "estimate": 0.20454545454545456,
+     "ci95_trajectory_bootstrap": [
+      0.09523809523809523,
+      0.3181818181818182
+     ],
+     "n_encounters": 22,
+     "n_trajectories": 12
+    },
+    "L01_minus_I11": {
+     "estimate": 0.13636363636363635,
+     "ci95_trajectory_bootstrap": [
+      0.0,
+      0.2608695652173913
+     ],
+     "n_encounters": 22,
+     "n_trajectories": 12
+    },
+    "L11_minus_I11": {
+     "estimate": -0.20454545454545456,
+     "ci95_trajectory_bootstrap": [
+      -0.3181818181818182,
+      -0.09523809523809523
+     ],
+     "n_encounters": 22,
+     "n_trajectories": 12
+    }
+   }
+  },
+  "hit": {
+   "n_encounters": 26,
+   "per_arm": {
+    "L00": {
+     "mean": 0.5769230769230769,
+     "n": 26
+    },
+    "L10": {
+     "mean": 0.8076923076923077,
+     "n": 26
+    },
+    "L01": {
+     "mean": 0.8076923076923077,
+     "n": 26
+    },
+    "L11": {
+     "mean": 0.8653846153846154,
+     "n": 26
+    },
+    "I10": {
+     "mean": 0.5384615384615384,
+     "n": 26
+    },
+    "I11": {
+     "mean": 0.6730769230769231,
+     "n": 26
+    }
+   },
+   "contrasts": {
+    "I10_minus_L10": {
+     "estimate": -0.2692307692307692,
+     "ci95_trajectory_bootstrap": [
+      -0.41379310344827586,
+      -0.12
+     ],
+     "n_encounters": 26,
+     "n_trajectories": 16
+    },
+    "L00_minus_I10": {
+     "estimate": 0.038461538461538464,
+     "ci95_trajectory_bootstrap": [
+      -0.06,
+      0.14285714285714285
+     ],
+     "n_encounters": 26,
+     "n_trajectories": 16
+    },
+    "L10_minus_I10": {
+     "estimate": 0.2692307692307692,
+     "ci95_trajectory_bootstrap": [
+      0.12,
+      0.41379310344827586
+     ],
+     "n_encounters": 26,
+     "n_trajectories": 16
+    },
+    "I11_minus_L11": {
+     "estimate": -0.19230769230769232,
+     "ci95_trajectory_bootstrap": [
+      -0.34375,
+      -0.022727272727272728
+     ],
+     "n_encounters": 26,
+     "n_trajectories": 16
+    },
+    "L01_minus_I11": {
+     "estimate": 0.1346153846153846,
+     "ci95_trajectory_bootstrap": [
+      0.05172413793103448,
+      0.24
+     ],
+     "n_encounters": 26,
+     "n_trajectories": 16
+    },
+    "L11_minus_I11": {
+     "estimate": 0.19230769230769232,
+     "ci95_trajectory_bootstrap": [
+      0.022727272727272728,
+      0.34375
+     ],
+     "n_encounters": 26,
+     "n_trajectories": 16
+    }
+   }
+  }
+ },
+ "reading": {
+  "misses_without_history": "both drove it",
+  "misses_with_history": "off-target passages drove the loss",
+  "hits": "relevant passages helped with the instruction held fixed",
+  "hits_with_history": "relevant passages helped with the instruction held fixed"
+ }
+}

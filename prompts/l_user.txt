@@ -1,0 +1,4 @@
+Target market: {jurisdiction}
+Today's date: {date}
+{history}Question: {message}
+{evidence}

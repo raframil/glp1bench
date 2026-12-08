@@ -1,0 +1,19 @@
+{
+  "run_id": "oracle-v1-2026-10-01",
+  "run_dir": "<repo>/runs/exploratory/oracle-v1-2026-10-01",
+  "label": "EXPLORATORY post-freeze oracle diagnostic (oracle-v1), not pre-registered: passage selection reads the evaluation reference; automated evaluation on synthetic cases",
+  "new_by_status": {
+    "fresh": 192
+  },
+  "by_status": {
+    "fresh": 192
+  },
+  "spend_stop": null,
+  "spend": {
+    "ledger_total_usd": 14.309133,
+    "limit_usd": 18.0,
+    "study_cap_usd": 30.0,
+    "max_spend_usd": 18.0,
+    "overshoot_usd": 0.0
+  }
+}

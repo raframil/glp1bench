@@ -1,0 +1,28 @@
+{
+  "run_dir": "<repo>/runs/exploratory/instruction-arms-2026-10-13",
+  "label": "EXPLORATORY post-freeze diagnostic (D11, AD-020), not pre-registered with freeze-v1: same instruction without passages, via OpenRouter; automated evaluation on synthetic cases",
+  "new_attempts_by_status": {
+    "fresh": 254
+  },
+  "attempts_by_status": {
+    "fresh": 384
+  },
+  "triples_by_final_status": {
+    "fresh": 384
+  },
+  "failed_after_retry": [],
+  "model_mismatch": 0,
+  "provider_mismatch": 0,
+  "price_above_list": 95,
+  "not_attempted": [],
+  "spend_stop": null,
+  "spend": {
+    "ledger_total_usd": 19.470661825,
+    "limit_usd": 25.0,
+    "study_cap_usd": 40.0,
+    "max_spend_usd": 25.0,
+    "overshoot_usd": 0.0
+  },
+  "exit_status": 0,
+  "run_id": "instruction-arms-2026-10-13"
+}

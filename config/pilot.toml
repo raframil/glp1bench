@@ -1,0 +1,81 @@
+# Pilot configuration. Every value here is recorded (and hashed) in each run manifest.
+# Values are development defaults; freeze them before any confirmatory run.
+
+[study]
+jurisdiction = "US"          # declared corpus jurisdiction
+language = "en"              # question/answer language of the dev fixture
+arms = ["A", "B", "C"]
+
+[paths]
+sources = "corpus/sources.toml"
+raw_dir = "corpus/raw"
+manifest = "corpus/manifest.jsonl"
+extracted_dir = "corpus/extracted"
+chunks = "corpus/chunks.jsonl"
+extraction_report = "corpus/extraction_report.json"
+index_manifest = "corpus/index_manifest.json"
+questions = "data/questions/dev.jsonl"
+references = "data/references/dev.jsonl"
+runs_dir = "runs/exploratory"
+prompts_dir = "prompts"
+exports_dir = "exports"
+
+[database]
+host = "127.0.0.1"
+port = 55440
+dbname = "glp1rag"
+user = "glp1rag"
+password_env = "GLP1RAG_DB_PASSWORD"
+table = "chunks_v2"
+
+[chunking]
+tokenizer = "BAAI/bge-base-en-v1.5"
+max_tokens = 384
+
+[embedding]
+provider = "huggingface"     # "test-hash" is for offline tests only
+model = "BAAI/bge-base-en-v1.5"
+dim = 768
+query_instruction = "Represent this sentence for searching relevant passages: "  # BGE v1.5 retrieval prefix
+
+[reranker]
+provider = "sentence-transformers"   # "test-overlap" is for offline tests only
+model = "BAAI/bge-reranker-base"
+
+[retrieval]
+dense_top_k = 30
+lexical_top_k = 30
+rrf_k = 60
+rerank_top_n = 20
+final_k = 6
+context_token_budget = 3000
+audience_matched_slots = 4   # arm C: ceil(2 * final_k / 3)
+
+[budget]
+# Whole-study API cap (AD-010): every paid command stops when runs/spend_ledger.jsonl reaches it.
+study_cap_usd = 30.0
+
+[generator]
+# One profile per run: choose with `active`, or per run with `glp1rag run --generator <name>`.
+# The resolved profile is hashed into every run manifest; a run never mixes profiles.
+# Neither SDK exposes sampling parameters for these reasoning models, so generation is not
+# deterministic and variability must be measured with repeats. Refusal fallbacks to other models
+# are deliberately not enabled.
+active = "openai-luna"
+
+[generator.profiles.openai-luna]
+# GPT-6 Luna (OpenAI, released 2026-09-22), Responses API, store=false.
+# effort: none | low | medium | high | xhigh | max. Reasoning tokens bill as output and count
+# toward max_tokens (sent as max_output_tokens); OpenAI advises reserving >= 25,000 tokens.
+# Alternative: model = "gpt-5.6-luna".
+provider = "openai"
+model = "gpt-6-luna"
+max_tokens = 32000
+effort = "medium"   # the model's default (AD-010); the static pilot used "max"
+
+[generator.profiles.claude-opus]
+# Claude Opus 5.5 (Anthropic Messages API); thinking is always on, effort low..max.
+provider = "anthropic"
+model = "claude-opus-5-5"
+max_tokens = 16000
+effort = "medium"

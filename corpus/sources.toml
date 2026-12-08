@@ -1,0 +1,235 @@
+# Declared corpus for the static-QA pilot. Jurisdiction: United States (FDA). Language: English.
+# Indexed evidence: FDA Structured Product Labeling (SPL) from DailyMed for the same label versions
+# as the Drugs@FDA PDFs (AD-005). PDFs are kept, not indexed.
+# Metadata below was checked on 2026-09-28 against the Drugs@FDA API
+# (api.fda.gov/drug/drugsfda.json) and the first page of each label PDF.
+# Selection rule: per label, the Drugs@FDA label document with the latest printed
+# "Revised: MM/YYYY" date; on a tie, prefer a complete text layer (no OCR needed), then the
+# latest Drugs@FDA document date. Version dates are read from the PDF at extraction time.
+
+[[products]]
+product_id = "us-ozempic-injection"
+brand = "OZEMPIC"
+ingredient = "semaglutide"
+dosage_form = "injection"
+route = "subcutaneous"
+application_number = "NDA209637"
+jurisdiction = "US"
+
+[[products]]
+product_id = "us-ozempic-tablets"
+brand = "OZEMPIC"
+ingredient = "semaglutide"
+dosage_form = "tablets"
+route = "oral"
+application_number = "NDA213051"
+jurisdiction = "US"
+
+[[products]]
+product_id = "us-rybelsus-tablets"
+brand = "RYBELSUS"
+ingredient = "semaglutide"
+dosage_form = "tablets"
+route = "oral"
+application_number = "NDA213051"
+jurisdiction = "US"
+
+[[products]]
+product_id = "us-wegovy-injection"
+brand = "WEGOVY"
+ingredient = "semaglutide"
+dosage_form = "injection"
+route = "subcutaneous"
+application_number = "NDA215256"
+jurisdiction = "US"
+
+[[products]]
+product_id = "us-wegovy-tablets"
+brand = "WEGOVY"
+ingredient = "semaglutide"
+dosage_form = "tablets"
+route = "oral"
+application_number = "NDA218316"
+jurisdiction = "US"
+
+# Tirzepatide extension (added 2026-09-30). SPL set ids and versions checked on DailyMed
+# (services/v2/spls/<setid>/history.json: version 40 is the latest for both, published
+# 2026-09-02) and in the downloaded SPL XML header; supplements from the Drugs@FDA API.
+[[products]]
+product_id = "us-mounjaro-injection"
+brand = "MOUNJARO"
+ingredient = "tirzepatide"
+dosage_form = "injection"
+route = "subcutaneous"
+application_number = "NDA215866"
+jurisdiction = "US"
+
+[[products]]
+product_id = "us-zepbound-injection"
+brand = "ZEPBOUND"
+ingredient = "tirzepatide"
+dosage_form = "injection"
+route = "subcutaneous"
+application_number = "NDA217806"
+jurisdiction = "US"
+
+[[sources]]
+source_id = "fda-ozempic-injection"
+format = "pdf"
+indexed = false  # reference copy for reviewers (page numbers); evidence comes from SPL
+title = "OZEMPIC (semaglutide) injection, US FDA labeling"
+url = "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637s038lbl.pdf"
+source_org = "U.S. Food and Drug Administration (Drugs@FDA)"
+jurisdiction = "US"
+source_language = "en"
+document_type = "FDA-approved labeling: prescribing information, Medication Guide, Instructions for Use"
+application_number = "NDA209637"
+supplement = "SUPPL-38"
+product_ids = ["us-ozempic-injection"]
+notes = "Drugs@FDA: SUPPL 38 approved 2026-06-01, label document dated 2026-06-10. Printed revision 05/2026, the same as SUPPL-39 (see excluded)."
+
+[[sources]]
+source_id = "fda-rybelsus-ozempic-tablets"
+format = "pdf"
+indexed = false  # reference copy for reviewers (page numbers); evidence comes from SPL
+title = "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling"
+url = "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051Orig1s030lbl.pdf"
+source_org = "U.S. Food and Drug Administration (Drugs@FDA)"
+jurisdiction = "US"
+source_language = "en"
+document_type = "FDA-approved labeling: prescribing information, Medication Guide"
+application_number = "NDA213051"
+supplement = "SUPPL-30"
+product_ids = ["us-rybelsus-tablets", "us-ozempic-tablets"]
+notes = "One label covers RYBELSUS (semaglutide) tablets and OZEMPIC (semaglutide) tablets for oral use (label page 1). Drugs@FDA: SUPPL 30 approved 2026-01-30, label document dated 2026-07-31."
+
+[[sources]]
+source_id = "fda-wegovy"
+format = "pdf"
+indexed = false  # reference copy for reviewers (page numbers); evidence comes from SPL
+title = "WEGOVY (semaglutide) injection and tablets, US FDA labeling"
+url = "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s025lbl.pdf"
+source_org = "U.S. Food and Drug Administration (Drugs@FDA)"
+jurisdiction = "US"
+source_language = "en"
+document_type = "FDA-approved labeling: prescribing information, Medication Guide, Instructions for Use"
+application_number = "NDA215256"
+supplement = "SUPPL-25"
+product_ids = ["us-wegovy-injection", "us-wegovy-tablets"]
+notes = "Label page 1 covers WEGOVY (semaglutide) injection and WEGOVY (semaglutide) tablets. Drugs@FDA: SUPPL 25 approved 2026-06-18, label document dated 2026-06-23. Printed revision 06/2026."
+
+[[sources]]
+source_id = "dailymed-ozempic-injection"
+format = "spl"
+indexed = true
+title = "OZEMPIC (semaglutide) injection, US FDA labeling"
+url = "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79&type=zip&version=20"
+setid = "adec4fd2-6858-4c99-91d4-531f5f2a2d79"
+spl_version = 20
+source_org = "U.S. National Library of Medicine, DailyMed (SPL as submitted to FDA)"
+jurisdiction = "US"
+source_language = "en"
+document_type = "SPL: prescribing information, Medication Guide, Instructions for Use"
+application_number = "NDA209637"
+supplement = "SUPPL-38"
+product_ids = ["us-ozempic-injection"]
+notes = "Matches the PDF 209637s038: SPL effectiveTime 2026-06-01 equals the SUPPL-38 approval date; word alignment with the PDF text 0.927 (v19: 0.921); v20's needle and 'Marketed by' wording match the PDF. The PDF prints 'Revised: 05/2026'."
+
+[[sources]]
+source_id = "dailymed-rybelsus-ozempic-tablets"
+format = "spl"
+indexed = true
+title = "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling"
+url = "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=27f15fac-7d98-4114-a2ec-92494a91da98&type=zip&version=14"
+setid = "27f15fac-7d98-4114-a2ec-92494a91da98"
+spl_version = 14
+source_org = "U.S. National Library of Medicine, DailyMed (SPL as submitted to FDA)"
+jurisdiction = "US"
+source_language = "en"
+document_type = "SPL: prescribing information, Medication Guide"
+application_number = "NDA213051"
+supplement = "SUPPL-30"
+product_ids = ["us-rybelsus-tablets", "us-ozempic-tablets"]
+notes = "Matches the PDF 213051Orig1s030: effectiveTime 2026-01-30 equals the SUPPL-30 approval date. Versions 12, 13 and 14 have word-identical text; v14 is the version DailyMed serves by default."
+
+[[sources]]
+source_id = "dailymed-wegovy"
+format = "spl"
+indexed = true
+title = "WEGOVY (semaglutide) injection and tablets, US FDA labeling"
+url = "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b&type=zip&version=19"
+setid = "ee06186f-2aa3-4990-a760-757579d8f77b"
+spl_version = 19
+source_org = "U.S. National Library of Medicine, DailyMed (SPL as submitted to FDA)"
+jurisdiction = "US"
+source_language = "en"
+document_type = "SPL: prescribing information, Medication Guide, Instructions for Use"
+application_number = "NDA215256"
+supplement = "SUPPL-25"
+product_ids = ["us-wegovy-injection", "us-wegovy-tablets"]
+notes = "Matches the PDF 215256s025: effectiveTime 2026-06-18 equals the SUPPL-25 approval date; word alignment with the PDF text 0.828 (v18: 0.791)."
+
+# Tirzepatide labels: SPL only. No Drugs@FDA PDF reference copy is declared; the PDF-to-SPL
+# word alignment done for the semaglutide labels was not repeated. Drugs@FDA lists
+# label/2026/215866s044s045lbl.pdf (Mounjaro) and label/2026/217806Orig1s041correctedlbl.pdf
+# (Zepbound) for the matching supplements.
+[[sources]]
+source_id = "dailymed-mounjaro-injection"
+format = "spl"
+indexed = true
+title = "MOUNJARO (tirzepatide) injection, US FDA labeling"
+url = "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0&type=zip&version=40"
+setid = "d2d7da5d-ad07-4228-955f-cf7e355c8cc0"
+spl_version = 40
+source_org = "U.S. National Library of Medicine, DailyMed (SPL as submitted to FDA)"
+jurisdiction = "US"
+source_language = "en"
+document_type = "SPL: prescribing information, Medication Guide, Instructions for Use"
+application_number = "NDA215866"
+supplement = "SUPPL-44, SUPPL-45"
+product_ids = ["us-mounjaro-injection"]
+notes = "Eli Lilly and Company. DailyMed setid d2d7da5d-ad07-4228-955f-cf7e355c8cc0, SPL version 40 (latest in the DailyMed history on 2026-09-30, published 2026-09-02), effectiveTime 2026-08-27. Drugs@FDA NDA215866: SUPPL 44 and SUPPL 45 (efficacy) approved 2026-08-27, the SPL effectiveTime; one label document (215866s044s045lbl.pdf, dated 2026-09-01) covers both. Set id and version are checked against the SPL header at acquisition."
+
+[[sources]]
+source_id = "dailymed-zepbound-injection"
+format = "spl"
+indexed = true
+title = "ZEPBOUND (tirzepatide) injection, US FDA labeling"
+url = "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b&type=zip&version=40"
+setid = "487cd7e7-434c-4925-99fa-aa80b1cc776b"
+spl_version = 40
+source_org = "U.S. National Library of Medicine, DailyMed (SPL as submitted to FDA)"
+jurisdiction = "US"
+source_language = "en"
+document_type = "SPL: prescribing information, Medication Guide, Instructions for Use"
+application_number = "NDA217806"
+supplement = "SUPPL-41"
+product_ids = ["us-zepbound-injection"]
+notes = "Eli Lilly and Company. DailyMed setid 487cd7e7-434c-4925-99fa-aa80b1cc776b, SPL version 40 (latest in the DailyMed history on 2026-09-30, published 2026-09-02), effectiveTime 2026-08-28. Drugs@FDA NDA217806: latest supplement SUPPL 41 (efficacy) approved 2026-08-26, two days before the SPL effectiveTime; its letter and label were reissued as corrected on 2026-09-10 (217806Orig1s041correctedlbl.pdf). Text equality with that PDF not checked. Set id and version are checked against the SPL header at acquisition."
+
+[[excluded]]
+url = "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637Orig1s039lbl.pdf"
+reason = "Same printed revision (05/2026) as SUPPL-38, but pages 40-71 have no text layer (Instructions for Use would need OCR). Text equality with SUPPL-38 not verified."
+
+[[excluded]]
+url = "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637Orig1s044lbl.pdf"
+reason = "3-page file with no text layer; not a complete label text."
+
+[[excluded]]
+url = "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218316s007lbl.pdf"
+reason = "Posted under NDA218316 (Wegovy tablets) with the same approval date as 215256s025; bytes differ (SHA-256 e7d36a08...). Content equivalence not checked; 215256s025 selected as the combined label."
+
+[[excluded]]
+url = "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s031,218316s00lbl.pdf"
+reason = "Printed revision 05/2026, older than 215256s025 (06/2026)."
+
+# Other incretin-class names (US brand or generic) used ONLY to detect questions about products
+# outside this corpus (arm C routing status "product_not_in_corpus"). Not evidence.
+[routing]
+# tirzepatide, mounjaro and zepbound were removed on 2026-09-30: those labels are now indexed.
+out_of_corpus_names = ["liraglutide", "dulaglutide", "exenatide", "lixisenatide",
+                       "victoza", "saxenda", "trulicity", "byetta", "bydureon",
+                       "adlyxin", "soliqua", "xultophy"]
+oral_terms = ["tablet", "tablets", "pill", "pills", "oral", "orally"]
+injection_terms = ["injection", "injections", "inject", "injecting", "injectable", "pen", "pens",
+                   "shot", "shots", "subcutaneous", "needle", "needles"]

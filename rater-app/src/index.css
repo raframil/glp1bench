@@ -1,0 +1,140 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/atkinson-hyperlegible-next/wght.css";
+
+@theme inline {
+    --font-heading: var(--font-sans);
+    --font-read: var(--font-sans);
+    --color-desk: var(--desk);
+    --color-sheet: var(--sheet);
+    --color-ink: var(--ink);
+    --color-rule: var(--rule);
+    --color-bula: var(--bula);
+    --color-bula-soft: var(--bula-soft);
+    --color-v-present: var(--v-present);
+    --color-v-partial: var(--v-partial);
+    --color-v-absent: var(--v-absent);
+    --color-v-contradicted: var(--v-contradicted);
+    --font-sans: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* A drug leaflet (bula): thin near-white paper printed in blue ink, on a cool blue-grey desk.
+   Colour is reserved for meaning: the four verdicts. */
+:root {
+    --desk: #dfe6eb;
+    --sheet: #fbfcfd;
+    --ink: #1b2a3a;
+    --rule: #c5d0d9;
+    --bula: #1f4f8f;
+    --bula-soft: #e3ebf5;
+    --v-present: #2e7a58;
+    --v-partial: #a86f12;
+    --v-absent: #677585;
+    --v-contradicted: #b23a30;
+
+    --background: var(--desk);
+    --foreground: var(--ink);
+    --card: var(--sheet);
+    --card-foreground: var(--ink);
+    --popover: var(--sheet);
+    --popover-foreground: var(--ink);
+    --primary: var(--bula);
+    --primary-foreground: #ffffff;
+    --secondary: var(--bula-soft);
+    --secondary-foreground: var(--bula);
+    --muted: #eef2f5;
+    --muted-foreground: #556677;
+    --accent: var(--bula-soft);
+    --accent-foreground: var(--ink);
+    --destructive: var(--v-contradicted);
+    --border: var(--rule);
+    --input: #b4c1cc;
+    --ring: var(--bula);
+    --chart-1: var(--bula);
+    --chart-2: var(--v-present);
+    --chart-3: var(--v-partial);
+    --chart-4: var(--v-absent);
+    --chart-5: var(--v-contradicted);
+    --radius: 0.5rem;
+    --sidebar: var(--sheet);
+    --sidebar-foreground: var(--ink);
+    --sidebar-primary: var(--bula);
+    --sidebar-primary-foreground: #ffffff;
+    --sidebar-accent: var(--bula-soft);
+    --sidebar-accent-foreground: var(--ink);
+    --sidebar-border: var(--rule);
+    --sidebar-ring: var(--bula);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+  button:not(:disabled), [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--bula);
+    outline-offset: 2px;
+  }
+}
+
+/* Long reading text: one legible family (distinct 1/l/I and 0/O, which matters for doses),
+   17px at 1.6, capped near 66 characters per line. */
+.read {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  max-width: 66ch;
+  overflow-wrap: break-word;
+}
+.read strong { font-weight: 700; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0s !important; animation-duration: 0s !important; }
+}

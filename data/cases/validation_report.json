@@ -1,0 +1,118 @@
+{
+ "errors": [],
+ "counts": {
+  "trajectories": {
+   "dev": {
+    "total": 3
+   },
+   "test": {
+    "total": 24
+   }
+  },
+  "encounters": {
+   "dev": {
+    "total": 9
+   },
+   "test": {
+    "total": 72
+   }
+  },
+  "encounter_types": {
+   "dev": {
+    "control": 4,
+    "history_needed": 3,
+    "superseded": 2
+   },
+   "test": {
+    "control": 12,
+    "distractor": 3,
+    "history_needed": 48,
+    "superseded": 9
+   }
+  },
+  "families": {
+   "dev": {
+    "C01": 1,
+    "F02": 1,
+    "F11": 1
+   },
+   "test": {
+    "C02": 1,
+    "F01": 2,
+    "F03": 2,
+    "F04": 2,
+    "F05": 2,
+    "F06": 2,
+    "F07": 2,
+    "F08": 2,
+    "F09": 2,
+    "F10": 2,
+    "F12": 1,
+    "F13": 4
+   }
+  },
+  "products": {
+   "dev": {
+    "us-ozempic-injection": 1,
+    "us-rybelsus-tablets": 1,
+    "us-wegovy-injection": 1
+   },
+   "test": {
+    "us-mounjaro-injection": 2,
+    "us-ozempic-injection": 8,
+    "us-ozempic-tablets": 1,
+    "us-rybelsus-tablets": 4,
+    "us-wegovy-injection": 6,
+    "us-wegovy-tablets": 1,
+    "us-zepbound-injection": 2
+   }
+  },
+  "labels": {
+   "dev": {
+    "us-nda209637-cc9ecba8cce6": 1,
+    "us-nda213051-fb90194667fc": 1,
+    "us-nda215256-2f2c51a1fdf5": 1
+   },
+   "test": {
+    "us-nda209637-cc9ecba8cce6": 8,
+    "us-nda213051-fb90194667fc": 5,
+    "us-nda215256-2f2c51a1fdf5": 7,
+    "us-nda215866-c3aaba26e6f6": 2,
+    "us-nda217806-7c40611952c4": 2
+   }
+  },
+  "strata": {
+   "dev": {
+    "label_grounded": 9
+   },
+   "test": {
+    "label_grounded": 58,
+    "label_silent": 14
+   }
+  },
+  "decision_deferred": {
+   "dev": {
+    "false": 9
+   },
+   "test": {
+    "false": 69,
+    "true": 3
+   }
+  },
+  "tan_wording": {
+   "test": {
+    "adapted": 5,
+    "verbatim": 29
+   }
+  },
+  "message_origin": {
+   "dev": {
+    "author_written_synthetic": 9
+   },
+   "test": {
+    "adapted_public_source": 34,
+    "author_written_synthetic": 38
+   }
+  }
+ }
+}

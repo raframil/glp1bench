@@ -1,0 +1,100 @@
+{
+ "label": "EXPLORATORY post-freeze diagnostic D8 (pre-specified 2026-10-13); retrieval only, synthetic cases, nothing generated or judged",
+ "frozen_run": "final-2026-09-30",
+ "corpus_hash": "2db240217f3e2e035a62884baa5dbc09984fe3ee04e316bf6bed68785a04139e",
+ "settings": {
+  "retrieval": {
+   "dense_top_k": 30,
+   "lexical_top_k": 30,
+   "rrf_k": 60,
+   "rerank_top_n": 20,
+   "final_k": 6,
+   "context_token_budget": 3000,
+   "audience_matched_slots": 4
+  },
+  "embedding": {
+   "provider": "huggingface",
+   "model": "BAAI/bge-base-en-v1.5",
+   "dim": 768,
+   "query_instruction": "Represent this sentence for searching relevant passages: "
+  },
+  "reranker": {
+   "provider": "sentence-transformers",
+   "model": "BAAI/bge-reranker-base"
+  },
+  "chunking": {
+   "tokenizer": "BAAI/bge-base-en-v1.5",
+   "max_tokens": 384
+  }
+ },
+ "n_encounters": 48,
+ "hit_rule": "hit = any reference evidence chunk among the top 6 selected passages",
+ "frozen": {
+  "n": 48,
+  "hits": 26,
+  "evidence_recall_at_6": 0.2847222222222223
+ },
+ "miss_anatomy": {
+  "rank_classes": {
+   "top_6": "a reference evidence chunk is selected",
+   "ranks_7_20": "none selected; one among the 20 reranked",
+   "not_in_20_reranked": "none among the 20 reranked"
+  },
+  "hits_vs_misses": {
+   "hit": {
+    "n": 26,
+    "rank_class": {
+     "top_6": 26,
+     "ranks_7_20": 0,
+     "not_in_20_reranked": 0
+    },
+    "mean_own_label_share": 0.8461538461538461,
+    "n_any_own_label_passage": 26,
+    "n_other_label_same_section": 10
+   },
+   "miss": {
+    "n": 22,
+    "rank_class": {
+     "top_6": 0,
+     "ranks_7_20": 9,
+     "not_in_20_reranked": 13
+    },
+    "mean_own_label_share": 0.6742424242424243,
+    "n_any_own_label_passage": 20,
+    "n_other_label_same_section": 5
+   }
+  }
+ },
+ "reproduction": {
+  "n": 48,
+  "matched": 48,
+  "match_rate": 1.0,
+  "rule": "identical ordered chunk ids of the selected passages (top 6)",
+  "mismatched": []
+ },
+ "variants": {
+  "product_filter": {
+   "n": 48,
+   "hits": 29,
+   "evidence_recall_at_6": 0.3125000000000001
+  },
+  "product_query": {
+   "n": 48,
+   "hits": 21,
+   "evidence_recall_at_6": 0.22812500000000002
+  }
+ },
+ "variant_definitions": {
+  "product_filter": "products resolved by the frozen alias table from the L11 history block plus the message, as a product-only filter; query = message",
+  "product_query": "no filter; query = message + '; '-joined label-style names ('BRAND (ingredient) dosage_form') of the same resolved products",
+  "fallback": "no product resolved: frozen arm-B retrieval (no filter, message as query)"
+ },
+ "d12_gate": {
+  "chosen_variant": "product_filter",
+  "chosen_hits": 29,
+  "min_hits": 34,
+  "gate_passed": false,
+  "tie_on_hits": false,
+  "chosen_passages": "traces-product_filter.jsonl"
+ }
+}

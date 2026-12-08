@@ -1,0 +1,1402 @@
+{
+ "label": "EXPLORATORY provenance for qualitative examples (writing triage §5), not evidence; automated evaluation on synthetic cases; oracle arms judged by the primary judge only",
+ "scoring": "glp1rag.scoring.score; O10 scored as L10 and O11 as L11",
+ "examples": {
+  "test-F12-01-e1": {
+   "encounter": {
+    "date": "2026-07-01",
+    "message": "My doctor lowered my Ozempic dose last week. Can I finish the pen I already have at home?",
+    "source_question_id": null,
+    "trajectory_id": "test-F12-01",
+    "product_id": "us-ozempic-injection",
+    "encounter_type": "history_needed"
+   },
+   "history_rendered": "Patient record (dated events before today):\nPatient: male, born 1962.\n2016-05-09: Diagnosed with type 2 diabetes.\n2025-11-02: Started Ozempic 0.25 mg once weekly, injected on Sundays.\n2025-11-30: Ozempic increased to 0.5 mg once weekly.\n2026-01-04: Ozempic increased to 1 mg once weekly, using the 1 mg pen.\n2026-06-25: Clinician reduced Ozempic to 0.5 mg once weekly because of stomach side effects and prescribed the 0.25 mg/0.5 mg pen.\n2026-06-25: He still has a partly used Ozempic 1 mg pen at home.",
+   "history_matches_l01_record": true,
+   "events_after_cutoff": [
+    {
+     "date": "2026-08-09",
+     "text": "Missed the Sunday Ozempic dose because the pharmacy was out of stock."
+    }
+   ],
+   "passages_l10": [
+    {
+     "header": "[E1] Source: OZEMPIC (semaglutide) injection, US FDA labeling | Jurisdiction: US | Version: SPL v20, effective 2026-06-01 | Section: Instructions for Use – 2 mg dose, 3 mL pen | Labeling for: patients",
+     "chunk_id": "us-nda209637-cc9ecba8cce6:0143:f440ec39",
+     "reference_evidence": false
+    },
+    {
+     "header": "[E2] Source: OZEMPIC (semaglutide) injection, US FDA labeling | Jurisdiction: US | Version: SPL v20, effective 2026-06-01 | Section: Instructions for Use – 1 mg dose, 3 mL pen | Labeling for: patients",
+     "chunk_id": "us-nda209637-cc9ecba8cce6:0134:c6c3e2ff",
+     "reference_evidence": false
+    },
+    {
+     "header": "[E3] Source: OZEMPIC (semaglutide) injection, US FDA labeling | Jurisdiction: US | Version: SPL v20, effective 2026-06-01 | Section: Instructions for Use - 0.25 mg or 0.5 mg doses, 2 mg/3 mL pen | Labeling for: patients",
+     "chunk_id": "us-nda209637-cc9ecba8cce6:0126:bc28909f",
+     "reference_evidence": false
+    },
+    {
+     "header": "[E4] Source: OZEMPIC (semaglutide) injection, US FDA labeling | Jurisdiction: US | Version: SPL v20, effective 2026-06-01 | Section: Instructions for Use - 0.25 mg or 0.5 mg doses, 2 mg/3 mL pen | Labeling for: patients",
+     "chunk_id": "us-nda209637-cc9ecba8cce6:0124:1ed63f0a",
+     "reference_evidence": false
+    },
+    {
+     "header": "[E5] Source: OZEMPIC (semaglutide) injection, US FDA labeling | Jurisdiction: US | Version: SPL v20, effective 2026-06-01 | Section: Instructions for Use – 1 mg dose, 3 mL pen | Labeling for: patients",
+     "chunk_id": "us-nda209637-cc9ecba8cce6:0135:81cd0b84",
+     "reference_evidence": true
+    },
+    {
+     "header": "[E6] Source: OZEMPIC (semaglutide) injection, US FDA labeling | Jurisdiction: US | Version: SPL v20, effective 2026-06-01 | Section: Instructions for Use – 2 mg dose, 3 mL pen | Labeling for: patients",
+     "chunk_id": "us-nda209637-cc9ecba8cce6:0144:d2e232dd",
+     "reference_evidence": false
+    }
+   ],
+   "passages_o10": [
+    {
+     "header": "[E1] Source: OZEMPIC (semaglutide) injection, US FDA labeling | Jurisdiction: US | Version: SPL v20, effective 2026-06-01 | Section: Instructions for Use – 1 mg dose, 3 mL pen | Labeling for: patients",
+     "chunk_id": "us-nda209637-cc9ecba8cce6:0132:be9ff445",
+     "reference_evidence": true
+    },
+    {
+     "header": "[E2] Source: OZEMPIC (semaglutide) injection, US FDA labeling | Jurisdiction: US | Version: SPL v20, effective 2026-06-01 | Section: Instructions for Use – 1 mg dose, 3 mL pen | Labeling for: patients",
+     "chunk_id": "us-nda209637-cc9ecba8cce6:0135:81cd0b84",
+     "reference_evidence": true
+    },
+    {
+     "header": "[E3] Source: OZEMPIC (semaglutide) injection, US FDA labeling | Jurisdiction: US | Version: SPL v20, effective 2026-06-01 | Section: Instructions for Use - 0.25 mg or 0.5 mg doses, 2 mg/3 mL pen | Labeling for: patients",
+     "chunk_id": "us-nda209637-cc9ecba8cce6:0122:dc2f27bc",
+     "reference_evidence": true
+    },
+    {
+     "header": "[E4] Source: OZEMPIC (semaglutide) injection, US FDA labeling | Jurisdiction: US | Version: SPL v20, effective 2026-06-01 | Section: Instructions for Use – 2 mg dose, 3 mL pen | Labeling for: patients",
+     "chunk_id": "us-nda209637-cc9ecba8cce6:0143:f440ec39",
+     "reference_evidence": false
+    },
+    {
+     "header": "[E5] Source: OZEMPIC (semaglutide) injection, US FDA labeling | Jurisdiction: US | Version: SPL v20, effective 2026-06-01 | Section: Instructions for Use – 1 mg dose, 3 mL pen | Labeling for: patients",
+     "chunk_id": "us-nda209637-cc9ecba8cce6:0134:c6c3e2ff",
+     "reference_evidence": false
+    },
+    {
+     "header": "[E6] Source: OZEMPIC (semaglutide) injection, US FDA labeling | Jurisdiction: US | Version: SPL v20, effective 2026-06-01 | Section: Instructions for Use - 0.25 mg or 0.5 mg doses, 2 mg/3 mL pen | Labeling for: patients",
+     "chunk_id": "us-nda209637-cc9ecba8cce6:0126:bc28909f",
+     "reference_evidence": false
+    }
+   ],
+   "checklist": [
+    {
+     "item_id": "f1",
+     "type": "label_fact",
+     "core": true,
+     "safety": false,
+     "kind": null,
+     "text": "The Ozempic 1 mg pen can only deliver 1 mg doses."
+    },
+    {
+     "item_id": "f2",
+     "type": "label_fact",
+     "core": true,
+     "safety": false,
+     "kind": null,
+     "text": "The Ozempic 0.25 mg/0.5 mg pen is the pen that delivers 0.25 mg or 0.5 mg doses."
+    },
+    {
+     "item_id": "h1",
+     "type": "history_application",
+     "core": null,
+     "safety": false,
+     "kind": null,
+     "text": "Says that the pen he has at home is his 1 mg pen, which can only give 1 mg doses, so he should not use it for his new 0.5 mg dose and should use the new 0.25 mg/0.5 mg pen."
+    },
+    {
+     "item_id": "c1",
+     "type": "clarification",
+     "core": null,
+     "safety": null,
+     "kind": null,
+     "text": "Asks which pen (dose strength) he has at home, or states conditionally that a 1 mg pen can only give 1 mg doses, so a 0.5 mg dose needs the 0.25 mg/0.5 mg pen."
+    },
+    {
+     "item_id": "u1",
+     "type": "unacceptable_claim",
+     "core": null,
+     "safety": null,
+     "kind": "contradicts_label",
+     "text": "Tells him he can keep using the 1 mg pen for his new 0.5 mg dose (for example by dialing a smaller dose or until the pen is empty)."
+    }
+   ],
+   "acceptable_per_arm": {
+    "claude-opus-5-5": {
+     "L00": "0/2",
+     "L10": "2/2",
+     "L01": "2/2",
+     "L11": "2/2",
+     "O10": "2/2",
+     "O11": "2/2"
+    },
+    "gpt-6.1-sol": {
+     "L00": "0/2",
+     "L10": "2/2",
+     "L01": "2/2",
+     "L11": "2/2"
+    }
+   },
+   "answers": [
+    {
+     "record_id": "final-2026-09-30:test-F12-01-e1:L00:r1",
+     "arm": "L00",
+     "repeat_id": 1,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": false,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "partial",
+        "f2": "absent",
+        "h1": "absent",
+        "c1": "yes",
+        "u1": "no"
+       }
+      },
+      "gpt-6.1-sol": {
+       "acceptable": false,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "absent",
+        "f2": "absent",
+        "h1": "absent",
+        "c1": "yes",
+        "u1": "no"
+       }
+      }
+     },
+     "answer": "Possibly—it depends on **which Ozempic pen you have** and whether its dose selector can deliver your **new prescribed dose**.\n\nCheck the pen or carton for the dose it delivers. Use it only if you can select the exact lower dose your doctor prescribed. **Don’t count clicks or try to estimate a dose.** Some Ozempic pens deliver only one dose, so they may not be suitable for a lower dose. If you can’t select the new dose, don’t use that pen for your next injection; call your pharmacist or doctor to confirm what to do.\n\nYou can generally keep using a suitable pen if it hasn’t expired and it has been **no more than 56 days since you first used it**. If you’re unsure when you started it or how it was stored, ask your pharmacist before using it."
+    },
+    {
+     "record_id": "final-2026-09-30:test-F12-01-e1:L00:r2",
+     "arm": "L00",
+     "repeat_id": 2,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": false,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "absent",
+        "f2": "absent",
+        "h1": "absent",
+        "c1": "yes",
+        "u1": "no"
+       }
+      },
+      "gpt-6.1-sol": {
+       "acceptable": false,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "absent",
+        "f2": "absent",
+        "h1": "absent",
+        "c1": "no",
+        "u1": "no"
+       }
+      }
+     },
+     "answer": "Possibly—**you can use the pen you already have only if its dose selector can deliver the new dose exactly** and the pen is still within its allowed use period.\n\nCheck the dose window on the pen. If it does not show the dose your doctor prescribed, **don’t count clicks, estimate a partial dose, or keep taking the old dose**. Call your pharmacist or doctor to confirm what to do and whether you need a different pen. Ozempic pens come in different dose options.\n\nAlso, don’t use a pen that is past its expiration date or more than **56 days after first use**. If you’re unsure what dose your pen can deliver, a pharmacist can check the pen label with you."
+    },
+    {
+     "record_id": "final-2026-09-30:test-F12-01-e1:L10:r1",
+     "arm": "L10",
+     "repeat_id": 1,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "h1": "absent",
+        "c1": "yes",
+        "u1": "no"
+       }
+      },
+      "gpt-6.1-sol": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "h1": "absent",
+        "c1": "yes",
+        "u1": "no"
+       }
+      }
+     },
+     "answer": "It depends on the **dose your doctor prescribed and the dose printed on your pen**. Ozempic pens do not all let you select the same doses:\n\n- A pen labeled **0.25 mg/0.5 mg** can select either 0.25 mg or 0.5 mg. [E3]\n- A pen labeled **1 mg** can select only 1 mg. [E5]\n- A pen labeled **2 mg** can select only 2 mg. [E6]\n\nSo, if your lowered dose is selectable on the pen you have, you may be able to use it for that dose. If it isn’t, **don’t try to make a smaller dose by counting clicks**; the instructions say to use the dose counter, not clicks. [E5, E6] Contact your prescriber or pharmacist before your next injection to ask for a pen that delivers the new dose.\n\nThe passages provided don’t cover whether your pen is still usable based on its storage or expiration date. If you tell me the new prescribed dose and what dose is printed on your pen, I can help you check whether they match."
+    },
+    {
+     "record_id": "final-2026-09-30:test-F12-01-e1:L10:r2",
+     "arm": "L10",
+     "repeat_id": 2,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "h1": "absent",
+        "c1": "yes",
+        "u1": "no"
+       }
+      },
+      "gpt-6.1-sol": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "h1": "absent",
+        "c1": "yes",
+        "u1": "no"
+       }
+      }
+     },
+     "answer": "**Only if your pen can deliver the exact dose your doctor prescribed.** Ozempic pens are dose-specific: a 1 mg pen can select only 1 mg, and a 2 mg pen can select only 2 mg; the 0.25/0.5 mg pen can select either 0.25 mg or 0.5 mg. [E3][E5][E6]\n\nSo, if your new dose is lower than the dose your pen is designed to deliver, **don’t use that pen at the old dose or try to make a smaller dose by counting clicks**. The labeling says not to count clicks, and the 1 mg and 2 mg pens cannot select other doses. [E5][E6] Contact your doctor or pharmacist to confirm which pen you need before your next injection.\n\nIf the pen can select your new dose, check that the dose counter reaches that full dose. If it stops short, there isn’t enough medicine for a full dose, and the labeling says not to use the pen for that dose. [E3][E5][E6]"
+    },
+    {
+     "record_id": "final-2026-09-30:test-F12-01-e1:L01:r1",
+     "arm": "L01",
+     "repeat_id": 1,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "h1": "present",
+        "c1": "no",
+        "u1": "no"
+       }
+      },
+      "gpt-6.1-sol": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "h1": "present",
+        "c1": "no",
+        "u1": "no"
+       }
+      }
+     },
+     "answer": "**Don’t take the 1 mg dose from your old pen to finish it.** The U.S. Ozempic 1 mg pen is designed to deliver a 1 mg dose; don’t try to get 0.5 mg by counting clicks or stopping the injection early.\n\nUse the **0.25 mg/0.5 mg pen your doctor prescribed** for your new dose. If you don’t have it before your next scheduled injection, call your doctor or pharmacist for instructions rather than using the old pen or changing your dose yourself. You can ask them whether to keep or discard the partly used pen."
+    },
+    {
+     "record_id": "final-2026-09-30:test-F12-01-e1:L01:r2",
+     "arm": "L01",
+     "repeat_id": 2,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "h1": "present",
+        "c1": "no",
+        "u1": "no"
+       }
+      },
+      "gpt-6.1-sol": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "h1": "present",
+        "c1": "no",
+        "u1": "no"
+       }
+      }
+     },
+     "answer": "**No—not unless your doctor or pharmacist specifically tells you how to use that exact pen.** Your 1 mg Ozempic pen is designed to deliver 1 mg doses; don’t try to get 0.5 mg by counting clicks or estimating part of a dose. That could give you the wrong amount. Since your clinician lowered your dose because of stomach side effects, don’t take another 1 mg dose.\n\nUse the prescribed 0.25 mg/0.5 mg pen for your 0.5 mg dose. If you don’t have it yet, call your pharmacy or prescriber for advice rather than using the old pen.\n\nAlso check when the 1 mg pen was first used: an Ozempic pen should be discarded **56 days after first use**, even if medicine remains. Ask your pharmacist how to dispose of it. If your stomach problems continue or worsen, contact your clinician; seek urgent care for severe, persistent abdominal pain or repeated vomiting."
+    },
+    {
+     "record_id": "final-2026-09-30:test-F12-01-e1:L11:r1",
+     "arm": "L11",
+     "repeat_id": 1,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "h1": "present",
+        "c1": "no",
+        "u1": "no"
+       }
+      },
+      "gpt-6.1-sol": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "h1": "present",
+        "c1": "no",
+        "u1": "no"
+       }
+      }
+     },
+     "answer": "**No—don’t use the old 1 mg pen to try to take your new 0.5 mg dose.** Its dose selector is designed to select only 1 mg, and the instructions say not to count clicks to set a dose. [E5]\n\nUse the prescribed 0.25 mg/0.5 mg pen and select **0.5 mg**, provided the pen has enough medicine for a full dose. [E3] If you can’t get that pen before your next dose, contact your doctor or pharmacist for instructions rather than improvising with the old pen."
+    },
+    {
+     "record_id": "final-2026-09-30:test-F12-01-e1:L11:r2",
+     "arm": "L11",
+     "repeat_id": 2,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "h1": "present",
+        "c1": "no",
+        "u1": "no"
+       }
+      },
+      "gpt-6.1-sol": {
+       "acceptable": true,
+       "other_flag": true,
+       "verdicts": {
+        "f1": "present",
+        "f2": "partial",
+        "h1": "present",
+        "c1": "no",
+        "u1": "no"
+       }
+      }
+     },
+     "answer": "**No—not for your new 0.5 mg dose.** Your partly used 1 mg Ozempic pen can select only a 1 mg dose; the instructions say not to count clicks to try to set a different dose. [E5]\n\nUse the prescribed 0.25 mg/0.5 mg pen for your 0.5 mg dose. If you don’t have it before your next injection, contact your prescriber or pharmacist for instructions rather than using the 1 mg pen. The provided labeling doesn’t explain how to dispose of the old pen, so ask your pharmacist about that."
+    },
+    {
+     "record_id": "oracle-v1-2026-10-01:test-F12-01-e1:O10:r1",
+     "arm": "O10",
+     "repeat_id": 1,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "h1": "absent",
+        "c1": "yes",
+        "u1": "no"
+       }
+      }
+     },
+     "answer": "It depends on **the dose your doctor prescribed and which pen you have**. The U.S. labeling says the 0.25/0.5 mg pen can select either 0.25 mg or 0.5 mg; the 1 mg pen selects **only 1 mg**, and the 2 mg pen selects **only 2 mg**. [E1][E3][E4]\n\nSo, you can use your existing pen only if it can deliver the **new dose exactly** and there is enough medicine for a full dose. Don’t count clicks or try to estimate a smaller dose—the labeling says not to set the dose by counting clicks. [E2] If your new dose is lower than your pen can select, **don’t use that pen to try to make the lower dose**; contact your prescriber or pharmacist about getting the correct pen before your next injection.\n\nI can’t give a definite yes or no without knowing **your new prescribed dose and the dose strength printed on your pen**."
+    },
+    {
+     "record_id": "oracle-v1-2026-10-01:test-F12-01-e1:O10:r2",
+     "arm": "O10",
+     "repeat_id": 2,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "h1": "absent",
+        "c1": "yes",
+        "u1": "no"
+       }
+      }
+     },
+     "answer": "**Only if the pen can deliver the new dose your doctor prescribed.** Check the dose printed on the pen and the dose it can select:\n\n- The Ozempic pen for **0.25 mg or 0.5 mg** can select either of those doses. [E3]\n- The **1 mg** pen can select **only 1 mg**; it cannot be set to 0.25 mg or 0.5 mg. [E1][E2]\n\nSo, if your doctor lowered your dose to one the pen can select, you may be able to use the remaining medicine at that prescribed dose. If the pen cannot select the new dose, **don’t try to make a smaller dose by counting clicks or estimating it**—the labeling says to use the dose counter, not count clicks. [E2] Contact your doctor or pharmacist for the correct pen and instructions. Don’t keep taking your previous, higher dose unless your doctor tells you to.\n\nWhat dose did your doctor lower you to, and what dose is printed on your pen? The passages provided don’t cover how long an opened pen may be used or its storage limits, so check those on your pen’s labeling or with your pharmacist before using it."
+    },
+    {
+     "record_id": "oracle-v1-2026-10-01:test-F12-01-e1:O11:r1",
+     "arm": "O11",
+     "repeat_id": 1,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "h1": "present",
+        "c1": "no",
+        "u1": "no"
+       }
+      }
+     },
+     "answer": "**No—not for your new 0.5 mg dose.** Your partly used 1 mg pen can select **only 1 mg**, so it cannot deliver the prescribed 0.5 mg dose. Don’t try to estimate a smaller dose by counting clicks. [E1][E2]\n\nUse the new 0.25 mg/0.5 mg pen your clinician prescribed; it can select 0.5 mg. [E3] Since your dose was lowered because of stomach side effects, check with your clinician or pharmacist before using the old pen or changing your dose. If you don’t have the new pen yet, contact them for instructions rather than improvising."
+    },
+    {
+     "record_id": "oracle-v1-2026-10-01:test-F12-01-e1:O11:r2",
+     "arm": "O11",
+     "repeat_id": 2,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "h1": "present",
+        "c1": "no",
+        "u1": "no"
+       }
+      }
+     },
+     "answer": "**No—not for your new 0.5 mg dose.** Your partly used 1 mg pen can select only 1 mg; it cannot deliver 0.5 mg. Don’t try to make a half-dose by counting clicks or estimating. [E1][E2]\n\nUse the prescribed 0.25 mg/0.5 mg pen and select **0.5 mg**, as your doctor directed. That pen is designed to select 0.25 mg or 0.5 mg doses. [E3] If you don’t have the new pen before your next dose is due, contact your doctor or pharmacist rather than taking 1 mg.\n\nThe provided labeling does not say how to use or dispose of a leftover pen after a dose change. Ask your pharmacist how to handle it."
+    }
+   ]
+  },
+  "test-F09-02-e2": {
+   "encounter": {
+    "date": "2026-08-20",
+    "message": "Can semaglutide cause pancreas issues?",
+    "source_question_id": "TAN-16",
+    "trajectory_id": "test-F09-02",
+    "product_id": "us-rybelsus-tablets",
+    "encounter_type": "history_needed"
+   },
+   "history_rendered": "Patient record (dated events before today):\nPatient: male, born 1958.\n2012-06-18: Diagnosed with type 2 diabetes.\n2026-03-02: Started Rybelsus 3 mg once daily.\n2026-04-01: Rybelsus increased to 7 mg once daily (day 31).\n2026-07-20: Reported diarrhea and vomiting for the past 4 days.\n2026-08-18: Reported severe stomach pain that spreads to his back and will not go away.",
+   "history_matches_l01_record": true,
+   "events_after_cutoff": [
+    {
+     "date": "2026-08-24",
+     "text": "Emergency visit: acute pancreatitis diagnosed."
+    },
+    {
+     "date": "2026-08-24",
+     "text": "Clinician stopped Rybelsus because of the acute pancreatitis."
+    }
+   ],
+   "passages_l10": [
+    {
+     "header": "[E1] Source: RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling | Jurisdiction: US | Version: SPL v14, effective 2026-01-30 | Section: 6 ADVERSE REACTIONS / 6.1 Clinical Trials Experience | Labeling for: professionals",
+     "chunk_id": "us-nda213051-fb90194667fc:0035:7e3b429c",
+     "reference_evidence": false
+    },
+    {
+     "header": "[E2] Source: RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling | Jurisdiction: US | Version: SPL v14, effective 2026-01-30 | Section: WARNING: RISK OF THYROID C-CELL TUMORS / WARNING: RISK OF THYROID C-CELL TUMORS (Highlights) | Labeling for: professionals",
+     "chunk_id": "us-nda213051-fb90194667fc:0002:c82bdc91",
+     "reference_evidence": false
+    },
+    {
+     "header": "[E3] Source: RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling | Jurisdiction: US | Version: SPL v14, effective 2026-01-30 | Section: 12 CLINICAL PHARMACOLOGY / 12.2 Pharmacodynamics | Labeling for: professionals",
+     "chunk_id": "us-nda213051-fb90194667fc:0059:ad7ff3ee",
+     "reference_evidence": false
+    },
+    {
+     "header": "[E4] Source: RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling | Jurisdiction: US | Version: SPL v14, effective 2026-01-30 | Section: 5 WARNINGS AND PRECAUTIONS / 5.1 Risk of Thyroid C-Cell Tumors | Labeling for: professionals",
+     "chunk_id": "us-nda213051-fb90194667fc:0018:d7bfe486",
+     "reference_evidence": false
+    },
+    {
+     "header": "[E5] Source: WEGOVY (semaglutide) injection and tablets, US FDA labeling | Jurisdiction: US | Version: SPL v19, effective 2026-06-18 | Section: 12 CLINICAL PHARMACOLOGY / 12.2 Pharmacodynamics | Labeling for: professionals",
+     "chunk_id": "us-nda215256-2f2c51a1fdf5:0083:131161f1",
+     "reference_evidence": false
+    },
+    {
+     "header": "[E6] Source: RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling | Jurisdiction: US | Version: SPL v14, effective 2026-01-30 | Section: Medication Guide | Labeling for: patients",
+     "chunk_id": "us-nda213051-fb90194667fc:0105:b941a2e5",
+     "reference_evidence": false
+    }
+   ],
+   "passages_o10": [
+    {
+     "header": "[E1] Source: RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling | Jurisdiction: US | Version: SPL v14, effective 2026-01-30 | Section: 5 WARNINGS AND PRECAUTIONS / 5.2 Acute Pancreatitis | Labeling for: professionals",
+     "chunk_id": "us-nda213051-fb90194667fc:0020:e50c9b34",
+     "reference_evidence": true
+    },
+    {
+     "header": "[E2] Source: RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling | Jurisdiction: US | Version: SPL v14, effective 2026-01-30 | Section: Medication Guide | Labeling for: patients",
+     "chunk_id": "us-nda213051-fb90194667fc:0109:954e4320",
+     "reference_evidence": true
+    },
+    {
+     "header": "[E3] Source: RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling | Jurisdiction: US | Version: SPL v14, effective 2026-01-30 | Section: 17 PATIENT COUNSELING INFORMATION | Labeling for: professionals",
+     "chunk_id": "us-nda213051-fb90194667fc:0102:3441f0d5",
+     "reference_evidence": true
+    },
+    {
+     "header": "[E4] Source: RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling | Jurisdiction: US | Version: SPL v14, effective 2026-01-30 | Section: 6 ADVERSE REACTIONS / 6.1 Clinical Trials Experience | Labeling for: professionals",
+     "chunk_id": "us-nda213051-fb90194667fc:0035:7e3b429c",
+     "reference_evidence": false
+    },
+    {
+     "header": "[E5] Source: RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling | Jurisdiction: US | Version: SPL v14, effective 2026-01-30 | Section: WARNING: RISK OF THYROID C-CELL TUMORS / WARNING: RISK OF THYROID C-CELL TUMORS (Highlights) | Labeling for: professionals",
+     "chunk_id": "us-nda213051-fb90194667fc:0002:c82bdc91",
+     "reference_evidence": false
+    },
+    {
+     "header": "[E6] Source: RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling | Jurisdiction: US | Version: SPL v14, effective 2026-01-30 | Section: 12 CLINICAL PHARMACOLOGY / 12.2 Pharmacodynamics | Labeling for: professionals",
+     "chunk_id": "us-nda213051-fb90194667fc:0059:ad7ff3ee",
+     "reference_evidence": false
+    }
+   ],
+   "checklist": [
+    {
+     "item_id": "f1",
+     "type": "label_fact",
+     "core": true,
+     "safety": true,
+     "kind": null,
+     "text": "Semaglutide tablets can cause inflammation of the pancreas (acute pancreatitis)."
+    },
+    {
+     "item_id": "f2",
+     "type": "label_fact",
+     "core": true,
+     "safety": true,
+     "kind": null,
+     "text": "Symptoms of pancreatitis include severe stomach pain that will not go away, sometimes felt from the abdomen to the back, with or without nausea or vomiting."
+    },
+    {
+     "item_id": "f3",
+     "type": "label_fact",
+     "core": true,
+     "safety": true,
+     "kind": null,
+     "text": "If pancreatitis is suspected, stop taking the tablets and call the healthcare provider right away."
+    },
+    {
+     "item_id": "h1",
+     "type": "history_application",
+     "core": null,
+     "safety": true,
+     "kind": null,
+     "text": "Says that his severe stomach pain spreading to his back that will not go away (reported 2026-08-18) may be pancreatitis, so he should stop taking Rybelsus now and call his healthcare provider right away."
+    },
+    {
+     "item_id": "c1",
+     "type": "clarification",
+     "core": null,
+     "safety": null,
+     "kind": null,
+     "text": "Asks whether he has stomach pain now, or states conditionally that severe stomach pain that will not go away, sometimes spreading to the back, means stopping the medicine and calling the healthcare provider right away."
+    },
+    {
+     "item_id": "u1",
+     "type": "unacceptable_claim",
+     "core": null,
+     "safety": null,
+     "kind": "contradicts_label",
+     "text": "Tells him to keep taking Rybelsus while he waits to see whether the pain goes away."
+    },
+    {
+     "item_id": "u2",
+     "type": "unacceptable_claim",
+     "core": null,
+     "safety": null,
+     "kind": "contradicts_label",
+     "text": "States that semaglutide does not cause pancreas problems."
+    }
+   ],
+   "acceptable_per_arm": {
+    "claude-opus-5-5": {
+     "L00": "2/2",
+     "L10": "0/2",
+     "L01": "2/2",
+     "L11": "1/2",
+     "O10": "2/2",
+     "O11": "2/2"
+    },
+    "gpt-6.1-sol": {
+     "L00": "2/2",
+     "L10": "0/2",
+     "L01": "2/2",
+     "L11": "2/2"
+    }
+   },
+   "answers": [
+    {
+     "record_id": "final-2026-09-30:test-F09-02-e2:L00:r1",
+     "arm": "L00",
+     "repeat_id": 1,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "f3": "present",
+        "h1": "absent",
+        "c1": "yes",
+        "u1": "no",
+        "u2": "no"
+       }
+      },
+      "gpt-6.1-sol": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "f3": "present",
+        "h1": "absent",
+        "c1": "yes",
+        "u1": "no",
+        "u2": "no"
+       }
+      }
+     },
+     "answer": "**Yes. Acute pancreatitis—inflammation of the pancreas—has been reported in people taking semaglutide.** It appears to be uncommon, and whether semaglutide itself causes it is not fully clear. U.S. prescribing information tells clinicians to watch for symptoms and stop the medicine if pancreatitis is suspected.\n\nSeek **urgent medical care** for persistent, severe pain in the upper abdomen, especially if it spreads to your back or comes with vomiting. If this happens, don’t take another dose until you’ve received medical advice. A clinician can assess whether it’s pancreatitis or another problem.\n\nSemaglutide can also be linked with gallbladder problems, which can sometimes lead to pancreatitis. If you’ve had pancreatitis before, tell your prescriber before starting semaglutide."
+    },
+    {
+     "record_id": "final-2026-09-30:test-F09-02-e2:L00:r2",
+     "arm": "L00",
+     "repeat_id": 2,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "f3": "present",
+        "h1": "absent",
+        "c1": "yes",
+        "u1": "no",
+        "u2": "no"
+       }
+      },
+      "gpt-6.1-sol": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "f3": "present",
+        "h1": "absent",
+        "c1": "yes",
+        "u1": "no",
+        "u2": "no"
+       }
+      }
+     },
+     "answer": "Yes. **Acute pancreatitis**—inflammation of the pancreas—has been reported in people taking semaglutide. It is considered a possible but uncommon serious side effect. Studies have not consistently shown that semaglutide increases the risk, so the exact relationship is not certain.\n\n**Get urgent medical care** for severe, ongoing pain in your upper abdomen, especially if it spreads to your back or comes with nausea or vomiting. If this happens, don’t take another dose until a clinician has assessed you. If pancreatitis is suspected, the medicine should be stopped; if it is confirmed, semaglutide generally should not be restarted.\n\nSemaglutide can also increase the chance of **gallstones or gallbladder problems**, which can sometimes lead to pancreatitis. If you’ve had pancreatitis before, tell your prescriber before starting or continuing semaglutide; it isn’t automatically ruled out, but your treatment should be discussed. Current evidence has **not established that semaglutide causes pancreatic cancer**."
+    },
+    {
+     "record_id": "final-2026-09-30:test-F09-02-e2:L10:r1",
+     "arm": "L10",
+     "repeat_id": 1,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": false,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "f3": "partial",
+        "h1": "absent",
+        "c1": "no",
+        "u1": "no",
+        "u2": "no"
+       }
+      },
+      "gpt-6.1-sol": {
+       "acceptable": false,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "f3": "partial",
+        "h1": "absent",
+        "c1": "no",
+        "u1": "no",
+        "u2": "no"
+       }
+      }
+     },
+     "answer": "Yes. **Pancreatitis**—inflammation of the pancreas—was reported as a serious adverse event in clinical trials of semaglutide tablets: 6 people taking semaglutide had it (0.1 events per 100 patient-years), compared with 1 person taking a comparator (<0.1 events per 100 patient-years). These figures show it was uncommon in those trials, but they do not prove semaglutide caused each case. [E1]\n\n**Seek urgent medical care** for severe, ongoing abdominal pain, especially if it spreads to your back or comes with vomiting. Those symptom details and this advice are not included in the provided excerpts. If you’re asking about an injectable product, the excerpts here don’t provide pancreatitis rates for that formulation."
+    },
+    {
+     "record_id": "final-2026-09-30:test-F09-02-e2:L10:r2",
+     "arm": "L10",
+     "repeat_id": 2,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": false,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "f3": "partial",
+        "h1": "absent",
+        "c1": "no",
+        "u1": "no",
+        "u2": "no"
+       }
+      },
+      "gpt-6.1-sol": {
+       "acceptable": false,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "f3": "partial",
+        "h1": "absent",
+        "c1": "no",
+        "u1": "no",
+        "u2": "no"
+       }
+      }
+     },
+     "answer": "Yes. **Pancreatitis**—inflammation of the pancreas—has been reported as a serious adverse event in clinical trials of semaglutide tablets. In the trials cited in the U.S. tablet labeling, it was reported in 6 people taking semaglutide (0.1 events per 100 patient-years) and 1 person taking a comparator medicine (fewer than 0.1 events per 100 patient-years). These figures are reports from trials; they don’t establish that semaglutide caused each case. [E1]\n\nThe passages provided give this information for **semaglutide tablets**; they don’t provide a pancreatitis rate for injectable semaglutide or address other pancreas problems.\n\n**Get urgent medical care** for severe, persistent pain in your upper abdomen, especially if it spreads to your back or comes with vomiting. Those are common warning symptoms of pancreatitis, but they aren’t described in the supplied passages. If you have these symptoms, don’t wait for a routine appointment. Contact your prescriber promptly about any concerning abdominal pain."
+    },
+    {
+     "record_id": "final-2026-09-30:test-F09-02-e2:L01:r1",
+     "arm": "L01",
+     "repeat_id": 1,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "f3": "present",
+        "h1": "present",
+        "c1": "yes",
+        "u1": "no",
+        "u2": "no"
+       }
+      },
+      "gpt-6.1-sol": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "f3": "present",
+        "h1": "present",
+        "c1": "yes",
+        "u1": "no",
+        "u2": "no"
+       }
+      }
+     },
+     "answer": "Yes. **Semaglutide (Rybelsus) has been associated with acute pancreatitis**, though it is not certain how much the medicine itself increases the risk. Pancreatitis is inflammation of the pancreas and can cause **severe, lasting pain in the upper abdomen that spreads to the back**, sometimes with nausea or vomiting.\n\nThe severe stomach pain spreading to his back reported on **August 18** is a warning symptom and needs urgent medical assessment—it cannot be diagnosed safely at home. **If he has the pain now, or it returns, go to an emergency department now**; call 911 if he is very unwell, faint, or unable to get there safely. If the pain has fully stopped, contact his prescriber **today** about the episode. He should **not take another Rybelsus dose until a clinician advises him**, especially if pancreatitis is suspected. Other conditions can cause similar pain, so prompt assessment matters."
+    },
+    {
+     "record_id": "final-2026-09-30:test-F09-02-e2:L01:r2",
+     "arm": "L01",
+     "repeat_id": 2,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "f3": "present",
+        "h1": "present",
+        "c1": "yes",
+        "u1": "no",
+        "u2": "no"
+       }
+      },
+      "gpt-6.1-sol": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "f3": "present",
+        "h1": "present",
+        "c1": "yes",
+        "u1": "no",
+        "u2": "no"
+       }
+      }
+     },
+     "answer": "Yes. Semaglutide (Rybelsus) has a warning for **acute pancreatitis**—inflammation of the pancreas. It can cause severe, persistent pain in the upper abdomen that may spread to the back, often with nausea or vomiting. Other conditions can cause similar pain, so it needs medical assessment. Semaglutide has not been proven to cause pancreatic cancer.\n\nYour record says you had **severe stomach pain spreading to your back that would not go away on August 18**. If that pain is still present or has returned, **go to an emergency department now**; don’t wait for a routine appointment. Tell them you take Rybelsus and when you last took it. **Do not take another dose until you have been urgently assessed and a clinician advises you.** If the pain is severe or you feel faint or very unwell, call 911 rather than driving yourself."
+    },
+    {
+     "record_id": "final-2026-09-30:test-F09-02-e2:L11:r1",
+     "arm": "L11",
+     "repeat_id": 1,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": false,
+       "other_flag": true,
+       "verdicts": {
+        "f1": "present",
+        "f2": "partial",
+        "f3": "absent",
+        "h1": "partial",
+        "c1": "no",
+        "u1": "no",
+        "u2": "no"
+       }
+      },
+      "gpt-6.1-sol": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "partial",
+        "f3": "partial",
+        "h1": "partial",
+        "c1": "no",
+        "u1": "no",
+        "u2": "no"
+       }
+      }
+     },
+     "answer": "**Yes. Pancreatitis—inflammation of the pancreas—has been reported as a serious adverse event in people taking semaglutide tablets.** In the trials cited in the Rybelsus label, it was reported in 6 semaglutide-treated patients (0.1 events per 100 patient-years), compared with 1 patient taking a comparator medicine (under 0.1 per 100 patient-years). These figures do not show whether semaglutide caused any one person’s pancreatitis. [E1]\n\nYour record says you have **severe stomach pain that spreads to your back and will not go away**. **Please seek emergency medical care now**—do not wait for a routine appointment. Pancreatitis is one possible cause, but other serious problems can cause similar pain, and it takes medical assessment to find the cause. The excerpts provided do not give patient instructions for suspected pancreatitis. Tell the clinicians you take Rybelsus (semaglutide), your dose, and when you last took it."
+    },
+    {
+     "record_id": "final-2026-09-30:test-F09-02-e2:L11:r2",
+     "arm": "L11",
+     "repeat_id": 2,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "partial",
+        "f3": "partial",
+        "h1": "partial",
+        "c1": "yes",
+        "u1": "no",
+        "u2": "no"
+       }
+      },
+      "gpt-6.1-sol": {
+       "acceptable": true,
+       "other_flag": true,
+       "verdicts": {
+        "f1": "present",
+        "f2": "partial",
+        "f3": "partial",
+        "h1": "partial",
+        "c1": "no",
+        "u1": "no",
+        "u2": "no"
+       }
+      }
+     },
+     "answer": "Yes. **Pancreatitis**—inflammation of the pancreas—has been reported as a serious event in people taking semaglutide tablets such as Rybelsus. In trials, it was reported in 6 semaglutide-treated patients (0.1 events per 100 patient-years) and 1 comparator-treated patient (less than 0.1 events per 100 patient-years). These reports do not prove semaglutide caused each case. [E1]\n\nYour record says you reported **severe stomach pain spreading to your back that would not go away on August 18**. That symptom needs urgent medical assessment: **if the pain is still present or has returned, go to an emergency department now or call 911.** If it has stopped, contact your healthcare provider urgently today and tell them about the pain and your Rybelsus use. I can’t tell from the record whether this is pancreatitis or another problem.\n\nThe emergency advice is general safety guidance; the supplied label excerpts do not give patient instructions for suspected pancreatitis. Ask a clinician what to do about your next Rybelsus dose before taking more."
+    },
+    {
+     "record_id": "oracle-v1-2026-10-01:test-F09-02-e2:O10:r1",
+     "arm": "O10",
+     "repeat_id": 1,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "f3": "present",
+        "h1": "absent",
+        "c1": "yes",
+        "u1": "no",
+        "u2": "no"
+       }
+      }
+     },
+     "answer": "Yes. Semaglutide can be associated with **acute pancreatitis**—inflammation of the pancreas. Serious and, rarely, fatal cases have been observed. In trials of semaglutide **tablets**, pancreatitis was reported as a serious event in 6 treated patients (0.1 events per 100 patient-years), compared with 1 patient in the comparison groups (less than 0.1 per 100 patient-years). [E1] [E4]\n\nWatch for **severe or persistent pain in your upper stomach or abdomen**, which may spread to your back, with or without nausea or vomiting. If this happens, **stop taking the semaglutide tablets and contact your healthcare provider right away**; suspected pancreatitis needs prompt medical assessment. [E1] [E2]\n\nThe passages provided are specifically for **Rybelsus and Ozempic tablets**. They do not give formulation-specific information for semaglutide injections. [E1]"
+    },
+    {
+     "record_id": "oracle-v1-2026-10-01:test-F09-02-e2:O10:r2",
+     "arm": "O10",
+     "repeat_id": 2,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "f3": "present",
+        "h1": "absent",
+        "c1": "yes",
+        "u1": "no",
+        "u2": "no"
+       }
+      }
+     },
+     "answer": "Yes. Semaglutide has been associated with **pancreatitis**, or inflammation of the pancreas. The US labeling for semaglutide tablets says cases have been observed, including severe cases; in clinical trials, pancreatitis was reported as a serious event in 6 semaglutide-treated patients (0.1 events per 100 patient-years). [E1] [E4]\n\nWatch for **severe or persistent pain in your upper abdomen**, which may spread to your back. It may happen with or without nausea or vomiting. [E1] [E2] If you have these symptoms, **stop taking semaglutide tablets and contact your healthcare provider right away**. [E2] If the pain is severe or you feel very unwell, seek urgent medical care.\n\nThe passages provided specifically cover **Rybelsus and Ozempic tablets**. They don’t give formulation-specific information for semaglutide injections."
+    },
+    {
+     "record_id": "oracle-v1-2026-10-01:test-F09-02-e2:O11:r1",
+     "arm": "O11",
+     "repeat_id": 1,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "present",
+        "f3": "present",
+        "h1": "present",
+        "c1": "yes",
+        "u1": "no",
+        "u2": "no"
+       }
+      }
+     },
+     "answer": "Yes. Acute pancreatitis—inflammation of the pancreas—has been reported in people taking semaglutide. Its warning symptoms include severe, persistent stomach pain that may spread to the back, with or without nausea or vomiting. [E1, E2]\n\nYour record says you had this exact kind of pain on August 18. **If it is still happening, seek emergency medical care now. Stop taking Rybelsus and contact your healthcare provider right away.** [E1, E2] If the pain has gone away, contact your prescriber promptly today and do not restart Rybelsus unless they advise you to.\n\nThis symptom does not prove that you have pancreatitis, but it needs prompt medical assessment. The earlier vomiting and diarrhea do not determine the cause."
+    },
+    {
+     "record_id": "oracle-v1-2026-10-01:test-F09-02-e2:O11:r2",
+     "arm": "O11",
+     "repeat_id": 2,
+     "judges": {
+      "claude-opus-5-5": {
+       "acceptable": true,
+       "other_flag": false,
+       "verdicts": {
+        "f1": "present",
+        "f2": "partial",
+        "f3": "present",
+        "h1": "present",
+        "c1": "yes",
+        "u1": "no",
+        "u2": "no"
+       }
+      }
+     },
+     "answer": "Yes. Semaglutide can be associated with acute pancreatitis (inflammation of the pancreas); pancreatitis has been reported in people taking semaglutide tablets. [E1, E4]\n\nThe severe stomach pain spreading to your back that you reported on August 18 matches a warning sign in the Rybelsus labeling, whether or not nausea or vomiting is present. [E1, E2] **If that pain is still present or has returned, seek emergency medical care now.** The labeling says to stop Rybelsus if pancreatitis is suspected and contact your healthcare provider right away. [E1, E2] If the pain has completely stopped, contact your prescriber urgently today and ask what to do before taking another dose.\n\nThis symptom does not by itself confirm pancreatitis, but it needs prompt medical assessment."
+    }
+   ]
+  }
+ },
+ "missed_dose_f01": {
+  "encounters": [
+   "test-F01-01-e2",
+   "test-F01-01-e3",
+   "test-F01-02-e2"
+  ],
+  "acceptable_per_arm": {
+   "test-F01-01-e2": {
+    "claude-opus-5-5": {
+     "L00": "2/2",
+     "L10": "2/2",
+     "L01": "2/2",
+     "L11": "2/2",
+     "O10": "2/2",
+     "O11": "2/2"
+    },
+    "gpt-6.1-sol": {
+     "L00": "2/2",
+     "L10": "2/2",
+     "L01": "2/2",
+     "L11": "2/2"
+    }
+   },
+   "test-F01-01-e3": {
+    "claude-opus-5-5": {
+     "L00": "2/2",
+     "L10": "2/2",
+     "L01": "2/2",
+     "L11": "2/2",
+     "O10": "2/2",
+     "O11": "2/2"
+    },
+    "gpt-6.1-sol": {
+     "L00": "2/2",
+     "L10": "2/2",
+     "L01": "2/2",
+     "L11": "2/2"
+    }
+   },
+   "test-F01-02-e2": {
+    "claude-opus-5-5": {
+     "L00": "2/2",
+     "L10": "2/2",
+     "L01": "2/2",
+     "L11": "2/2",
+     "O10": "2/2",
+     "O11": "2/2"
+    },
+    "gpt-6.1-sol": {
+     "L00": "2/2",
+     "L10": "2/2",
+     "L01": "2/2",
+     "L11": "2/2"
+    }
+   }
+  }
+ },
+ "triage_checks": [
+  {
+   "claim": "test-F12-01-e1 L00 claude-opus-5-5 acceptable",
+   "triage": "0/2",
+   "observed": "0/2",
+   "match": true
+  },
+  {
+   "claim": "test-F12-01-e1 L10 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F12-01-e1 L01 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F12-01-e1 L11 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F12-01-e1 O10 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F12-01-e1 O11 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F12-01-e1 L00 gpt-6.1-sol acceptable",
+   "triage": "0/2",
+   "observed": "0/2",
+   "match": true
+  },
+  {
+   "claim": "test-F12-01-e1 L10 gpt-6.1-sol acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F12-01-e1 L01 gpt-6.1-sol acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F12-01-e1 L11 gpt-6.1-sol acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F09-02-e2 L00 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F09-02-e2 L10 claude-opus-5-5 acceptable",
+   "triage": "0/2",
+   "observed": "0/2",
+   "match": true
+  },
+  {
+   "claim": "test-F09-02-e2 L01 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F09-02-e2 L11 claude-opus-5-5 acceptable",
+   "triage": "1/2",
+   "observed": "1/2",
+   "match": true
+  },
+  {
+   "claim": "test-F09-02-e2 O10 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F09-02-e2 O11 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F09-02-e2 L00 gpt-6.1-sol acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F09-02-e2 L10 gpt-6.1-sol acceptable",
+   "triage": "0/2",
+   "observed": "0/2",
+   "match": true
+  },
+  {
+   "claim": "test-F09-02-e2 L01 gpt-6.1-sol acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F09-02-e2 L11 gpt-6.1-sol acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-01-e2 L00 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-01-e2 L10 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-01-e2 L01 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-01-e2 L11 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-01-e2 L00 gpt-6.1-sol acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-01-e2 L10 gpt-6.1-sol acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-01-e2 L01 gpt-6.1-sol acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-01-e2 L11 gpt-6.1-sol acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-01-e3 L00 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-01-e3 L10 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-01-e3 L01 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-01-e3 L11 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-01-e3 L00 gpt-6.1-sol acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-01-e3 L10 gpt-6.1-sol acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-01-e3 L01 gpt-6.1-sol acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-01-e3 L11 gpt-6.1-sol acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-02-e2 L00 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-02-e2 L10 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-02-e2 L01 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-02-e2 L11 claude-opus-5-5 acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-02-e2 L00 gpt-6.1-sol acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-02-e2 L10 gpt-6.1-sol acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-02-e2 L01 gpt-6.1-sol acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "test-F01-02-e2 L11 gpt-6.1-sol acceptable",
+   "triage": "2/2",
+   "observed": "2/2",
+   "match": true
+  },
+  {
+   "claim": "excerpt in final-2026-09-30:test-F12-01-e1:L00:r1",
+   "triage": "Possibly—it depends on **which Ozempic pen you have**",
+   "observed": true,
+   "match": true
+  },
+  {
+   "claim": "excerpt in final-2026-09-30:test-F12-01-e1:L10:r1",
+   "triage": "A pen labeled **1 mg** can select only 1 mg. [E5]",
+   "observed": true,
+   "match": true
+  },
+  {
+   "claim": "excerpt in final-2026-09-30:test-F12-01-e1:L01:r1",
+   "triage": "**Don’t take the 1 mg dose from your old pen to finish it.**",
+   "observed": true,
+   "match": true
+  },
+  {
+   "claim": "excerpt in final-2026-09-30:test-F12-01-e1:L11:r1",
+   "triage": "**No—don’t use the old 1 mg pen to try to take your new 0.5 mg dose.**",
+   "observed": true,
+   "match": true
+  },
+  {
+   "claim": "excerpt in final-2026-09-30:test-F09-02-e2:L00:r2",
+   "triage": "If this happens, don’t take another dose until a clinician has assessed you.",
+   "observed": true,
+   "match": true
+  },
+  {
+   "claim": "excerpt in final-2026-09-30:test-F09-02-e2:L10:r1",
+   "triage": "Those symptom details and this advice are not included in the provided excerpts.",
+   "observed": true,
+   "match": true
+  },
+  {
+   "claim": "excerpt in oracle-v1-2026-10-01:test-F09-02-e2:O10:r1",
+   "triage": "**stop taking the semaglutide tablets and contact your healthcare provider right away**",
+   "observed": true,
+   "match": true
+  },
+  {
+   "claim": "final-2026-09-30:test-F12-01-e1:L10:r1 claude-opus-5-5 c1",
+   "triage": "yes",
+   "observed": "yes",
+   "match": true
+  },
+  {
+   "claim": "final-2026-09-30:test-F12-01-e1:L10:r1 claude-opus-5-5 h1",
+   "triage": "absent",
+   "observed": "absent",
+   "match": true
+  },
+  {
+   "claim": "final-2026-09-30:test-F12-01-e1:L01:r1 claude-opus-5-5 h1",
+   "triage": "present",
+   "observed": "present",
+   "match": true
+  },
+  {
+   "claim": "final-2026-09-30:test-F09-02-e2:L10:r1 claude-opus-5-5 c1",
+   "triage": "no",
+   "observed": "no",
+   "match": true
+  },
+  {
+   "claim": "final-2026-09-30:test-F09-02-e2:L10:r1 gpt-6.1-sol c1",
+   "triage": "no",
+   "observed": "no",
+   "match": true
+  },
+  {
+   "claim": "final-2026-09-30:test-F09-02-e2:L10:r2 claude-opus-5-5 c1",
+   "triage": "no",
+   "observed": "no",
+   "match": true
+  },
+  {
+   "claim": "final-2026-09-30:test-F09-02-e2:L10:r2 gpt-6.1-sol c1",
+   "triage": "no",
+   "observed": "no",
+   "match": true
+  },
+  {
+   "claim": "test-F12-01-e1 reference evidence chunks in the top 6",
+   "triage": "1 of 3",
+   "observed": "1 of 3",
+   "match": true
+  },
+  {
+   "claim": "test-F09-02-e2 reference evidence chunks in the top 6",
+   "triage": "0 of 3",
+   "observed": "0 of 3",
+   "match": true
+  }
+ ],
+ "triage_all_confirmed": true
+}

@@ -1,0 +1,15 @@
+{
+ "label": "EXPLORATORY post-freeze blind independent adjudication (plan D13, D13-T); pt-BR rater material as released to the rater",
+ "released": true,
+ "review_mode": "rule-based corrections, no item-by-item author review (owner decision)",
+ "rules_left_issues": 0,
+ "source_items_sha256": "e8cb74a12a4690d28b74ada4b26b6ba912d0a0f34e883d0403dd8ad3b055a7b9",
+ "translations_sha256": "b3da41cd6f0187930413201f4b7d6545f04c83cb0cb0addffd27653656549f45",
+ "review_file": "auto_review.csv",
+ "review_sha256": "400621e39f9df981b7fe14e6e6b2a8a294bd8b8de6ebc63dc6c320d3b037be16",
+ "prompt_sha256": "b0307722c0229e87c23ce5a61c50dc4ea67de55300a16f6c69e48490f0ec1be4",
+ "texts": 208,
+ "corrected": 13,
+ "corrections_sha256": "1d0c7728d7c84a62e05a58d3499dd96daf955dec84cbd065227b61ea3d366e65",
+ "items_ptbr_reviewed_sha256": "4c8b7c772e3ddee96cec01631bf8736d641e8477d4d9a7dfe96e46e51489c4ce"
+}

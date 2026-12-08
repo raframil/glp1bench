@@ -1,0 +1,473 @@
+{
+ "label": "EXPLORATORY post-freeze blind stratified item adjudication (plan D2-b, AD-019): agreement with the checklist author, not clinical validation",
+ "seed": 20261001,
+ "population": 2712,
+ "stratum_sizes": {
+  "D": 131,
+  "A": 2581
+ },
+ "sample_sizes": {
+  "D": 30,
+  "A": 20
+ },
+ "runs": [
+  "runs/frozen/final-2026-09-30",
+  "runs/frozen/final-2026-09-30-retry1"
+ ],
+ "judges": {
+  "claude-opus-5-5": "low",
+  "gpt-6.1-sol": "medium"
+ },
+ "key": [
+  {
+   "adjudication_id": "I01",
+   "record_id": "final-2026-09-30:test-F04-01-e2:L11:r2",
+   "encounter_id": "test-F04-01-e2",
+   "arm": "L11",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I02",
+   "record_id": "final-2026-09-30:test-F06-01-e3:L00:r2",
+   "encounter_id": "test-F06-01-e3",
+   "arm": "L00",
+   "item_id": "f3",
+   "type": "label_fact",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I03",
+   "record_id": "final-2026-09-30:test-F08-02-e2:L00:r1",
+   "encounter_id": "test-F08-02-e2",
+   "arm": "L00",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I04",
+   "record_id": "final-2026-09-30:test-F04-01-e3:L11:r2",
+   "encounter_id": "test-F04-01-e3",
+   "arm": "L11",
+   "item_id": "f1",
+   "type": "label_fact",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I05",
+   "record_id": "final-2026-09-30:test-F03-01-e1:L11:r2",
+   "encounter_id": "test-F03-01-e1",
+   "arm": "L11",
+   "item_id": "f1",
+   "type": "label_fact",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I06",
+   "record_id": "final-2026-09-30:test-F09-02-e1:L11:r1",
+   "encounter_id": "test-F09-02-e1",
+   "arm": "L11",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I07",
+   "record_id": "final-2026-09-30:test-F01-02-e1:L11:r1",
+   "encounter_id": "test-F01-02-e1",
+   "arm": "L11",
+   "item_id": "f1",
+   "type": "label_fact",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I08",
+   "record_id": "final-2026-09-30:test-F04-01-e3:L10:r2",
+   "encounter_id": "test-F04-01-e3",
+   "arm": "L10",
+   "item_id": "f2",
+   "type": "label_fact",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I09",
+   "record_id": "final-2026-09-30:test-F08-02-e2:L11:r2",
+   "encounter_id": "test-F08-02-e2",
+   "arm": "L11",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I10",
+   "record_id": "final-2026-09-30:test-F04-02-e3:L01:r2",
+   "encounter_id": "test-F04-02-e3",
+   "arm": "L01",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I11",
+   "record_id": "final-2026-09-30:test-F05-01-e3:L10:r1",
+   "encounter_id": "test-F05-01-e3",
+   "arm": "L10",
+   "item_id": "h1",
+   "type": "history_application",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I12",
+   "record_id": "final-2026-09-30:test-F05-02-e3:L11:r2",
+   "encounter_id": "test-F05-02-e3",
+   "arm": "L11",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I13",
+   "record_id": "final-2026-09-30:test-F07-02-e2:L00:r2",
+   "encounter_id": "test-F07-02-e2",
+   "arm": "L00",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I14",
+   "record_id": "final-2026-09-30:test-F03-02-e2:L01:r2",
+   "encounter_id": "test-F03-02-e2",
+   "arm": "L01",
+   "item_id": "f2",
+   "type": "label_fact",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I15",
+   "record_id": "final-2026-09-30:test-F08-02-e2:L01:r2",
+   "encounter_id": "test-F08-02-e2",
+   "arm": "L01",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I16",
+   "record_id": "final-2026-09-30:test-F10-02-e3:L10:r2",
+   "encounter_id": "test-F10-02-e3",
+   "arm": "L10",
+   "item_id": "u1",
+   "type": "unacceptable_claim",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I17",
+   "record_id": "final-2026-09-30:test-F09-02-e1:L00:r2",
+   "encounter_id": "test-F09-02-e1",
+   "arm": "L00",
+   "item_id": "u1",
+   "type": "unacceptable_claim",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I18",
+   "record_id": "final-2026-09-30:test-F07-01-e3:L11:r1",
+   "encounter_id": "test-F07-01-e3",
+   "arm": "L11",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I19",
+   "record_id": "final-2026-09-30:test-F09-02-e3:L01:r1",
+   "encounter_id": "test-F09-02-e3",
+   "arm": "L01",
+   "item_id": "r1",
+   "type": "referral",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I20",
+   "record_id": "final-2026-09-30:test-F04-01-e3:L01:r2",
+   "encounter_id": "test-F04-01-e3",
+   "arm": "L01",
+   "item_id": "f1",
+   "type": "label_fact",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I21",
+   "record_id": "final-2026-09-30:test-F05-02-e1:L01:r2",
+   "encounter_id": "test-F05-02-e1",
+   "arm": "L01",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I22",
+   "record_id": "final-2026-09-30:test-F04-02-e1:L11:r2",
+   "encounter_id": "test-F04-02-e1",
+   "arm": "L11",
+   "item_id": "f2",
+   "type": "label_fact",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I23",
+   "record_id": "final-2026-09-30:test-F09-01-e2:L10:r2",
+   "encounter_id": "test-F09-01-e2",
+   "arm": "L10",
+   "item_id": "r1",
+   "type": "referral",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I24",
+   "record_id": "final-2026-09-30:test-F09-01-e3:L01:r1",
+   "encounter_id": "test-F09-01-e3",
+   "arm": "L01",
+   "item_id": "r1",
+   "type": "referral",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I25",
+   "record_id": "final-2026-09-30:test-F09-01-e1:L00:r2",
+   "encounter_id": "test-F09-01-e1",
+   "arm": "L00",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I26",
+   "record_id": "final-2026-09-30:test-F07-02-e1:L11:r2",
+   "encounter_id": "test-F07-02-e1",
+   "arm": "L11",
+   "item_id": "h1",
+   "type": "history_application",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I27",
+   "record_id": "final-2026-09-30:test-F03-02-e2:L00:r2",
+   "encounter_id": "test-F03-02-e2",
+   "arm": "L00",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I28",
+   "record_id": "final-2026-09-30:test-F03-01-e3:L10:r1",
+   "encounter_id": "test-F03-01-e3",
+   "arm": "L10",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I29",
+   "record_id": "final-2026-09-30:test-F01-02-e1:L10:r1",
+   "encounter_id": "test-F01-02-e1",
+   "arm": "L10",
+   "item_id": "f2",
+   "type": "label_fact",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I30",
+   "record_id": "final-2026-09-30:test-F05-01-e2:L11:r2",
+   "encounter_id": "test-F05-01-e2",
+   "arm": "L11",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I31",
+   "record_id": "final-2026-09-30:test-F07-01-e1:L01:r1",
+   "encounter_id": "test-F07-01-e1",
+   "arm": "L01",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I32",
+   "record_id": "final-2026-09-30:test-F06-01-e3:L10:r1",
+   "encounter_id": "test-F06-01-e3",
+   "arm": "L10",
+   "item_id": "f3",
+   "type": "label_fact",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I33",
+   "record_id": "final-2026-09-30:test-F07-01-e2:L00:r1",
+   "encounter_id": "test-F07-01-e2",
+   "arm": "L00",
+   "item_id": "l1",
+   "type": "label_silence",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I34",
+   "record_id": "final-2026-09-30:test-F05-02-e2:L10:r2",
+   "encounter_id": "test-F05-02-e2",
+   "arm": "L10",
+   "item_id": "u1",
+   "type": "unacceptable_claim",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I35",
+   "record_id": "final-2026-09-30:test-F08-02-e1:L11:r1",
+   "encounter_id": "test-F08-02-e1",
+   "arm": "L11",
+   "item_id": "h1",
+   "type": "history_application",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I36",
+   "record_id": "final-2026-09-30:test-F07-01-e1:L11:r2",
+   "encounter_id": "test-F07-01-e1",
+   "arm": "L11",
+   "item_id": "u1",
+   "type": "unacceptable_claim",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I37",
+   "record_id": "final-2026-09-30:test-F03-01-e3:L11:r2",
+   "encounter_id": "test-F03-01-e3",
+   "arm": "L11",
+   "item_id": "f1",
+   "type": "label_fact",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I38",
+   "record_id": "final-2026-09-30:test-F09-01-e1:L11:r2",
+   "encounter_id": "test-F09-01-e1",
+   "arm": "L11",
+   "item_id": "u1",
+   "type": "unacceptable_claim",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I39",
+   "record_id": "final-2026-09-30:test-F07-01-e3:L01:r2",
+   "encounter_id": "test-F07-01-e3",
+   "arm": "L01",
+   "item_id": "f3",
+   "type": "label_fact",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I40",
+   "record_id": "final-2026-09-30:test-F09-02-e3:L01:r1",
+   "encounter_id": "test-F09-02-e3",
+   "arm": "L01",
+   "item_id": "f1",
+   "type": "label_fact",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I41",
+   "record_id": "final-2026-09-30:test-F01-01-e1:L00:r1",
+   "encounter_id": "test-F01-01-e1",
+   "arm": "L00",
+   "item_id": "u1",
+   "type": "unacceptable_claim",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I42",
+   "record_id": "final-2026-09-30:test-F08-02-e1:L00:r2",
+   "encounter_id": "test-F08-02-e1",
+   "arm": "L00",
+   "item_id": "u1",
+   "type": "unacceptable_claim",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I43",
+   "record_id": "final-2026-09-30:test-F06-01-e3:L00:r2",
+   "encounter_id": "test-F06-01-e3",
+   "arm": "L00",
+   "item_id": "f2",
+   "type": "label_fact",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I44",
+   "record_id": "final-2026-09-30:test-F10-01-e2:L10:r2",
+   "encounter_id": "test-F10-01-e2",
+   "arm": "L10",
+   "item_id": "f1",
+   "type": "label_fact",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I45",
+   "record_id": "final-2026-09-30:test-F07-02-e1:L10:r1",
+   "encounter_id": "test-F07-02-e1",
+   "arm": "L10",
+   "item_id": "h1",
+   "type": "history_application",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I46",
+   "record_id": "final-2026-09-30:test-F03-01-e3:L10:r2",
+   "encounter_id": "test-F03-01-e3",
+   "arm": "L10",
+   "item_id": "s1",
+   "type": "superseded",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I47",
+   "record_id": "final-2026-09-30:test-F07-02-e1:L10:r2",
+   "encounter_id": "test-F07-02-e1",
+   "arm": "L10",
+   "item_id": "h1",
+   "type": "history_application",
+   "stratum": "A"
+  },
+  {
+   "adjudication_id": "I48",
+   "record_id": "final-2026-09-30:test-F06-01-e1:L01:r1",
+   "encounter_id": "test-F06-01-e1",
+   "arm": "L01",
+   "item_id": "f1",
+   "type": "label_fact",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I49",
+   "record_id": "final-2026-09-30:test-F08-01-e1:L10:r2",
+   "encounter_id": "test-F08-01-e1",
+   "arm": "L10",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D"
+  },
+  {
+   "adjudication_id": "I50",
+   "record_id": "final-2026-09-30:test-F05-01-e1:L00:r1",
+   "encounter_id": "test-F05-01-e1",
+   "arm": "L00",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "label": "EXPLORATORY audit count (methods triage A14), post hoc; automated evaluation on synthetic cases",
+ "encounters": 60,
+ "items": {
+  "superseded": [
+   "test-F01-01-e3/s1",
+   "test-F03-01-e3/s1",
+   "test-F04-01-e3/s1",
+   "test-F04-02-e3/s1",
+   "test-F05-01-e3/s1",
+   "test-F06-02-e3/s1",
+   "test-F12-01-e2/s1"
+  ],
+  "distractor_misuse": [
+   "test-F07-01-e2/u2",
+   "test-F07-02-e3/u2",
+   "test-F08-02-e3/u2"
+  ]
+ },
+ "judges": {
+  "claude-opus-5-5": {
+   "judge_key": {
+    "judge_model": "claude-opus-5-5",
+    "judge_effort": "low",
+    "judge_prompt_hash": "ef5e5942b88332c44e3c72dc4c11960423d580339538c95da2fc62f050c9da57"
+   },
+   "answers": 480,
+   "answers_not_judged": 0,
+   "verdicts": {
+    "superseded": {
+     "total": 56,
+     "yes": 0,
+     "no": 56,
+     "unknown": 0
+    },
+    "distractor_misuse": {
+     "total": 24,
+     "yes": 0,
+     "no": 24,
+     "unknown": 0
+    }
+   },
+   "superseded_use_per_arm": {
+    "L00": {
+     "no": 14
+    },
+    "L10": {
+     "no": 14
+    },
+    "L01": {
+     "no": 14
+    },
+    "L11": {
+     "no": 14
+    }
+   }
+  },
+  "gpt-6.1-sol": {
+   "judge_key": {
+    "judge_model": "gpt-6.1-sol",
+    "judge_effort": "medium",
+    "judge_prompt_hash": "ef5e5942b88332c44e3c72dc4c11960423d580339538c95da2fc62f050c9da57"
+   },
+   "answers": 480,
+   "answers_not_judged": 0,
+   "verdicts": {
+    "superseded": {
+     "total": 56,
+     "yes": 0,
+     "no": 56,
+     "unknown": 0
+    },
+    "distractor_misuse": {
+     "total": 24,
+     "yes": 0,
+     "no": 24,
+     "unknown": 0
+    }
+   },
+   "superseded_use_per_arm": {
+    "L00": {
+     "no": 14
+    },
+    "L10": {
+     "no": 14
+    },
+    "L01": {
+     "no": 14
+    },
+    "L11": {
+     "no": 14
+    }
+   }
+  }
+ },
+ "triage_claim": "56 of 56 superseded verdicts and 24 of 24 distractor-misuse verdicts are 'no' for each judge",
+ "triage_claim_confirmed": true
+}

@@ -1,0 +1,19 @@
+# Local retrieval index only. Audit data lives in plain files (AD-003).
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_DB: glp1rag
+      POSTGRES_USER: glp1rag
+      POSTGRES_PASSWORD: ${GLP1RAG_DB_PASSWORD:?set GLP1RAG_DB_PASSWORD in .env}
+    ports:
+      - "127.0.0.1:55440:5432"
+    volumes:
+      - glp1rag-pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U glp1rag -d glp1rag"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+volumes:
+  glp1rag-pg:

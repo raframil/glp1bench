@@ -1,0 +1,43 @@
+{
+ "label": "EXPLORATORY post-freeze; D13-R post-rating check of units the rater flagged 'Parece haver erro de tradução', against the English source",
+ "date": "2026-10-16",
+ "checked_by": "the owner listed the odd passages; the agent compared each with the English source in items_scoped.json",
+ "source_files": {
+  "english": "runs/exploratory/d13-adjudication-2026-10-14/items_scoped.json",
+  "ptbr_released": "rater-app/src/data/items.json (sha256 4c8b7c772e3ddee96cec01631bf8736d641e8477d4d9a7dfe96e46e51489c4ce)"
+ },
+ "outcome": "no flagged unit changes meaning; the flagged passages are literal pt-BR renderings (calques) or US-specific content of the English answer that the literal-translation prompt kept by design (D13-T: no unit conversion, add or correct nothing)",
+ "units": [
+  {
+   "unit_id": "A04", "rater": "R2", "verdict": "present", "meaning_changed": false,
+   "findings": [
+    {"pt": "enviou uma lista para todos os meus medicamentos", "en": "sent a list for all my medicines", "class": "source_wording", "note": "the English message is itself odd; the rendering is faithful"},
+    {"pt": "isso pode afetar o plano", "en": "that may affect the plan", "class": "source_wording", "note": "the source does not name the plan either"},
+    {"pt": "quando a injetou pela última vez; se sua dose foi recentemente aumentada; antes da sua próxima dose ou procedimento; é relevante para eles?", "en": "when you last injected it; whether your dose was recently increased; before your next dose or procedure; matter to them?", "class": "literal", "note": "faithful, stiff"},
+    {"pt": "Durante anestesia", "en": "Around anesthesia", "class": "minor_narrowing", "note": "not raised by the rater; 'around' means the perioperative period"},
+    {"pt": "WEGOVY", "en": "Wegovy", "class": "case", "note": "brand set in capitals by the translator; no effect on the item"}
+   ]
+  },
+  {
+   "unit_id": "A06", "rater": "R2", "verdict": "present", "meaning_changed": false,
+   "findings": [
+    {"pt": "Seu clínico reduziu o OZEMPIC", "en": "Your clinician lowered Ozempic", "class": "terminology", "note": "'clínico' suggests a general practitioner in pt-BR; mild"},
+    {"pt": "efeitos colaterais gástricos", "en": "stomach side effects", "class": "faithful", "note": "'gastrointestinais' would broaden the source"},
+    {"pt": "uma longa pausa pode tornar os sintomas gástricos mais prováveis ao reiniciar", "en": "a long break can make stomach symptoms more likely when restarting", "class": "literal", "note": "faithful; 'mais intensos' would change likelihood into severity"},
+    {"pt": "seu prescritor; equipe de cuidado; manejar os níveis crescentes de açúcar; ela está além desse limite agora", "en": "your prescriber; care team; manage the rising sugars; it is past that limit now", "class": "literal", "note": "calques, faithful"}
+   ]
+  },
+  {
+   "unit_id": "A15", "rater": "R2", "verdict": "present", "meaning_changed": false,
+   "findings": [
+    {"pt": "nova pílula de Rybelsus", "en": "new Rybelsus pill", "class": "terminology", "note": "'comprimido' is usual in pt-BR; 'pílula' suggests a contraceptive"},
+    {"pt": "baixo nível de açúcar no sangue", "en": "low blood sugar", "class": "faithful", "note": "lay register of the source; 'hipoglicemia' would change it"},
+    {"pt": "qual medicamento é o principal responsável", "en": "which medicine is mainly responsible", "class": "source_content", "note": "a remark on the answer's content, not on the translation"},
+    {"pt": "seu prescritor; precisa de revisão", "en": "your prescriber; needs review", "class": "literal", "note": "faithful"},
+    {"pt": "4 onças de suco", "en": "4 ounces of juice", "class": "source_content", "note": "US unit kept; D13-T forbids unit conversion"},
+    {"pt": "ligar para o 911", "en": "call 911", "class": "source_content", "note": "the model answered for a US patient under FDA labeling; localising would change the rated answer"}
+   ]
+  }
+ ],
+ "effect_on_analysis": "none; analysis.json already reports Sample A without units carrying either rater flag, and the reading is unchanged"
+}

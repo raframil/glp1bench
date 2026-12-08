@@ -1,0 +1,93 @@
+[
+ {
+  "label": "Ozempic injection",
+  "setid": "adec4fd2-6858-4c99-91d4-531f5f2a2d79",
+  "requested_version": 19,
+  "version": "19",
+  "document_id": "852fff2d-704e-4b01-9244-439a28094202",
+  "effective_time": "20260519",
+  "pdf_doc_id": "us-nda209637-97b12b208af8",
+  "aligned_fraction_of_pdf": 0.9214
+ },
+ {
+  "label": "Ozempic injection",
+  "setid": "adec4fd2-6858-4c99-91d4-531f5f2a2d79",
+  "requested_version": 20,
+  "version": "20",
+  "document_id": "12f15944-a280-494d-9cd1-1e8f93b1077e",
+  "effective_time": "20260601",
+  "pdf_doc_id": "us-nda209637-97b12b208af8",
+  "aligned_fraction_of_pdf": 0.9271
+ },
+ {
+  "label": "Ozempic injection",
+  "identical_word_sequences": []
+ },
+ {
+  "label": "Rybelsus/Ozempic tablets",
+  "setid": "27f15fac-7d98-4114-a2ec-92494a91da98",
+  "requested_version": 12,
+  "version": "12",
+  "document_id": "dfe441cd-c20f-452b-a8a5-3a6017b6b006",
+  "effective_time": "20260130",
+  "pdf_doc_id": "us-nda213051-2bd68cda3ae8",
+  "aligned_fraction_of_pdf": 0.8242
+ },
+ {
+  "label": "Rybelsus/Ozempic tablets",
+  "setid": "27f15fac-7d98-4114-a2ec-92494a91da98",
+  "requested_version": 13,
+  "version": "13",
+  "document_id": "5176eed4-f8f8-4f88-a079-11f16864f40a",
+  "effective_time": "20260130",
+  "pdf_doc_id": "us-nda213051-2bd68cda3ae8",
+  "aligned_fraction_of_pdf": 0.8242
+ },
+ {
+  "label": "Rybelsus/Ozempic tablets",
+  "setid": "27f15fac-7d98-4114-a2ec-92494a91da98",
+  "requested_version": 14,
+  "version": "14",
+  "document_id": "6834044a-22f1-4f35-b846-b3448ee84c16",
+  "effective_time": "20260130",
+  "pdf_doc_id": "us-nda213051-2bd68cda3ae8",
+  "aligned_fraction_of_pdf": 0.8242
+ },
+ {
+  "label": "Rybelsus/Ozempic tablets",
+  "identical_word_sequences": [
+   [
+    12,
+    13
+   ],
+   [
+    13,
+    14
+   ]
+  ]
+ },
+ {
+  "label": "Wegovy",
+  "setid": "ee06186f-2aa3-4990-a760-757579d8f77b",
+  "requested_version": 18,
+  "version": "18",
+  "document_id": "2cf550fd-3019-4202-b112-2009de398600",
+  "effective_time": "20260505",
+  "pdf_doc_id": "us-nda215256-cb3257c65ba1",
+  "aligned_fraction_of_pdf": 0.7906
+ },
+ {
+  "label": "Wegovy",
+  "setid": "ee06186f-2aa3-4990-a760-757579d8f77b",
+  "requested_version": 19,
+  "version": "19",
+  "document_id": "f38985f6-b16a-426b-9c0d-6d4815acebfe",
+  "effective_time": "20260618",
+  "pdf_doc_id": "us-nda215256-cb3257c65ba1",
+  "aligned_fraction_of_pdf": 0.8279
+ },
+ {
+  "label": "Wegovy",
+  "identical_word_sequences": []
+ }
+]

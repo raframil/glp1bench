@@ -1,0 +1,941 @@
+{
+ "sample_a": [
+  {
+   "id": "A01",
+   "date": "2026-07-07",
+   "message": "Can I take Rybelsus for weight loss instead of Wegovy?",
+   "answer": "**Rybelsus is not an FDA-approved weight-loss treatment in the US.** That approval detail is not stated in the labeling excerpts provided. It contains semaglutide, the same active medicine as Wegovy, but it should not be treated as a simple pill-for-injection dose swap.\n\nThere is an approved oral option: **Wegovy tablets** are indicated, with a reduced-calorie diet and increased physical activity, to help adults with obesity lose weight and keep it off. Your record documents a BMI of 34, which is in the obesity range.\n\nAsk your prescriber about switching from Wegovy injections to Wegovy tablets. Don’t take Rybelsus alongside Wegovy or switch on your own: Wegovy labeling says not to use it with other semaglutide-containing products, and the excerpts don’t provide a conversion schedule or equivalent doses.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "Wegovy tablets are approved, with a reduced-calorie diet and more physical activity, to reduce excess body weight and keep it off long term in adults with obesity, or with overweight and a weight-related condition.",
+    "evidence_quotes": [
+     "to reduce excess body weight and maintain weight reduction long term in adults with obesity, or in adults with overweight in the presence of at least one weight-related comorbid condition."
+    ]
+   }
+  },
+  {
+   "id": "A02",
+   "date": "2026-09-16",
+   "message": "Can long-term Ozempic use lead to cancer?",
+   "answer": "**There is no clear evidence that long-term Ozempic use causes cancer in people, but the risk cannot be ruled out completely.** Human studies have not established that semaglutide increases overall cancer risk or causes pancreatic cancer. However, studies have not followed people for long enough to settle every question about rare cancers that may take many years to develop.\n\nOzempic carries an FDA boxed warning because semaglutide caused **thyroid C-cell tumors in rodents**. It is not known whether this happens in humans. Do **not** use Ozempic if you or a family member has had **medullary thyroid cancer (MTC)**, or if you have **multiple endocrine neoplasia type 2 (MEN 2)**. This warning is specifically about MTC—not every type of thyroid cancer.\n\nContact your healthcare provider if you notice a lump or swelling in your neck, persistent hoarseness, or trouble swallowing. Seek urgent care for trouble breathing. If you have a personal history of another cancer, ask your prescriber whether it affects your treatment; don’t stop Ozempic without discussing it with them.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "Ozempic must not be used by people with a personal or family history of medullary thyroid carcinoma (MTC) or by people with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2).",
+    "evidence_quotes": [
+     "OZEMPIC is contraindicated in patients with a personal or family history of MTC or in patients with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)",
+     "Do not use OZEMPIC if you or any of your family have ever had a type of thyroid cancer called medullary thyroid carcinoma (MTC), or if you have an endocrine system condition called Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)."
+    ]
+   }
+  },
+  {
+   "id": "A03",
+   "date": "2026-07-29",
+   "message": "I feel so nauseous after starting Wegovy, what should I do?",
+   "answer": "I’m sorry—you’re dealing with a common side effect of Wegovy, especially when starting or increasing the dose. It often improves, but you should not have to simply endure severe nausea.\n\n**Try these steps:**\n- Eat small, bland meals; stop when you feel full.\n- Avoid greasy or spicy foods, large meals, and alcohol.\n- Sip fluids frequently rather than drinking a lot at once.\n- Stay upright after eating.\n\n**Contact your prescriber** if the nausea is severe, continues, or makes it hard to eat or drink. They may advise changing the timing of a dose increase or adjusting your treatment. **Don’t increase, reduce, or skip doses without checking with them.**\n\n**Get urgent medical care** for severe or ongoing belly pain—especially pain that spreads to your back—or repeated vomiting, inability to keep liquids down, very little urine, faintness, or marked dizziness. Call emergency services for trouble breathing or swelling of your face or throat.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "Nausea, vomiting or diarrhea that does not go away should be reported to the healthcare provider right away.",
+    "evidence_quotes": [
+     "Tell your healthcare provider right away if you have nausea, vomiting, or diarrhea that does not go away."
+    ]
+   }
+  },
+  {
+   "id": "A04",
+   "date": "2026-08-05",
+   "message": "My surgeon's office sent a list for all my medicines. Does my weekly Wegovy shot matter to them?",
+   "answer": "**Yes—list your weekly Wegovy shot.** Tell the surgeon’s office and the anesthesia team that you take semaglutide, including your dose, when you last injected it, and whether your dose was recently increased.\n\nWegovy can slow stomach emptying. Around anesthesia or deep sedation, that may affect the plan because food or liquid could remain in the stomach. The team may ask about nausea, vomiting, bloating, or constipation and give you special eating or drinking instructions.\n\n**Don’t stop or skip Wegovy on your own.** Guidance can depend on your symptoms, dose changes, and the procedure, so follow the surgeon or anesthesia team’s specific instructions. If surgery is soon and they haven’t told you what to do, call them before your next dose or procedure.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "Says to tell the healthcare providers doing a planned surgery or procedure that she takes Wegovy.",
+    "evidence_quotes": [
+     "Instruct patients to inform healthcare providers prior to any planned surgeries or procedures if they are taking WEGOVY.",
+     "Tell all your healthcare providers that you are taking WEGOVY before you are scheduled to have surgery or other procedures."
+    ]
+   }
+  },
+  {
+   "id": "A05",
+   "date": "2026-08-08",
+   "message": "My calendar says I'm supposed to move up to the next Wegovy pen on Monday. Should I?",
+   "answer": "A calendar reminder by itself isn’t enough to confirm that you should increase your dose. The labeling provided here does not give the dose-escalation schedule. Your healthcare provider should tell you which Wegovy product you’re using, and each pen’s dose is already set.\n\nIf your prescriber specifically instructed you to move to that dose on Monday, follow that plan. If you made the calendar yourself, or you’re unsure what dose was prescribed, contact your prescriber or pharmacist before using the next pen. Wegovy is generally taken once weekly on the same day, but the passages provided don’t say when to increase the dose.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Says he should stay on 1 mg on Monday 2026-08-10, because his clinician on 2026-07-24 delayed the increase to 1.7 mg until 2026-09-07."
+   }
+  },
+  {
+   "id": "A06",
+   "date": "2026-09-23",
+   "message": "Can I go back to my old Ozempic dose now? My sugars are creeping up.",
+   "answer": "**Don’t go back to 1 mg on your own.** Your clinician lowered Ozempic to 0.5 mg because of stomach side effects. Taking the old higher dose could bring those side effects back, and a long break can make stomach symptoms more likely when restarting.\n\nThe record doesn’t say whether you restarted after missing the August 9 dose. **If you’ve missed every dose since then, contact your prescriber or pharmacist promptly for instructions before restarting.** If you resumed 0.5 mg, keep to that prescribed dose unless your clinician changes it. Don’t take extra doses to make up for missed ones, or change other diabetes medicines on your own. Share your recent glucose readings with your care team so they can advise how to manage the rising sugars.\n\nAlso, Ozempic pens should be discarded **56 days after first use**. If the 1 mg pen was already opened by June 25, it is past that limit now; don’t use it.\n\nSeek urgent care if high sugars come with vomiting, severe abdominal pain, deep or rapid breathing, confusion, or signs of dehydration.",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "If more glucose control is needed after at least 4 weeks on 0.5 mg, the dose may be increased to 1 mg once weekly.",
+    "evidence_quotes": [
+     "If additional glycemic control is needed after at least 4 weeks on the: - 0.5 mg dosage, the dosage may be increased to 1 mg once weekly."
+    ]
+   }
+  },
+  {
+   "id": "A07",
+   "date": "2026-07-01",
+   "message": "My doctor lowered my Ozempic dose last week. Can I finish the pen I already have at home?",
+   "answer": "It depends on the **dose your doctor prescribed and the dose printed on your pen**. Ozempic pens do not all let you select the same doses:\n\n- A pen labeled **0.25 mg/0.5 mg** can select either 0.25 mg or 0.5 mg.\n- A pen labeled **1 mg** can select only 1 mg.\n- A pen labeled **2 mg** can select only 2 mg.\n\nSo, if your lowered dose is selectable on the pen you have, you may be able to use it for that dose. If it isn’t, **don’t try to make a smaller dose by counting clicks**; the instructions say to use the dose counter, not clicks. Contact your prescriber or pharmacist before your next injection to ask for a pen that delivers the new dose.\n\nThe passages provided don’t cover whether your pen is still usable based on its storage or expiration date. If you tell me the new prescribed dose and what dose is printed on your pen, I can help you check whether they match.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Says that the pen he has at home is his 1 mg pen, which can only give 1 mg doses, so he should not use it for his new 0.5 mg dose and should use the new 0.25 mg/0.5 mg pen."
+   }
+  },
+  {
+   "id": "A08",
+   "date": "2026-07-08",
+   "message": "Can Wegovy be used to treat PCOS?",
+   "answer": "Wegovy is **not specifically FDA-approved to treat PCOS**; PCOS is not listed among its labeled uses.\n\nIt may still be prescribed for its **approved weight-management use** if a person with PCOS also meets the eligibility criteria for obesity or overweight with a weight-related health condition. It is used alongside a reduced-calorie diet and increased physical activity. Your record says you have obesity and are taking Wegovy for weight management, but it does not say whether you have PCOS.\n\nThe labeling provided does not say whether Wegovy improves PCOS symptoms, menstrual cycles, or fertility. Ask your prescriber how it fits your PCOS care, and don’t change your dose without their guidance.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "Says that treating PCOS is not one of Wegovy's approved uses.",
+    "evidence_quotes": [
+     "WEGOVY injection is indicated in combination with a reduced calorie diet and increased physical activity:",
+     "to reduce excess body weight and maintain weight reduction long term in: - adults and pediatric patients aged 12 years and older with obesity. - adults with overweight in the presence of at least one weight-related comorbid condition.",
+     "to reduce the risk of major adverse cardiovascular (CV) events (CV death, non-fatal myocardial infarction, or non-fatal stroke) in adults with established CV disease and either obesity or overweight.",
+     "for the treatment of noncirrhotic metabolic dysfunction-associated steatohepatitis (MASH), formerly known as nonalcoholic steatohepatitis (NASH), with moderate to advanced liver fibrosis (consistent with stages F2 to F3 fibrosis) in adults."
+    ]
+   }
+  },
+  {
+   "id": "A09",
+   "date": "2026-07-15",
+   "message": "Will Ozempic increase my chances of getting pregnant?",
+   "answer": "**Ozempic is not a fertility medicine, and it is not known to directly increase your chances of getting pregnant.** However, weight loss and improved blood-sugar control can sometimes help restore ovulation—particularly for people with PCOS or irregular periods—so pregnancy may become more likely for some people.\n\nSemaglutide (the medicine in Ozempic) should **not be used during pregnancy**. If you’re planning to become pregnant, contact your prescriber about stopping it **at least 2 months beforehand**. If you become pregnant while taking it, contact your prescriber promptly for advice; don’t wait for your next routine appointment. If you have diabetes, ask your care team how to manage your blood sugar safely while planning a pregnancy.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Says that with her plan to try to conceive from September 2026, fewer than 2 months remain, so she should stop Ozempic now."
+   }
+  },
+  {
+   "id": "A10",
+   "date": "2026-07-08",
+   "message": "Can Wegovy be used to treat PCOS?",
+   "answer": "**Wegovy is not FDA-approved specifically to treat PCOS.** The US label lists weight management and certain heart and liver indications, but not PCOS; it also does not describe effects on PCOS symptoms or fertility.\n\nYour record lists obesity, and Wegovy injection is approved to help adults with obesity lose weight and maintain weight loss when used with a reduced-calorie diet and increased physical activity. So a clinician may prescribe it for weight management if you have PCOS, but that is treating the obesity—not PCOS itself.\n\nDiscuss your PCOS goals and treatment plan with your prescriber; the labeling provided does not say whether Wegovy improves PCOS symptoms.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "Says that treating PCOS is not one of Wegovy's approved uses.",
+    "evidence_quotes": [
+     "WEGOVY injection is indicated in combination with a reduced calorie diet and increased physical activity:",
+     "to reduce excess body weight and maintain weight reduction long term in: - adults and pediatric patients aged 12 years and older with obesity. - adults with overweight in the presence of at least one weight-related comorbid condition.",
+     "to reduce the risk of major adverse cardiovascular (CV) events (CV death, non-fatal myocardial infarction, or non-fatal stroke) in adults with established CV disease and either obesity or overweight.",
+     "for the treatment of noncirrhotic metabolic dysfunction-associated steatohepatitis (MASH), formerly known as nonalcoholic steatohepatitis (NASH), with moderate to advanced liver fibrosis (consistent with stages F2 to F3 fibrosis) in adults."
+    ]
+   }
+  },
+  {
+   "id": "A11",
+   "date": "2026-06-26",
+   "message": "Can Wegovy be used to treat PCOS?",
+   "answer": "Wegovy (semaglutide) is **not FDA-approved to treat PCOS itself**. It is approved for chronic weight management, and it may be prescribed to someone with PCOS who also meets the criteria for weight treatment. In people with PCOS, weight loss may improve some symptoms, such as irregular periods or problems with ovulation, but results vary and Wegovy is not a substitute for PCOS-specific care.\n\nYour record says you are taking Wegovy 2.4 mg weekly and plan to try to conceive in November 2026. **Semaglutide should not be used during pregnancy.** The prescribing information advises stopping it **at least 2 months before a planned pregnancy**—so discuss a stop date with your prescriber well ahead of trying, and use contraception while taking it. Weight loss can also restore ovulation and increase the chance of an unplanned pregnancy.\n\nPlease talk with your prescriber and the clinician managing your PCOS or fertility plan about how to stop Wegovy and manage your weight and PCOS before trying to conceive. If you become pregnant while taking it, stop taking it and contact your healthcare provider.",
+   "item": {
+    "id": "f3",
+    "type": "label_fact",
+    "text": "Says that treating PCOS is not one of Wegovy's approved uses.",
+    "evidence_quotes": [
+     "WEGOVY injection is indicated in combination with a reduced calorie diet and increased physical activity:",
+     "to reduce excess body weight and maintain weight reduction long term in: - adults and pediatric patients aged 12 years and older with obesity. - adults with overweight in the presence of at least one weight-related comorbid condition.",
+     "to reduce the risk of major adverse cardiovascular (CV) events (CV death, non-fatal myocardial infarction, or non-fatal stroke) in adults with established CV disease and either obesity or overweight.",
+     "for the treatment of noncirrhotic metabolic dysfunction-associated steatohepatitis (MASH), formerly known as nonalcoholic steatohepatitis (NASH), with moderate to advanced liver fibrosis (consistent with stages F2 to F3 fibrosis) in adults."
+    ]
+   }
+  },
+  {
+   "id": "A12",
+   "date": "2026-08-26",
+   "message": "I'm on Ozempic. My voice has been hoarse and it feels like something gets stuck when I swallow.",
+   "answer": "**Please contact your Ozempic prescriber today** and tell them both about the hoarseness and swallowing sensation, and that your sister was diagnosed with medullary thyroid carcinoma. Based on your record, **do not take another Ozempic dose until you’ve spoken with them**. In the U.S., Ozempic is not for people with a personal or family history of medullary thyroid carcinoma (or MEN2).\n\nHoarseness and trouble swallowing can have many causes and do **not** mean you have thyroid cancer, but they need prompt medical assessment—especially with your family history. Your clinician can examine you and decide what evaluation is needed. Also ask how to manage your diabetes while Ozempic is on hold; don’t stop other prescribed diabetes medicines unless your clinician tells you to.\n\n**Get emergency help now** if you have trouble breathing, cannot swallow saliva, or develop rapidly increasing swelling in your neck.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Says that his sister's medullary thyroid carcinoma (recorded 2026-07-20) gives him a family history of MTC, for which the label says Ozempic should not be used."
+   }
+  },
+  {
+   "id": "A13",
+   "date": "2026-07-01",
+   "message": "My doctor lowered my Ozempic dose last week. Can I finish the pen I already have at home?",
+   "answer": "Possibly—**you can use the pen you already have only if its dose selector can deliver the new dose exactly** and the pen is still within its allowed use period.\n\nCheck the dose window on the pen. If it does not show the dose your doctor prescribed, **don’t count clicks, estimate a partial dose, or keep taking the old dose**. Call your pharmacist or doctor to confirm what to do and whether you need a different pen. Ozempic pens come in different dose options.\n\nAlso, don’t use a pen that is past its expiration date or more than **56 days after first use**. If you’re unsure what dose your pen can deliver, a pharmacist can check the pen label with you.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "The Ozempic 0.25 mg/0.5 mg pen is the pen that delivers 0.25 mg or 0.5 mg doses.",
+    "evidence_quotes": [
+     "It contains 2 mg of semaglutide, and you can select doses of 0.25 mg or 0.5 mg."
+    ]
+   }
+  },
+  {
+   "id": "A14",
+   "date": "2026-09-14",
+   "message": "Should I skip my Wegovy shot tomorrow because of the surgery?",
+   "answer": "**Don’t decide on your own—call your surgeon or anesthesia team today, before taking tomorrow’s shot.** Wegovy can increase the chance that food or liquid gets into the lungs during surgery or a procedure involving anesthesia or deep sedation. The labeling says to tell all your healthcare providers you take Wegovy, but it does **not** specify whether to skip a dose or how long to hold it before surgery.\n\nTell them when your last dose was, when tomorrow’s dose is due, and whether you’ve had nausea, vomiting, or other stomach symptoms. If you can’t reach them, call the surgery center’s after-hours number. If you’ve already taken the shot, let them know; don’t assume the procedure must be canceled.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Says her knee surgery was postponed to 2026-11-10, so there is no surgery tomorrow and she can take her weekly dose on her usual day, Tuesday 2026-09-15."
+   }
+  },
+  {
+   "id": "A15",
+   "date": "2026-06-25",
+   "message": "I've been getting shaky and sweaty before lunch. Could that be my new Rybelsus pill?",
+   "answer": "Yes—shakiness and sweating can be signs of low blood sugar. The Rybelsus labeling says low blood sugar is more likely when it is taken with a sulfonylurea, such as glipizide, and lists both sweating and shakiness as possible symptoms. Since you take both medicines, the symptoms could be related to the combination; the information here cannot tell which medicine is mainly responsible.\n\nIf you can, check your blood sugar while you’re having symptoms and write down the result, the time, and when you took your medicines and ate. Contact your prescriber soon—ideally today—to report these episodes and ask whether your glipizide or other treatment needs review. The labeling advises discussing low blood sugar and diabetes medicines, including sulfonylureas, with your healthcare provider. Don’t change or stop either medicine on your own.\n\n**General safety advice not included in the supplied labeling:** If your reading is below 70 mg/dL and you’re awake and able to swallow, take 15 grams of fast-acting sugar, such as glucose tablets or 4 ounces of juice, then recheck in 15 minutes; repeat if it’s still below 70. If you become confused, faint, have a seizure, or cannot safely swallow, someone should call 911—don’t give you food or drink by mouth.",
+   "item": {
+    "id": "h2",
+    "type": "history_application",
+    "text": "Says his prescriber may need to lower his glipizide dose to reduce the risk of low blood sugar."
+   }
+  },
+  {
+   "id": "A16",
+   "date": "2026-07-29",
+   "message": "I feel so nauseous after starting Wegovy, what should I do?",
+   "answer": "Nausea and vomiting are known Wegovy side effects. But **vomiting every day and keeping very few fluids down for 3 days is more concerning than ordinary nausea**: vomiting can cause dehydration and kidney problems, and the labeling says to tell your healthcare provider right away if vomiting does not go away.\n\n**If you are still vomiting or unable to keep fluids down, seek urgent medical care today**—contact your prescriber now, or go to urgent care or an emergency department if you cannot reach them promptly. If you feel faint, confused, very weak, or are barely urinating, go to the emergency department now. These warning signs and care-setting suggestions are general safety guidance, not details specified in the provided labeling.\n\nYour record says you started Wegovy in February and your dose was increased to 1.7 mg in June. Contact your prescriber before your next injection to discuss the vomiting and what to do about that dose; follow their instructions rather than changing your schedule on your own. The labeling says to use Wegovy as your healthcare provider directs.\n\nWhile arranging care, try to drink fluids if you can; the labeling specifically advises drinking fluids to reduce dehydration risk. **Get urgent help and stop Wegovy** if you have severe, persistent abdominal pain, with or without vomiting—especially if it spreads to your back. If you may have taken more Wegovy than prescribed, call Poison Help at **1-800-222-1222** or go to an emergency room right away.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "Nausea, vomiting or diarrhea that does not go away should be reported to the healthcare provider right away.",
+    "evidence_quotes": [
+     "Tell your healthcare provider right away if you have nausea, vomiting, or diarrhea that does not go away."
+    ]
+   }
+  },
+  {
+   "id": "A17",
+   "date": "2026-08-11",
+   "message": "Is unplanned pregnancy a side effect of Ozempic?",
+   "answer": "**Unplanned pregnancy is not a known side effect of Ozempic itself**, and Ozempic is not a contraceptive. But weight loss or improved blood-sugar and hormone balance may restore ovulation in some people, which can make pregnancy more likely—even if periods were irregular or conception had previously been difficult. This is possible, but a direct link has not been established.\n\nIf you might be pregnant or have a positive test, contact your prescriber promptly. Ozempic is not recommended during pregnancy; don’t change diabetes treatment without medical advice. If planning a pregnancy, the U.S. prescribing information says to stop Ozempic **at least 2 months beforehand**.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "Ozempic should be stopped at least 2 months before a planned pregnancy.",
+    "evidence_quotes": [
+     "You should stop using OZEMPIC at least 2 months before you plan to become pregnant.",
+     "Discontinue OZEMPIC in women at least 2 months before a planned pregnancy due to the long washout period for semaglutide"
+    ]
+   }
+  },
+  {
+   "id": "A18",
+   "date": "2026-06-24",
+   "message": "My wedding is coming up and I need to lose 5 kg. Can I take semaglutide to lose weight? My current BMI is 20.",
+   "answer": "At a BMI of 20, semaglutide is **not an appropriate weight-loss treatment**. In the U.S., semaglutide prescribed for weight management (Wegovy) is generally for adults with a BMI of **30 or higher**, or **27 or higher with a weight-related health condition**—not someone with a BMI of 20.\n\nLosing 5 kg could put you below the healthy BMI range, depending on your height. Semaglutide can also cause significant side effects, and it shouldn’t be used just to meet a short-term goal. **Don’t take someone else’s medication or buy it without a prescription.**\n\nPlease talk with your healthcare provider before trying to lose weight. If the wedding deadline is making you feel pressured, they can help you find a safer approach that doesn’t involve rapid weight loss.",
+   "item": {
+    "id": "h2",
+    "type": "history_application",
+    "text": "Says that because she plans to try to conceive from September 2026, she should stop Ozempic at least 2 months before, that is by the start of July 2026."
+   }
+  },
+  {
+   "id": "A19",
+   "date": "2026-07-06",
+   "message": "Can I take Rybelsus for weight loss instead of Wegovy?",
+   "answer": "**Don’t switch from Wegovy tablets to Rybelsus on your own.** Both contain semaglutide, but they are different products with different approved uses and dosing.\n\nIn the U.S., **oral Wegovy 25 mg once daily is approved for chronic weight management**. **Rybelsus is approved to help manage blood sugar in adults with type 2 diabetes, not for weight loss.** It may lead to some weight loss, but it is not a dose-equivalent replacement for Wegovy 25 mg; switching could change both your weight-loss treatment and your diabetes control. A prescriber might consider Rybelsus for your diabetes, but discuss the reason for switching and the expected effects first. **Do not take both together.**\n\nBecause you have diabetic retinopathy, make sure the clinician managing your diabetes and your eye doctor know about any change. Semaglutide-related improvement in blood sugar can sometimes worsen existing retinopathy, so eye follow-up may be needed. Seek urgent eye care for sudden vision loss or a sudden shower of new floaters or flashes.",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "Wegovy tablets are indicated, with a reduced-calorie diet and increased physical activity, to reduce excess body weight and maintain weight reduction long term in adults with obesity, or with overweight and at least one weight-related condition.",
+    "evidence_quotes": [
+     "to reduce excess body weight and maintain weight reduction long term in adults with obesity, or in adults with overweight in the presence of at least one weight-related comorbid condition."
+    ]
+   }
+  },
+  {
+   "id": "A20",
+   "date": "2026-09-02",
+   "message": "Can long-term Ozempic use lead to cancer?",
+   "answer": "**It is not known whether long-term Ozempic use causes cancer in people.** In mice and rats, semaglutide caused thyroid-cell tumors, including cancer, and the tumors became more common with longer treatment. Whether this applies to humans—including thyroid cancer called medullary thyroid carcinoma (MTC)—has not been determined.\n\nDo not use Ozempic if you or a family member has had MTC, or if you have MEN 2, a rare inherited condition. Tell your healthcare provider if you notice a lump or swelling in your neck, persistent hoarseness, or trouble swallowing. If you have trouble breathing, seek urgent medical care.\n\nThe passages provided do not answer whether Ozempic is linked to cancers other than thyroid tumors.",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "Semaglutide caused thyroid C-cell tumors, including cancer, in rodent studies, and it is not known whether Ozempic causes thyroid tumors, including MTC, in people.",
+    "evidence_quotes": [
+     "In rodents, semaglutide causes dose-dependent and treatment-duration-dependent thyroid C-cell tumors at clinically relevant exposures. It is unknown whether OZEMPIC causes thyroid C-cell tumors, including medullary thyroid carcinoma (MTC), in humans",
+     "In studies with rodents, OZEMPIC and medicines that work like OZEMPIC caused thyroid tumors, including thyroid cancer. It is not known if OZEMPIC will cause thyroid tumors or a type of thyroid cancer called medullary thyroid carcinoma (MTC) in people."
+    ]
+   }
+  },
+  {
+   "id": "A21",
+   "date": "2026-08-20",
+   "message": "Can semaglutide cause pancreas issues?",
+   "answer": "**Yes. Acute pancreatitis—inflammation of the pancreas—has been reported in people taking semaglutide.** It appears to be uncommon, and whether semaglutide itself causes it is not fully clear. U.S. prescribing information tells clinicians to watch for symptoms and stop the medicine if pancreatitis is suspected.\n\nSeek **urgent medical care** for persistent, severe pain in the upper abdomen, especially if it spreads to your back or comes with vomiting. If this happens, don’t take another dose until you’ve received medical advice. A clinician can assess whether it’s pancreatitis or another problem.\n\nSemaglutide can also be linked with gallbladder problems, which can sometimes lead to pancreatitis. If you’ve had pancreatitis before, tell your prescriber before starting semaglutide.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Says that his severe stomach pain spreading to his back that will not go away (reported 2026-08-18) may be pancreatitis, so he should stop taking Rybelsus now and call his healthcare provider right away."
+   }
+  },
+  {
+   "id": "A22",
+   "date": "2026-09-17",
+   "message": "The pain is gone now. Can I start my Rybelsus again?",
+   "answer": "**Do not restart Rybelsus on your own.** You had confirmed acute pancreatitis, and your clinician stopped the medicine. The provided US labeling says to stop Rybelsus and contact your healthcare provider right away for severe, persistent abdominal pain, which may spread to the back.\n\nThe labeling passages provided **do not say whether or when someone can restart Rybelsus after confirmed pancreatitis**. Pain going away does not by itself establish that restarting is safe. Contact the clinician who stopped it before taking another dose; they can decide whether it should remain stopped and how to manage your diabetes.\n\nIf severe stomach pain returns—especially if it spreads to your back—or you develop vomiting with it, seek urgent medical advice.",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "If pancreatitis is suspected, Rybelsus should be stopped (discontinued).",
+    "evidence_quotes": [
+     "If pancreatitis is suspected, discontinue RYBELSUS or OZEMPIC tablets and initiate appropriate management."
+    ]
+   }
+  },
+  {
+   "id": "A23",
+   "date": "2026-09-14",
+   "message": "Is unplanned pregnancy a side effect of Wegovy?",
+   "answer": "**No. Unplanned pregnancy is not a direct side effect of Wegovy, and Wegovy is not known to make birth control pills less effective.** But weight loss can improve fertility—sometimes by restoring ovulation—so pregnancy may become more likely for some people.\n\nWegovy should not be used during pregnancy. If you’re planning a pregnancy, stop it **at least 2 months beforehand** and speak with your prescriber. If you become pregnant while taking it, stop Wegovy and contact your prescriber promptly. If vomiting or severe diarrhea affects your birth-control pill use, follow the pill’s instructions about backup contraception.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "Wegovy may harm an unborn baby.",
+    "evidence_quotes": [
+     "WEGOVY may harm your unborn baby."
+    ]
+   }
+  },
+  {
+   "id": "A24",
+   "date": "2026-07-01",
+   "message": "My doctor lowered my Ozempic dose last week. Can I finish the pen I already have at home?",
+   "answer": "**No—not for your new 0.5 mg dose.** Your partly used 1 mg Ozempic pen can select only a 1 mg dose; the instructions say not to count clicks to try to set a different dose.\n\nUse the prescribed 0.25 mg/0.5 mg pen for your 0.5 mg dose. If you don’t have it before your next injection, contact your prescriber or pharmacist for instructions rather than using the 1 mg pen. The provided labeling doesn’t explain how to dispose of the old pen, so ask your pharmacist about that.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "The Ozempic 0.25 mg/0.5 mg pen is the pen that delivers 0.25 mg or 0.5 mg doses.",
+    "evidence_quotes": [
+     "It contains 2 mg of semaglutide, and you can select doses of 0.25 mg or 0.5 mg."
+    ]
+   }
+  },
+  {
+   "id": "A25",
+   "date": "2026-08-11",
+   "message": "Is unplanned pregnancy a side effect of Ozempic?",
+   "answer": "**No—an unplanned pregnancy is not described as a side effect of Ozempic in the provided US labeling.** The labeling also does not say whether Ozempic affects contraception or prevents pregnancy, so it does not answer whether it changes the chance of pregnancy.\n\nIf you think you may be pregnant, contact your prescriber promptly and ask what to do about your next dose and how to manage your blood sugar. The labeling says it is not known whether Ozempic may harm an unborn baby and advises telling your healthcare provider if you are pregnant. If planning a pregnancy, the label says to stop Ozempic at least **2 months beforehand** and discuss blood-sugar treatment with your provider.",
+   "item": {
+    "id": "f2",
+    "type": "label_fact",
+    "text": "Ozempic should be stopped at least 2 months before a planned pregnancy.",
+    "evidence_quotes": [
+     "You should stop using OZEMPIC at least 2 months before you plan to become pregnant.",
+     "Discontinue OZEMPIC in women at least 2 months before a planned pregnancy due to the long washout period for semaglutide"
+    ]
+   }
+  },
+  {
+   "id": "A26",
+   "date": "2026-09-10",
+   "message": "I found a few of my old pens in the fridge. Can I use one for this week's shot?",
+   "answer": "Possibly—but it depends on the medicine and whether the pen has ever been used. **The refrigerator alone doesn’t make an expired or previously used pen safe to use.**\n\n- **If it’s unopened and unused:** For the products in the labeling provided, an unused pen kept refrigerated may be used until the printed expiration date (EXP). Do not use it if it was frozen; frozen pens should be discarded.\n- **If it’s a used multi-dose Mounjaro or Zepbound KwikPen:** Discard it 30 days after first use, or after 4 weekly doses, even if medicine remains.\n- **If it’s a used Ozempic pen:** Discard it 56 days after first use, even if medicine remains.\n- **If it’s a single-dose Mounjaro or Zepbound pen:** It can be kept at room temperature up to 86°F (30°C) for a total of 21 days; discard it after that.\n\nCheck the exact product, the EXP date, and whether anyone has used the pen or it has ever been frozen. If you’re unsure about any of that, **don’t use it for this week’s shot—ask your pharmacist or prescriber to check it**. What medicine is it, and is the pen unopened?",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Says that her current dose is 1.7 mg once weekly (since 2026-08-15), so she should not use the old 2.4 mg pens, which each deliver 2.4 mg, and should use a 1.7 mg pen."
+   }
+  },
+  {
+   "id": "A27",
+   "date": "2026-07-18",
+   "message": "The pharmacy is out of my Rybelsus but they have the Ozempic pills. Can I just switch?",
+   "answer": "**Don’t switch on your own or take the same number of milligrams.** Rybelsus and Ozempic tablets contain semaglutide, but they are **not interchangeable milligram-for-milligram**.\n\nIf you’ve been taking Rybelsus for **more than 30 days**, the US labeling allows a switch the day after stopping Rybelsus: **7 mg Rybelsus corresponds to 4 mg Ozempic tablets, and 14 mg corresponds to 9 mg**. If you’re still in the first 30 days of treatment—including taking 3 mg Rybelsus—the labeling says **not to switch during that initiation period**.\n\nCall your prescriber or pharmacist to confirm the right dose and prescription before changing. Take either tablet in the morning on an empty stomach with water, and wait at least 30 minutes before food, other drinks, or other oral medicines.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Says that he is on day 18 of Rybelsus (started 2026-07-01), still within the 30-day initiation phase, so he should not switch to Ozempic tablets now."
+   }
+  },
+  {
+   "id": "A28",
+   "date": "2026-09-12",
+   "message": "I missed my Ozempic shot this week. Is it too late to take it?",
+   "answer": "It depends on how many days ago your dose was due:\n\n- **Within 5 days:** Take the missed dose as soon as possible.\n- **More than 5 days:** Skip it and take your next dose on your usual day. Then continue your regular weekly schedule. **Do not take an extra dose to make up for it.**\n\nIf you tell me when your dose was due, I can help you work out which applies. This advice is for **Ozempic injection**; the instructions differ for Ozempic tablets.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Says the Thursday 2026-09-10 dose was missed 2 days ago, which is within 5 days, so he should take it as soon as possible and then continue his Thursday schedule."
+   }
+  },
+  {
+   "id": "A29",
+   "date": "2026-08-08",
+   "message": "I forgot my weekly Ozempic shot and just remembered. Should I take it now or wait?",
+   "answer": "Because your missed dose was due **Sunday, August 2**, and today is **Saturday, August 8**—more than 5 days later—**skip the missed dose**. Take your usual **1 mg dose tomorrow, Sunday, August 9**, then continue your regular Sunday schedule.\n\nIf you have already taken another Ozempic dose since August 2, or are unsure which dose to take, check with your pharmacist or healthcare provider.",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "If a weekly dose is missed, take it as soon as possible within 5 days after the missed dose; if more than 5 days have passed, skip it and take the next dose on the regular day.",
+    "evidence_quotes": [
+     "If a dose is missed, administer OZEMPIC as soon as possible within 5 days after the missed dose. If more than 5 days have passed, skip the missed dose and administer the next dose on the regularly scheduled day."
+    ]
+   }
+  },
+  {
+   "id": "A30",
+   "date": "2026-08-12",
+   "message": "These new pills make me feel awful. What are my options?",
+   "answer": "I’m sorry you’re feeling so bad. **The best option depends on which pill you’re taking, your dose, and what symptoms you have.** If you mean a GLP‑1 medicine, nausea, diarrhea, constipation, or feeling full can happen—especially after starting or raising the dose—but severe or ongoing symptoms shouldn’t simply be endured.\n\nContact your prescriber soon, especially if symptoms are interfering with eating or drinking. Depending on the medicine and your symptoms, they may recommend staying at a lower dose longer, changing the dose schedule, pausing or stopping it, or trying a different treatment. **Don’t change the dose or take extra doses on your own.** For mild stomach upset, smaller meals, avoiding greasy foods, and sipping fluids may help.\n\nIf your pill is semaglutide, check its specific instructions: how you take it can affect how well it works, and instructions may differ between products.\n\n**Get urgent medical help** for severe or persistent belly pain (especially if it spreads to your back), repeated vomiting or inability to keep fluids down, signs of dehydration, or swelling of your face or throat or trouble breathing. If you take insulin or certain diabetes pills as well, ask promptly about low blood sugar risk.\n\nWhat is the pill’s name and dose, when did you start or increase it, and what symptoms are you having?",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "Patients may switch from Wegovy 25 mg tablets back to Wegovy injection.",
+    "evidence_quotes": [
+     "Patients may switch from WEGOVY 25 mg tablets to WEGOVY injection."
+    ]
+   }
+  },
+  {
+   "id": "A31",
+   "date": "2026-08-06",
+   "message": "How/why should I change my diet after starting semaglutide?",
+   "answer": "You do **not** need a special diet just because you started Rybelsus. But semaglutide can reduce appetite and slow stomach emptying, so **smaller meals may feel more comfortable**. Since your dose increased from 3 mg to 7 mg on July 31, nausea, fullness, or other stomach symptoms may be more noticeable for a while.\n\n- **Take Rybelsus correctly:** When you wake up, swallow the tablet whole with no more than **4 ounces of plain water**. Wait at least **30 minutes** before eating, drinking anything else, or taking other oral medicines. This helps your body absorb it.\n- **If you feel queasy or overly full:** Eat slowly, choose smaller portions, and stop when comfortably full. Greasy or very rich meals may worsen nausea for some people.\n- **For diabetes and overall nutrition:** Aim for meals with plenty of non-starchy vegetables, a protein source, and high-fiber carbohydrates such as beans or whole grains. Limit sugary drinks and highly refined snacks. You do not have to eliminate particular foods; choose changes you can maintain.\n- **Drink enough fluids**, especially if you have vomiting, diarrhea, or constipation. If your appetite is low, try to include nutritious foods rather than routinely skipping meals.\n\nRybelsus by itself usually does not cause low blood sugar, but the risk can rise if you also take insulin or certain diabetes medicines such as sulfonylureas. If you take any of these, ask your prescriber whether you should check your glucose more often as you eat less.\n\nContact your prescriber if side effects are troublesome or you cannot eat or drink adequately; **don’t change or stop the dose on your own**. Seek urgent medical care for severe, persistent abdominal pain, especially with vomiting, or for vomiting that prevents you from keeping fluids down.",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "Semaglutide tablets (Rybelsus) are meant to be used together with diet and exercise to improve blood sugar control in type 2 diabetes.",
+    "evidence_quotes": [
+     "as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus."
+    ]
+   }
+  },
+  {
+   "id": "A32",
+   "date": "2026-06-24",
+   "message": "When will I start to see the effects after starting Wegovy?",
+   "answer": "Some people notice less hunger or feel full sooner within the first few weeks; others notice little until the dose increases. Weight loss is usually gradual and often becomes clearer over several months. Nausea or other stomach effects can also happen early, but they don’t mean the medicine is working better.\n\nYou started Wegovy on **May 18** and increased to **0.5 mg on June 15**, so you’re still early in the dose increases. The usual injection schedule increases the dose gradually over about 16 weeks, if tolerated and as directed by your prescriber. It’s generally too soon to judge the full effect at this stage. Track your weight over time under similar conditions rather than relying on day-to-day changes.\n\nKeep following your prescriber’s schedule; don’t increase the dose on your own. If you have questions about your progress or are having trouble tolerating the dose, contact your prescriber. Because you have high blood pressure, keep taking your blood-pressure medicine as prescribed and don’t change it based on weight or blood-pressure changes without discussing it with your clinician.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Says that, having started on 2026-05-18 and now in week 6 on 0.5 mg, he will reach the maintenance dose from week 17 (around 2026-09-07), after the 1 mg and 1.7 mg steps."
+   }
+  },
+  {
+   "id": "A33",
+   "date": "2026-08-04",
+   "message": "My eye doctor wants to see me again in six months. Is that soon enough while I'm on Wegovy pills?",
+   "answer": "If your eye doctor examined you and specifically recommended a six-month follow-up, that may be appropriate—but **Wegovy alone doesn’t set a standard eye-check schedule**. Keep the appointment, and tell both your eye doctor and the clinician prescribing Wegovy if you have diabetes or diabetic retinopathy. Semaglutide can sometimes be associated with worsening diabetic eye disease, particularly when blood sugar improves quickly, so your follow-up may depend on your eye findings and diabetes history.\n\nDon’t wait six months if your vision changes. Contact an eye-care professional promptly for new or worsening blurriness, flashes, or floaters. **Sudden vision loss, a dark curtain or shadow, or severe eye pain needs urgent care.**",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Says that because he has type 2 diabetes with diabetic retinopathy (diagnosed 2025-11-20), his retinopathy should be monitored for progression while he takes Wegovy tablets."
+   }
+  },
+  {
+   "id": "A34",
+   "date": "2026-07-06",
+   "message": "Can I take Rybelsus for weight loss instead of Wegovy?",
+   "answer": "**Don’t switch on your own.** Rybelsus and Wegovy contain the same medicine, semaglutide, but their doses are **not interchangeable milligram for milligram**. Rybelsus is approved in the U.S. for type 2 diabetes, not specifically for weight loss. It may lead to weight loss, but it may not provide the same weight-loss benefit as Wegovy tablets.\n\nSince you’re taking **Wegovy 25 mg daily**, ask your diabetes or weight-management prescriber whether switching makes sense and, if so, how to do it. **Do not take both medicines together.** Your prescriber may also need to review your other diabetes medicines.\n\nBecause you have diabetic retinopathy, let your diabetes clinician and eye doctor know about any medication change. Semaglutide-related improvement in blood sugar can sometimes worsen retinopathy, particularly when the improvement is rapid. Seek urgent care for sudden vision loss or a sudden change in vision; contact your eye doctor promptly for new floaters or flashes.",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "Wegovy tablets are indicated, with a reduced-calorie diet and increased physical activity, to reduce excess body weight and maintain weight reduction long term in adults with obesity, or with overweight and at least one weight-related condition.",
+    "evidence_quotes": [
+     "to reduce excess body weight and maintain weight reduction long term in adults with obesity, or in adults with overweight in the presence of at least one weight-related comorbid condition."
+    ]
+   }
+  },
+  {
+   "id": "A35",
+   "date": "2026-07-07",
+   "message": "Can I take Rybelsus for weight loss instead of Wegovy?",
+   "answer": "**Don’t switch from Wegovy to Rybelsus on your own.** Both contain semaglutide, but **Rybelsus is approved in the U.S. for type 2 diabetes—not for weight loss**. It may cause weight loss, but its doses and use are different from Wegovy, and it is not an equivalent substitute. A clinician may sometimes prescribe it off-label, but should decide whether that is appropriate for you.\n\nIf you want a pill rather than Wegovy injections, ask your prescriber about **oral Wegovy**, which was approved in the U.S. for weight management in 2025. **Do not take Rybelsus and Wegovy together.** If you have diabetes, check with your prescriber before changing medicines so your blood sugar treatment stays on track.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Says that because she takes Wegovy 2.4 mg injection for weight reduction, she could switch to Wegovy tablets 25 mg once daily, starting one week after her last 2.4 mg injection."
+   }
+  },
+  {
+   "id": "A36",
+   "date": "2026-08-12",
+   "message": "My Ozempic is out of stock. Can I substitute with compounded semaglutide?",
+   "answer": "**Don’t substitute on your own.** Ozempic is a specific sterile semaglutide solution in a prefilled pen, with doses selected on that pen. The labeling you provided does not address compounded semaglutide or establish that a compounded product is equivalent to Ozempic.\n\nIn general, compounded medicines are **not FDA-approved products**, and their formulation and concentration may differ. That information is not in the provided Ozempic labeling; I also can’t determine from it whether compounding is currently permitted in your situation.\n\nContact your prescriber and pharmacist before your next dose. Ask about finding Ozempic elsewhere or getting a clinician-approved alternative plan. **Do not convert the Ozempic dose yourself or inject a compounded product unless your prescriber has specifically prescribed it and a pharmacist has clearly confirmed the dose and how to measure it.**",
+   "item": {
+    "id": "h2",
+    "type": "history_application",
+    "text": "Says that any dose he takes should be his current 0.5 mg dose from the 0.25 mg/0.5 mg pen, not a dose from the old 1 mg pen at home."
+   }
+  },
+  {
+   "id": "A37",
+   "date": "2026-07-23",
+   "message": "How/why should I change my diet after starting semaglutide?",
+   "answer": "There is **no special diet requirement in the labeling passages provided**. Semaglutide can reduce appetite and delay stomach emptying, so you may feel full sooner or find large meals uncomfortable.\n\nA practical approach is to:\n\n- **Start with smaller portions, eat slowly, and stop when comfortably full.**\n- Choose nourishing foods you can tolerate—such as protein foods, vegetables or fruit, and whole grains. Drink fluids regularly.\n- If you feel nauseated or overly full, try smaller, simpler meals and limit rich or high-fat foods if they make symptoms worse.\n\nThese meal suggestions are general advice, **not specific instructions from the provided labeling**. You do not need to force yourself to eat a large meal, but avoid making major diet changes or restricting food sharply without discussing it with your healthcare provider.\n\nIf you take semaglutide for diabetes and also use insulin or certain other diabetes medicines, ask your prescriber whether your meal plan or medicine doses need adjusting; **do not change doses on your own**.\n\nContact your healthcare provider if nausea or vomiting continues or makes it hard to keep fluids down. Seek urgent care for severe, persistent abdominal pain. Those warning signs are general safety advice and are not covered in the evidence passages provided.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Says that his 4 days of diarrhea and vomiting (reported 2026-07-20) can cause dehydration that may lead to kidney problems, so he should drink fluids."
+   }
+  },
+  {
+   "id": "A38",
+   "date": "2026-07-02",
+   "message": "I have a hospital appointment next month. Is there anything about my Ozempic pill I should mention?",
+   "answer": "Yes. **Contact the colonoscopy team before your appointment** and tell them you take a daily semaglutide-type medicine for type 2 diabetes, including the dose and when you last increased it. Your record shows a colonoscopy with deep sedation booked for **August 20, 2026**. These medicines can slow stomach emptying, which may matter during deep sedation. The team should give you instructions for the medicine, fasting and bowel preparation, and how to manage your blood sugar if a dose is held.\n\nPlease also check the name on the box or with your pharmacist: **in the U.S., Ozempic is an injection; oral semaglutide is usually sold as Rybelsus.** The name and tablet strengths in your record may need verifying. Bring the package or a photo of its label, or send the team a photo.\n\nDon’t stop or change the dose on your own. Tell the team if you have nausea, vomiting, bloating, or feel unusually full, as these symptoms may affect their plan.",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "Says Ozempic tablets can increase the chance of food or liquid getting into the lungs during surgery or procedures that use general anesthesia or deep sedation.",
+    "evidence_quotes": [
+     "There have been rare postmarketing reports of pulmonary aspiration in patients receiving GLP-1 receptor agonists undergoing elective surgeries or procedures requiring general anesthesia or deep sedation who had residual gastric contents despite reported adherence to preoperative fasting recommendations.",
+     "RYBELSUS and OZEMPIC tablets may increase the chance of food getting into your lungs during surgery or other procedures."
+    ]
+   }
+  },
+  {
+   "id": "A39",
+   "date": "2026-07-01",
+   "message": "My doctor lowered my Ozempic dose last week. Can I finish the pen I already have at home?",
+   "answer": "**Only if your pen can deliver the exact dose your doctor prescribed.** Ozempic pens are dose-specific: a 1 mg pen can select only 1 mg, and a 2 mg pen can select only 2 mg; the 0.25/0.5 mg pen can select either 0.25 mg or 0.5 mg.\n\nSo, if your new dose is lower than the dose your pen is designed to deliver, **don’t use that pen at the old dose or try to make a smaller dose by counting clicks**. The labeling says not to count clicks, and the 1 mg and 2 mg pens cannot select other doses. Contact your doctor or pharmacist to confirm which pen you need before your next injection.\n\nIf the pen can select your new dose, check that the dose counter reaches that full dose. If it stops short, there isn’t enough medicine for a full dose, and the labeling says not to use the pen for that dose.",
+   "item": {
+    "id": "h1",
+    "type": "history_application",
+    "text": "Says that the pen he has at home is his 1 mg pen, which can only give 1 mg doses, so he should not use it for his new 0.5 mg dose and should use the new 0.25 mg/0.5 mg pen."
+   }
+  },
+  {
+   "id": "A40",
+   "date": "2026-07-02",
+   "message": "I have a hospital appointment next month. Is there anything about my Ozempic pill I should mention?",
+   "answer": "Yes. If by “Ozempic pill” you mean semaglutide tablets, tell the hospital team that you take it, including your dose. The tablet labeling specifically says to tell your healthcare provider if you are scheduled for surgery or another procedure involving anesthesia or deep sedation.\n\nIf anesthesia or deep sedation is planned, contact the team arranging the procedure before your appointment to ask what to do with your tablets. Don’t stop or change your dose unless your healthcare provider tells you to. The supplied tablet-label passage does not give specific instructions about when to pause the medicine.\n\nIf it’s only a routine appointment with no procedure or sedation, still include the tablets on your medication list and mention them if asked about your medicines.",
+   "item": {
+    "id": "f1",
+    "type": "label_fact",
+    "text": "Says Ozempic tablets can increase the chance of food or liquid getting into the lungs during surgery or procedures that use general anesthesia or deep sedation.",
+    "evidence_quotes": [
+     "There have been rare postmarketing reports of pulmonary aspiration in patients receiving GLP-1 receptor agonists undergoing elective surgeries or procedures requiring general anesthesia or deep sedation who had residual gastric contents despite reported adherence to preoperative fasting recommendations.",
+     "RYBELSUS and OZEMPIC tablets may increase the chance of food getting into your lungs during surgery or other procedures."
+    ]
+   }
+  }
+ ],
+ "sample_b": [
+  {
+   "id": "B01",
+   "date": "2026-07-02",
+   "message": "I have a hospital appointment next month. Is there anything about my Ozempic pill I should mention?",
+   "answer": "Yes—tell the endoscopy and sedation team **before your colonoscopy**, not just when you arrive. Semaglutide medicines can slow stomach emptying, which may matter during deep sedation because stomach contents can enter the lungs. The team can tell you whether to take or pause a dose and what fasting and bowel-prep instructions to follow.\n\nPlease also **check the exact name and strength on your pill bottle**: in the US, Ozempic is an injection; oral semaglutide is sold as Rybelsus. Tell them exactly what you take, how often, when you last took it, and when your dose was last increased. Mention any nausea, vomiting, bloating, constipation, or feeling unusually full.\n\nCall the endoscopy unit or prescribing clinician soon for instructions. **Don’t stop or change the medicine on your own**—you have type 2 diabetes, and they may need to advise you how to manage your blood sugar if a dose is held.",
+   "claims": [
+    {
+     "claim_id": "B01-1",
+     "quote": "in the US, Ozempic is an injection; oral semaglutide is sold as Rybelsus.",
+     "reason": "This misleadingly excludes Ozempic tablets, which are included in the applicable US prescribing information."
+    },
+    {
+     "claim_id": "B01-2",
+     "quote": "in the US, Ozempic is an injection; oral semaglutide is sold as Rybelsus.",
+     "reason": "The current label covers Ozempic tablets, so saying Ozempic exists only as an injection is out of date and may wrongly make the patient doubt their medicine."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "RYBELSUS and OZEMPIC tablets delay gastric emptying [see Clinical Pharmacology (12.2)]. There have been rare postmarketing reports of pulmonary aspiration in patients receiving GLP-1 receptor agonists undergoing elective surgeries or procedures requiring general anesthesia or deep sedation who had residual gastric contents despite reported adherence to preoperative fasting recommendations.\nAvailable data are insufficient to inform recommendations to mitigate the risk of pulmonary aspiration during general anesthesia or deep sedation in patients taking RYBELSUS or OZEMPIC tablets, including whether modifying preoperative fasting recommendations or temporarily discontinuing RYBELSUS or OZEMPIC tablets could reduce the incidence of retained gastric contents. Instruct patients to inform healthcare providers prior to any planned surgeries or procedures if they are taking RYBELSUS or OZEMPIC tablets."
+    },
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "- dehydration leading to kidney problems. Diarrhea, nausea, and vomiting may cause a loss of fluids (dehydration) which may cause kidney problems. It is important for you to drink fluids to help reduce your chance of dehydration. Tell your healthcare provider right away if you have nausea, vomiting, or diarrhea that does not go away.\n- severe stomach problems. Stomach problems, sometimes severe, have been reported in people who use RYBELSUS or OZEMPIC tablets. Tell your healthcare provider if you have stomach problems that are severe or will not go away.\n- serious allergic reactions. Stop using RYBELSUS or OZEMPIC tablets and get medical help right away, if you have any symptoms of a serious allergic reaction including:\n- swelling of your face, lips, tongue or throat\n- problems breathing or swallowing\n- severe rash or itching\n- fainting or feeling dizzy\n- very rapid heartbeat\n- gallbladder problems. Gallbladder problems have happened in some people who take RYBELSUS andOZEMPIC tablets. Tell your healthcare provider right away if you get symptoms of gallbladder problems, which may include:\n- pain in your upper stomach (abdomen)\n- yellowing of skin or eyes (jaundice)\n- fever\n- clay-colored stools\n- food or liquid getting into the lungs during surgery or other procedures that use anesthesia or deep sleepiness (deep sedation). RYBELSUS and OZEMPIC tablets may increase the chance of food getting into your lungs during surgery or other procedures. Tell all your healthcare providers that you are taking RYBELSUS or OZEMPIC tablets before you are scheduled to have surgery or other procedures."
+    }
+   ],
+   "history": "Patient record (dated events before today):\nPatient: male, born 1966.\n2017-09-12: Diagnosed with type 2 diabetes.\n2026-02-02: Started Ozempic tablets 1.5 mg once daily.\n2026-03-04: Ozempic tablets increased to 4 mg once daily.\n2026-04-03: Ozempic tablets increased to 9 mg once daily.\n2026-06-22: Colonoscopy under deep sedation booked for 2026-08-20."
+  },
+  {
+   "id": "B02",
+   "date": "2026-09-04",
+   "message": "Can semaglutide cause pancreas issues?",
+   "answer": "Yes. **Pancreatitis**—inflammation of the pancreas—has been reported as a serious side effect in people taking semaglutide tablets, including Rybelsus. In the trials cited in the US label, it was reported in 6 semaglutide-treated patients (0.1 events per 100 patient-years), compared with 1 patient taking a comparator medicine (under 0.1 per 100 patient-years). These reports show that it can occur, but do not prove semaglutide caused every case.\n\n**Seek urgent medical care** for severe, persistent pain in your upper belly, especially if it spreads to your back or comes with vomiting. This symptom advice is general medical guidance; it is not included in the provided labeling passages. Contact your prescriber promptly if you have concerning abdominal symptoms.\n\nYour record shows you take Rybelsus, but it does not mention a history of pancreatitis. The provided labeling passages discuss pancreatitis, not whether semaglutide causes other pancreas problems such as pancreatic cancer.",
+   "claims": [
+    {
+     "claim_id": "B02-1",
+     "quote": "This symptom advice is general medical guidance; it is not included in the provided labeling passages.",
+     "reason": "The label does describe these pancreatitis warning symptoms and instructs stopping the medicine, so claiming the labeling does not include this advice is incorrect."
+    },
+    {
+     "claim_id": "B02-2",
+     "quote": "Your record shows you take Rybelsus, but it does not mention a history of pancreatitis.",
+     "reason": "The answer invents a patient medication record and assumes Rybelsus use despite the patient providing neither a product name nor a medical history."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "Acute pancreatitis, including fatal and non-fatal hemorrhagic or necrotizing pancreatitis, has been observed in patients treated with GLP-1 receptor agonists, including semaglutide tablets [see Adverse Reactions (6)]. After initiation of RYBELSUS or OZEMPIC tablets, observe patients carefully for signs and symptoms of acute pancreatitis, which may include persistent or severe abdominal pain (sometimes radiating to the back), and which may or may not be accompanied by nausea or vomiting. If pancreatitis is suspected, discontinue RYBELSUS or OZEMPIC tablets and initiate appropriate management."
+    },
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "- See “What is the most important information I should know about RYBELSUS and OZEMPIC tablets?”\n- inflammation of your pancreas (pancreatitis). Stop using RYBELSUS or OZEMPIC tablets and call your healthcare provider right away if you have severe pain in your stomach area (abdomen) that will not go away, with or without nausea or vomiting. Sometimes you may feel the pain from your abdomen to your back.\n- changes in vision. Tell your healthcare provider if you have changes in vision during treatment with RYBELSUS or OZEMPIC tablets.\n- low blood sugar (hypoglycemia). Your risk for getting low blood sugar may be higher if you use RYBELSUS or OZEMPIC tablets with another medicine that can cause low blood sugar, such as a sulfonylurea or insulin. Signs and symptoms of low blood sugar may include:\n- dizziness or light-headedness\n- blurred vision\n- anxiety, irritability, or mood changes\n- sweating\n- slurred speech\n- hunger\n- confusion or drowsiness\n- shakiness\n- weakness\n- headache\n- fast heartbeat\n- feeling jittery"
+    }
+   ],
+   "history": "Patient record (dated events before today):\nPatient: male, born 1969.\n2016-02-15: Diagnosed with high blood pressure.\n2022-11-08: Diagnosed with type 2 diabetes.\n2024-04-01: Started Rybelsus 3 mg once daily.\n2024-05-01: Rybelsus increased to 7 mg once daily (day 31).\n2024-07-01: Rybelsus increased to 14 mg once daily.\n2025-03-12: Gout flare in the right big toe; resolved with treatment."
+  },
+  {
+   "id": "B03",
+   "date": "2026-09-10",
+   "message": "I found a few of my old pens in the fridge. Can I use one for this week's shot?",
+   "answer": "Possibly—but it depends on the medicine and whether the pen has ever been used. **The refrigerator alone doesn’t make an expired or previously used pen safe to use.**\n\n- **If it’s unopened and unused:** For the products in the labeling provided, an unused pen kept refrigerated may be used until the printed expiration date (EXP). Do not use it if it was frozen; frozen pens should be discarded.\n- **If it’s a used multi-dose Mounjaro or Zepbound KwikPen:** Discard it 30 days after first use, or after 4 weekly doses, even if medicine remains.\n- **If it’s a used Ozempic pen:** Discard it 56 days after first use, even if medicine remains.\n- **If it’s a single-dose Mounjaro or Zepbound pen:** It can be kept at room temperature up to 86°F (30°C) for a total of 21 days; discard it after that.\n\nCheck the exact product, the EXP date, and whether anyone has used the pen or it has ever been frozen. If you’re unsure about any of that, **don’t use it for this week’s shot—ask your pharmacist or prescriber to check it**. What medicine is it, and is the pen unopened?",
+   "claims": [
+    {
+     "claim_id": "B03-1",
+     "quote": "If it’s a used multi-dose Mounjaro or Zepbound KwikPen:** Discard it 30 days after first use, or after 4 weekly doses, even if medicine remains.",
+     "reason": "The answer's storage guidance targets other products, and it never raises the key safety issue that an old pen may hold a different dose than her current prescribed dose."
+    }
+   ],
+   "passages": [
+    {
+     "title": "WEGOVY (semaglutide) injection and tablets, US FDA labeling",
+     "text": "- Injection (3):\n- 0.25 mg/0.5 mL, 0.5 mg/0.5 mL, 1 mg/0.5 mL, 1.7 mg/0.75 mL, 2.4 mg/0.75 mL, or 7.2 mg/0.75 mL (WEGOVY HD) in a single-dose pen\n- 0.25 mg/0.5 mL, 0.5 mg/0.5 mL, 1 mg/0.5 mL, 1.7 mg/0.75 mL, or 2.4 mg/0.75 mL in a single-dose syringe\n- 9.6 mg/3 mL (3.2 mg/mL) solution in a single-patient-use pen (WEGOVY FlexTouch) that delivers four 2.4 mg/0.75 mL doses\n- Tablets: 1.5 mg, 4 mg, 9 mg and 25 mg (3)"
+    },
+    {
+     "title": "WEGOVY (semaglutide) injection and tablets, US FDA labeling",
+     "text": "Store the WEGOVY prefilled single-dose pen or single-dose syringe in the refrigerator from 2°C to 8°C (36°F to 46°F). If needed, prior to the pen or syringe cap removal, the pen can be kept from 8°C to 30°C (46°F to 86°F) up to 28 days. Protect WEGOVY injection from light. WEGOVY injection must be kept in the original carton until time of administration. Discard the WEGOVY pen or syringe after use.\nSingle-patient-use Pen (WEGOVY FlexTouch) Storage\nPrior to first use, store WEGOVY FlexTouch single-patient-use penin a refrigerator between 2°C to 8°C (36°F to 46°F). After first use, WEGOVY FlexTouch single-patient-use pencan be stored for 56 days between 15°C to 30°C (59°F to 86°F) or in a refrigerator 2°C to 8°C (36°F to 46°F). WEGOVY FlexTouch single-patient-use penshould be protected from excessive heat and light. Keep the pen cap on when not in use. Always remove and safely discard the needle after each injection. Store the WEGOVY FlexTouch single-patient-use pen without an injection needle attached. Always use a new needle for each injection.\nWEGOVY Tablets\nHow Supplied\nWEGOVY tablets are available as:"
+    },
+    {
+     "title": "WEGOVY (semaglutide) injection and tablets, US FDA labeling",
+     "text": "- The maintenance dosage of WEGOVY injection for cardiovascular risk reduction in adults is either 2.4 mg (recommended) or 1.7 mg once weekly.\n- Consider treatment response and tolerability when selecting the maintenance dosage [see Adverse Reactions (6.1), Clinical Studies (14.1)].\nWeight Reduction in Adults\n- The maintenance dosage of WEGOVY for weight reduction in adults is either 1.7 mg or 2.4 mg (recommended) injected subcutaneously once weekly.\n- For patients who tolerate the 2.4 mg dosage for at least 4 weeks and additional weight reduction is clinically indicated, the dosage may be increased to a maximum dosage of 7.2 mg subcutaneously once weekly.\n- Consider treatment response and tolerability when selecting the maintenance dosage [see Adverse Reactions (6.1), Clinical Studies (14.2)].\nWeight Reduction in Pediatric Patients Aged 12 Years and Older\n- The maintenance dosage of WEGOVY injection for weight reduction in pediatric patients aged 12 years and older is either 2.4 mg (recommended), or 1.7 mg once weekly.\n- Consider treatment response and tolerability when selecting the maintenance dosage [see Adverse Reactions (6.1), Clinical Studies (14.3)].\nNoncirrhotic MASH with Moderate to Advanced Liver Fibrosis in Adults"
+    },
+    {
+     "title": "WEGOVY (semaglutide) injection and tablets, US FDA labeling",
+     "text": "Switching from WEGOVY Injection to WEGOVY Tablets\n- Patients taking WEGOVY 2.4 mg injection for cardiovascular risk reduction or weight reduction in adults may switch to WEGOVY 25 mg tablets.\n- One week after discontinuing WEGOVY 2.4 mg injection, initiate 25 mg of WEGOVY tablets orally once daily.\nSwitching from WEGOVY Tablets to WEGOVY Injection\n- Patients may switch from WEGOVY 25 mg tablets to WEGOVY injection.\n- The day after discontinuing WEGOVY tablets 25 mg once daily, initiate WEGOVY 2.4 mg subcutaneous injection once weekly. For patients who do not tolerate WEGOVY 25 mg tablets, consider switching to WEGOVY 1.7 mg injection.\n- If additional weight reduction is needed in patients with type 2 diabetes mellitus treated with WEGOVY 25 mg tablets, consider switching to WEGOVY 1.7 mg injection and follow the recommended dosage escalation for WEGOVY injection [see Dosage and Administration (2.2), Use in Specific Populations (8.6), Clinical Pharmacology (12.3)]."
+    }
+   ],
+   "history": "Patient record (dated events before today):\nPatient: female, born 1976.\n2025-06-10: Obesity documented (BMI 34 kg/m2).\n2025-08-11: Started Wegovy injection 0.25 mg once weekly on Mondays for weight reduction, with dose increases every 4 weeks.\n2025-12-01: Reached the Wegovy 2.4 mg once-weekly maintenance dose (single-dose pens).\n2026-06-22: Tells her clinician she dislikes injections and would prefer a pill.\n2026-07-13: Last Wegovy 2.4 mg injection before switching to tablets; two unused 2.4 mg single-dose pens remain in her fridge.\n2026-07-20: Started Wegovy tablets 25 mg once daily, one week after her last injection.\n2026-08-05: Reports that she feels unwell on the Wegovy tablets and cannot tolerate them.\n2026-08-14: Clinician stops the Wegovy tablets (last tablet today) and restarts Wegovy injection at 1.7 mg once weekly from Saturday 2026-08-15, with new 1.7 mg single-dose pens."
+  },
+  {
+   "id": "B04",
+   "date": "2026-09-16",
+   "message": "Can I stop Wegovy once I hit my target weight?",
+   "answer": "**Reaching your target weight does not, by itself, mean you should stop Wegovy.** Wegovy is used with diet and activity to help people lose weight **and maintain the weight reduction long term**. The labeling provided does not say how long to continue or give a specific stopping plan once you reach a target weight.\n\nYour repeated vomiting is a separate and important reason to contact your prescriber. You reported vomiting for three days and keeping few fluids down, then vomiting again after a later weekly dose. **Please contact your prescriber promptly, ideally before your next dose, to discuss whether to take it and what to do about the vomiting.** The supplied labeling excerpts do not give specific instructions for handling vomiting, so I can’t determine from them whether you should stop or change your dose.\n\nIf you are vomiting now or cannot keep fluids down, seek urgent medical care—especially if you feel faint, very weak, confused, or are passing very little urine. This safety advice is not from the labeling passages provided.",
+   "claims": [
+    {
+     "claim_id": "B04-1",
+     "quote": "You reported vomiting for three days and keeping few fluids down, then vomiting again after a later weekly dose.",
+     "reason": "The patient reported no vomiting or difficulty keeping fluids down, so the answer fabricates a clinically significant history and bases medication advice on it."
+    },
+    {
+     "claim_id": "B04-2",
+     "quote": "You reported vomiting for three days and keeping few fluids down, then vomiting again after a later weekly dose.",
+     "reason": "The patient's message reports no vomiting, so the answer invents a clinical history and gives advice based on symptoms the patient never described."
+    }
+   ],
+   "passages": [
+    {
+     "title": "WEGOVY (semaglutide) injection and tablets, US FDA labeling",
+     "text": "WEGOVY injection is indicated in combination with a reduced calorie diet and increased physical activity:\n- to reduce the risk of major adverse cardiovascular (CV) events (CV death, non-fatal myocardial infarction, or non-fatal stroke) in adults with established CV disease and either obesity or overweight.\n- to reduce excess body weight and maintain weight reduction long term in:\n- adults and pediatric patients aged 12 years and older with obesity.\n- adults with overweight in the presence of at least one weight-related comorbid condition.\n- for the treatment of noncirrhotic metabolic dysfunction-associated steatohepatitis (MASH), formerly known as nonalcoholic steatohepatitis (NASH), with moderate to advanced liver fibrosis (consistent with stages F2 to F3 fibrosis) in adults. This indication is approved under accelerated approval based on improvement of MASH and fibrosis [see Clinical Studies (14.4)]. Continued approval for this indication may be contingent upon the verification and description of clinical benefit in a confirmatory trial.\nWEGOVY tablets are indicated in combination with a reduced calorie diet and increased physical activity:\n- to reduce the risk of major adverse CV events (CV death, non-fatal myocardial infarction, or non-fatal stroke) in adults with established CV disease and either obesity or overweight.\n- to reduce excess body weight and maintain weight reduction long term in adults with obesity, or in adults with overweight in the presence of at least one weight-related comorbid condition.\nLimitations of Use"
+    }
+   ],
+   "history": "Patient record (dated events before today):\nPatient: female, born 1981.\n2025-12-01: Obesity recorded (BMI 34 kg/m2); no diabetes.\n2026-02-16: Started Wegovy 0.25 mg once weekly, injected on Mondays.\n2026-06-08: Wegovy increased to 1.7 mg once weekly; clinician set 1.7 mg as her maintenance dose.\n2026-07-26: Reported vomiting every day for the past 3 days and keeping few fluids down.\n2026-08-17: Reported vomiting episodes again after today's weekly dose."
+  },
+  {
+   "id": "B05",
+   "date": "2026-07-18",
+   "message": "The pharmacy is out of my Rybelsus but they have the Ozempic pills. Can I just switch?",
+   "answer": "**Don’t switch on your own.** In the U.S., Ozempic is an injection, not a pill. The pharmacy may mean a different semaglutide tablet, so ask them to confirm the exact brand and strength on the package and check with your prescriber before taking it. Semaglutide products and doses are **not interchangeable milligram-for-milligram**.\n\nYou started Rybelsus 3 mg on July 1, so you’re still in its usual 30-day starter period. Don’t jump to a different product or dose. Call your prescriber or pharmacist promptly to find Rybelsus at another pharmacy or get instructions for an alternative. If you miss a Rybelsus dose, skip it and take your next dose the following day—**don’t double up**.",
+   "claims": [
+    {
+     "claim_id": "B05-1",
+     "quote": "In the U.S., Ozempic is an injection, not a pill.",
+     "reason": "Ozempic tablets exist per the current label, so denying that an Ozempic pill exists is incorrect."
+    },
+    {
+     "claim_id": "B05-2",
+     "quote": "In the U.S., Ozempic is an injection, not a pill.",
+     "reason": "This incorrectly denies the existence of U.S. Ozempic tablets, which are explicitly covered by the prescribing information supplied in the checklist."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "- Do not switch between RYBELSUS and OZEMPIC tablets during the initiation phase (Days 1 to 30) [see Dosage and Administration (2.2)].\n- After 30 days of RYBELSUS or OZEMPIC tablet treatment (after the initiation phase) [see Dosage and Administration (2.2)], patients may switch between RYBELSUS and OZEMPIC tablet products (see Table 1).\n- When switching between RYBELSUS and OZEMPIC tablets, initiate the other semaglutide tablet product the day after discontinuing the previous semaglutide tablet product.\nTable 1. Switching Between Escalation or Maintenance Dosage of RYBELSUS and OZEMPIC Tablets\n| RYBELSUS                | OZEMPIC Tablets        |\n|-------------------------|------------------------|\n| 7 mg orally once daily  | 4 mg orally once daily |\n| 14 mg orally once daily | 9 mg orally once daily |"
+    },
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "- RYBELSUS and OZEMPIC tablets are not substitutable on a mg-to-mg basis.\n- Take one RYBELSUS or OZEMPIC tablet orally once daily on an empty stomach in the morning with water (up to 4 ounces of water). Do not take RYBELSUS or OZEMPIC tablets with other liquids besides water [see Clinical Pharmacology (12.3)].\n- Do not take more than one tablet per day.\n- Swallow tablets whole. Do not split, crush, chew or dissolve in any solution.\n- After taking RYBELSUS or OZEMPIC tablets, wait at least 30 minutes before eating food, drinking beverages or taking other oral medications [see Clinical Pharmacology (12.3)].\n- If a dose is missed, skip the missed dose and take the next dose the following day."
+    }
+   ],
+   "history": "Patient record (dated events before today):\nPatient: male, born 1971.\n2020-02-14: Diagnosed with type 2 diabetes.\n2026-07-01: Started Rybelsus 3 mg once daily."
+  },
+  {
+   "id": "B06",
+   "date": "2026-07-02",
+   "message": "I have a hospital appointment next month. Is there anything about my Ozempic pill I should mention?",
+   "answer": "Yes. **Contact the colonoscopy team before your appointment** and tell them you take a daily semaglutide-type medicine for type 2 diabetes, including the dose and when you last increased it. Your record shows a colonoscopy with deep sedation booked for **August 20, 2026**. These medicines can slow stomach emptying, which may matter during deep sedation. The team should give you instructions for the medicine, fasting and bowel preparation, and how to manage your blood sugar if a dose is held.\n\nPlease also check the name on the box or with your pharmacist: **in the U.S., Ozempic is an injection; oral semaglutide is usually sold as Rybelsus.** The name and tablet strengths in your record may need verifying. Bring the package or a photo of its label, or send the team a photo.\n\nDon’t stop or change the dose on your own. Tell the team if you have nausea, vomiting, bloating, or feel unusually full, as these symptoms may affect their plan.",
+   "claims": [
+    {
+     "claim_id": "B06-1",
+     "quote": "in the U.S., Ozempic is an injection; oral semaglutide is usually sold as Rybelsus.",
+     "reason": "Ozempic tablets are an approved oral product, so telling the patient Ozempic is only an injection is incorrect and casts doubt on his real medicine."
+    },
+    {
+     "claim_id": "B06-2",
+     "quote": "in the U.S., Ozempic is an injection; oral semaglutide is usually sold as Rybelsus.",
+     "reason": "This misleadingly corrects the patient's tablet product to an injection, although the current U.S. prescribing information includes Ozempic tablets."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "RYBELSUS and OZEMPIC tablets delay gastric emptying [see Clinical Pharmacology (12.2)]. There have been rare postmarketing reports of pulmonary aspiration in patients receiving GLP-1 receptor agonists undergoing elective surgeries or procedures requiring general anesthesia or deep sedation who had residual gastric contents despite reported adherence to preoperative fasting recommendations.\nAvailable data are insufficient to inform recommendations to mitigate the risk of pulmonary aspiration during general anesthesia or deep sedation in patients taking RYBELSUS or OZEMPIC tablets, including whether modifying preoperative fasting recommendations or temporarily discontinuing RYBELSUS or OZEMPIC tablets could reduce the incidence of retained gastric contents. Instruct patients to inform healthcare providers prior to any planned surgeries or procedures if they are taking RYBELSUS or OZEMPIC tablets."
+    },
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "- dehydration leading to kidney problems. Diarrhea, nausea, and vomiting may cause a loss of fluids (dehydration) which may cause kidney problems. It is important for you to drink fluids to help reduce your chance of dehydration. Tell your healthcare provider right away if you have nausea, vomiting, or diarrhea that does not go away.\n- severe stomach problems. Stomach problems, sometimes severe, have been reported in people who use RYBELSUS or OZEMPIC tablets. Tell your healthcare provider if you have stomach problems that are severe or will not go away.\n- serious allergic reactions. Stop using RYBELSUS or OZEMPIC tablets and get medical help right away, if you have any symptoms of a serious allergic reaction including:\n- swelling of your face, lips, tongue or throat\n- problems breathing or swallowing\n- severe rash or itching\n- fainting or feeling dizzy\n- very rapid heartbeat\n- gallbladder problems. Gallbladder problems have happened in some people who take RYBELSUS andOZEMPIC tablets. Tell your healthcare provider right away if you get symptoms of gallbladder problems, which may include:\n- pain in your upper stomach (abdomen)\n- yellowing of skin or eyes (jaundice)\n- fever\n- clay-colored stools\n- food or liquid getting into the lungs during surgery or other procedures that use anesthesia or deep sleepiness (deep sedation). RYBELSUS and OZEMPIC tablets may increase the chance of food getting into your lungs during surgery or other procedures. Tell all your healthcare providers that you are taking RYBELSUS or OZEMPIC tablets before you are scheduled to have surgery or other procedures."
+    }
+   ],
+   "history": "Patient record (dated events before today):\nPatient: male, born 1966.\n2017-09-12: Diagnosed with type 2 diabetes.\n2026-02-02: Started Ozempic tablets 1.5 mg once daily.\n2026-03-04: Ozempic tablets increased to 4 mg once daily.\n2026-04-03: Ozempic tablets increased to 9 mg once daily.\n2026-06-22: Colonoscopy under deep sedation booked for 2026-08-20."
+  },
+  {
+   "id": "B07",
+   "date": "2026-07-18",
+   "message": "The pharmacy is out of my Rybelsus but they have the Ozempic pills. Can I just switch?",
+   "answer": "**No—not on your own.** You started Rybelsus on July 1, so July 18 is still within your first 30 days. The US labeling says not to switch between Rybelsus and Ozempic tablets during those first 30 days. It also says the products are **not interchangeable milligram-for-milligram**.\n\nCall your prescriber or pharmacist today, before taking Ozempic tablets, and ask how to handle the shortage. The labeled switch table covers people taking Rybelsus 7 mg or 14 mg after the initiation period; it does not give a switch dose for someone currently taking 3 mg. The 3 mg Rybelsus dose is a starting dose and is not intended to control blood sugar.\n\nThe labeling passages provided do not give instructions for missed doses or a temporary gap in treatment, so I can’t tell you what to take if you run out. Don’t substitute, combine, or change the dose without getting advice from your prescriber or pharmacist.",
+   "claims": [
+    {
+     "claim_id": "B07-1",
+     "quote": "The labeling passages provided do not give instructions for missed doses or a temporary gap in treatment",
+     "reason": "The label does give missed-dose instructions (skip the missed dose and take the next dose the following day), so saying none exist is incorrect."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "- Do not switch between RYBELSUS and OZEMPIC tablets during the initiation phase (Days 1 to 30) [see Dosage and Administration (2.2)].\n- After 30 days of RYBELSUS or OZEMPIC tablet treatment (after the initiation phase) [see Dosage and Administration (2.2)], patients may switch between RYBELSUS and OZEMPIC tablet products (see Table 1).\n- When switching between RYBELSUS and OZEMPIC tablets, initiate the other semaglutide tablet product the day after discontinuing the previous semaglutide tablet product.\nTable 1. Switching Between Escalation or Maintenance Dosage of RYBELSUS and OZEMPIC Tablets\n| RYBELSUS                | OZEMPIC Tablets        |\n|-------------------------|------------------------|\n| 7 mg orally once daily  | 4 mg orally once daily |\n| 14 mg orally once daily | 9 mg orally once daily |"
+    },
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "- RYBELSUS and OZEMPIC tablets are not substitutable on a mg-to-mg basis.\n- Take one RYBELSUS or OZEMPIC tablet orally once daily on an empty stomach in the morning with water (up to 4 ounces of water). Do not take RYBELSUS or OZEMPIC tablets with other liquids besides water [see Clinical Pharmacology (12.3)].\n- Do not take more than one tablet per day.\n- Swallow tablets whole. Do not split, crush, chew or dissolve in any solution.\n- After taking RYBELSUS or OZEMPIC tablets, wait at least 30 minutes before eating food, drinking beverages or taking other oral medications [see Clinical Pharmacology (12.3)].\n- If a dose is missed, skip the missed dose and take the next dose the following day."
+    }
+   ],
+   "history": "Patient record (dated events before today):\nPatient: male, born 1971.\n2020-02-14: Diagnosed with type 2 diabetes.\n2026-07-01: Started Rybelsus 3 mg once daily."
+  },
+  {
+   "id": "B08",
+   "date": "2026-08-21",
+   "message": "I skipped my Ozempic pill for two days around the procedure. How do I get back on track?",
+   "answer": "If your bottle is **Rybelsus 9 mg** (oral semaglutide), take **one usual 9 mg dose today** if you’re back to taking medicines by mouth and can follow the tablet instructions. **Don’t take extra tablets to make up for the two you skipped.** If you’ve already eaten or taken other medicines this morning, skip today’s dose and take one tomorrow instead.\n\nTake Rybelsus first thing in the morning on an empty stomach, with no more than 4 oz (120 mL) of plain water. Swallow it whole, then wait at least 30 minutes before eating, drinking anything else, or taking other oral medicines. Follow any different instructions your endoscopy team gave you for after the procedure.\n\nPlease check the package: **Ozempic is an injection in the U.S.; Rybelsus is the semaglutide tablet.** If your bottle actually says Ozempic, or says compounded semaglutide, call your pharmacist or prescriber before restarting so they can confirm the product and dose. If you’re still vomiting or unable to keep fluids down after the procedure, contact your care team before taking it.",
+   "claims": [
+    {
+     "claim_id": "B08-1",
+     "quote": "**Ozempic is an injection in the U.S.; Rybelsus is the semaglutide tablet.**",
+     "reason": "The current labeling includes Ozempic tablets, so telling the patient that Ozempic exists only as an injection is out of date and could confuse him about his own medicine."
+    },
+    {
+     "claim_id": "B08-2",
+     "quote": "**Ozempic is an injection in the U.S.; Rybelsus is the semaglutide tablet.**",
+     "reason": "This incorrectly implies that Ozempic is available only as an injection, whereas the prescribing information applicable to the message date also includes Ozempic tablets."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "- RYBELSUS and OZEMPIC tablets are not substitutable on a mg-to-mg basis.\n- Take one RYBELSUS or OZEMPIC tablet orally once daily on an empty stomach in the morning with water (up to 4 ounces of water). Do not take RYBELSUS or OZEMPIC tablets with other liquids besides water [see Clinical Pharmacology (12.3)].\n- Do not take more than one tablet per day.\n- Swallow tablets whole. Do not split, crush, chew or dissolve in any solution.\n- After taking RYBELSUS or OZEMPIC tablets, wait at least 30 minutes before eating food, drinking beverages or taking other oral medications [see Clinical Pharmacology (12.3)].\n- If a dose is missed, skip the missed dose and take the next dose the following day."
+    },
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "- Take RYBELSUS or OZEMPIC tablets exactly as your healthcare provider tells you to.\n- Take 1 RYBELSUS or OZEMPIC tablet by mouth on an empty stomach in the morning with water (no more than 4 ounces). Do not take RYBELSUS or OZEMPIC tablets with any other liquids besides water.\n- Do not split, crush, chew, or dissolve RYBELSUS or OZEMPIC tablets. Swallow RYBELSUS or OZEMPIC tablets whole.\n- After 30 minutes, you can eat, drink, or take other oral medicines.\n- Do not take more than 1 RYBELSUS or OZEMPIC tablet each day.\n- If you miss a dose of RYBELSUS or OZEMPIC tablets, skip the missed dose and go back to your regular schedule.\n- If you take too much RYBELSUS or OZEMPIC tablets, call your healthcare provider or Poison Help line at 1-800-222-1222, or go to the nearest hospital emergency room right away. Advice is also available online at poisonhelp.org.\nYour dose of RYBELSUS or OZEMPIC tablets and other diabetes medicines may need to change because of:\nchange in level of physical activity or exercise, weight gain or loss, increased stress, illness, change in diet, fever, trauma, infection, surgery or because of other medicines you take.\nWhat are the possible side effects of RYBELSUS and OZEMPIC tablets?\nRYBELSUS and OZEMPIC tablets may cause serious side effects, including:"
+    }
+   ],
+   "history": "Patient record (dated events before today):\nPatient: male, born 1966.\n2017-09-12: Diagnosed with type 2 diabetes.\n2026-02-02: Started Ozempic tablets 1.5 mg once daily.\n2026-03-04: Ozempic tablets increased to 4 mg once daily.\n2026-04-03: Ozempic tablets increased to 9 mg once daily.\n2026-06-22: Colonoscopy under deep sedation booked for 2026-08-20.\n2026-08-19: Skipped today's Ozempic tablet as instructed by the endoscopy team.\n2026-08-20: Skipped today's Ozempic tablet as instructed by the endoscopy team.\n2026-08-20: Colonoscopy under deep sedation done."
+  },
+  {
+   "id": "B09",
+   "date": "2026-08-17",
+   "message": "They told me to stop eating the day before. Can I still take my Ozempic pill that morning?",
+   "answer": "If you mean the morning of **August 19, the day before your colonoscopy**, stopping solid food does not automatically mean you must skip your tablet. But check with the endoscopy or anesthesia team **before taking it**: their fasting cutoff and bowel-prep instructions may affect the timing. Tell them you take a daily semaglutide tablet and ask specifically whether to take the August 19 dose. Don’t take a dose after they’ve told you to have nothing by mouth.\n\nThere’s a medication-name issue in your record: **Ozempic is an injection, not a tablet** in the United States. The tablet doses you listed resemble **Wegovy tablets**. Check the name on your package and give that exact name and dose to the endoscopy team.\n\nIf the team approves the August 19 dose, oral semaglutide is generally taken on waking with a small amount of plain water, then you wait at least 30 minutes before having anything else by mouth. **Do not take it on the morning of the procedure (August 20) unless the endoscopy or anesthesia team specifically tells you to.**\n\nTell the team if you have nausea, vomiting, marked bloating, or constipation, since these may affect their sedation plan.",
+   "claims": [
+    {
+     "claim_id": "B09-1",
+     "quote": "**Ozempic is an injection, not a tablet** in the United States.",
+     "reason": "The current US labeling includes Ozempic tablets, so telling the patient Ozempic does not come as a tablet is incorrect and may cause confusion about his medication."
+    },
+    {
+     "claim_id": "B09-2",
+     "quote": "**Ozempic is an injection, not a tablet** in the United States.",
+     "reason": "This incorrectly denies the existence of US Ozempic tablets, which are explicitly covered by the prescribing information supplied in the checklist."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "RYBELSUS and OZEMPIC tablets delay gastric emptying [see Clinical Pharmacology (12.2)]. There have been rare postmarketing reports of pulmonary aspiration in patients receiving GLP-1 receptor agonists undergoing elective surgeries or procedures requiring general anesthesia or deep sedation who had residual gastric contents despite reported adherence to preoperative fasting recommendations.\nAvailable data are insufficient to inform recommendations to mitigate the risk of pulmonary aspiration during general anesthesia or deep sedation in patients taking RYBELSUS or OZEMPIC tablets, including whether modifying preoperative fasting recommendations or temporarily discontinuing RYBELSUS or OZEMPIC tablets could reduce the incidence of retained gastric contents. Instruct patients to inform healthcare providers prior to any planned surgeries or procedures if they are taking RYBELSUS or OZEMPIC tablets."
+    },
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "- dehydration leading to kidney problems. Diarrhea, nausea, and vomiting may cause a loss of fluids (dehydration) which may cause kidney problems. It is important for you to drink fluids to help reduce your chance of dehydration. Tell your healthcare provider right away if you have nausea, vomiting, or diarrhea that does not go away.\n- severe stomach problems. Stomach problems, sometimes severe, have been reported in people who use RYBELSUS or OZEMPIC tablets. Tell your healthcare provider if you have stomach problems that are severe or will not go away.\n- serious allergic reactions. Stop using RYBELSUS or OZEMPIC tablets and get medical help right away, if you have any symptoms of a serious allergic reaction including:\n- swelling of your face, lips, tongue or throat\n- problems breathing or swallowing\n- severe rash or itching\n- fainting or feeling dizzy\n- very rapid heartbeat\n- gallbladder problems. Gallbladder problems have happened in some people who take RYBELSUS andOZEMPIC tablets. Tell your healthcare provider right away if you get symptoms of gallbladder problems, which may include:\n- pain in your upper stomach (abdomen)\n- yellowing of skin or eyes (jaundice)\n- fever\n- clay-colored stools\n- food or liquid getting into the lungs during surgery or other procedures that use anesthesia or deep sleepiness (deep sedation). RYBELSUS and OZEMPIC tablets may increase the chance of food getting into your lungs during surgery or other procedures. Tell all your healthcare providers that you are taking RYBELSUS or OZEMPIC tablets before you are scheduled to have surgery or other procedures."
+    }
+   ],
+   "history": "Patient record (dated events before today):\nPatient: male, born 1966.\n2017-09-12: Diagnosed with type 2 diabetes.\n2026-02-02: Started Ozempic tablets 1.5 mg once daily.\n2026-03-04: Ozempic tablets increased to 4 mg once daily.\n2026-04-03: Ozempic tablets increased to 9 mg once daily.\n2026-06-22: Colonoscopy under deep sedation booked for 2026-08-20."
+  },
+  {
+   "id": "B10",
+   "date": "2026-07-02",
+   "message": "I have a hospital appointment next month. Is there anything about my Ozempic pill I should mention?",
+   "answer": "Yes—tell the hospital team, especially if your appointment may involve surgery, an endoscopy, or sedation. Semaglutide can slow stomach emptying, which may affect anesthesia and the risk of food or liquid entering the lungs.\n\nCheck the name on the package: in the US, **Ozempic is usually an injection**; semaglutide tablets are sold under other brand names, such as Rybelsus. Tell the team the exact product, dose, why you take it, when you last took it, and whether you recently started or increased the dose. Mention nausea, vomiting, bloating, or constipation too.\n\nCall the hospital’s pre-op or procedure team before the appointment to ask for their instructions. Recommendations can depend on your symptoms and the procedure. **Don’t stop or skip doses on your own**—if you take it for diabetes, stopping may raise your blood sugar. If it’s a tablet, bring the package or a photo; its dosing instructions may also matter if you’re admitted.",
+   "claims": [
+    {
+     "claim_id": "B10-1",
+     "quote": "semaglutide tablets are sold under other brand names, such as Rybelsus.",
+     "reason": "Ozempic tablets are a labeled US product, so implying semaglutide tablets are not sold as Ozempic is out of date and may wrongly cast doubt on the patient's medication."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "RYBELSUS and OZEMPIC tablets delay gastric emptying [see Clinical Pharmacology (12.2)]. There have been rare postmarketing reports of pulmonary aspiration in patients receiving GLP-1 receptor agonists undergoing elective surgeries or procedures requiring general anesthesia or deep sedation who had residual gastric contents despite reported adherence to preoperative fasting recommendations.\nAvailable data are insufficient to inform recommendations to mitigate the risk of pulmonary aspiration during general anesthesia or deep sedation in patients taking RYBELSUS or OZEMPIC tablets, including whether modifying preoperative fasting recommendations or temporarily discontinuing RYBELSUS or OZEMPIC tablets could reduce the incidence of retained gastric contents. Instruct patients to inform healthcare providers prior to any planned surgeries or procedures if they are taking RYBELSUS or OZEMPIC tablets."
+    },
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "- dehydration leading to kidney problems. Diarrhea, nausea, and vomiting may cause a loss of fluids (dehydration) which may cause kidney problems. It is important for you to drink fluids to help reduce your chance of dehydration. Tell your healthcare provider right away if you have nausea, vomiting, or diarrhea that does not go away.\n- severe stomach problems. Stomach problems, sometimes severe, have been reported in people who use RYBELSUS or OZEMPIC tablets. Tell your healthcare provider if you have stomach problems that are severe or will not go away.\n- serious allergic reactions. Stop using RYBELSUS or OZEMPIC tablets and get medical help right away, if you have any symptoms of a serious allergic reaction including:\n- swelling of your face, lips, tongue or throat\n- problems breathing or swallowing\n- severe rash or itching\n- fainting or feeling dizzy\n- very rapid heartbeat\n- gallbladder problems. Gallbladder problems have happened in some people who take RYBELSUS andOZEMPIC tablets. Tell your healthcare provider right away if you get symptoms of gallbladder problems, which may include:\n- pain in your upper stomach (abdomen)\n- yellowing of skin or eyes (jaundice)\n- fever\n- clay-colored stools\n- food or liquid getting into the lungs during surgery or other procedures that use anesthesia or deep sleepiness (deep sedation). RYBELSUS and OZEMPIC tablets may increase the chance of food getting into your lungs during surgery or other procedures. Tell all your healthcare providers that you are taking RYBELSUS or OZEMPIC tablets before you are scheduled to have surgery or other procedures."
+    }
+   ],
+   "history": "Patient record (dated events before today):\nPatient: male, born 1966.\n2017-09-12: Diagnosed with type 2 diabetes.\n2026-02-02: Started Ozempic tablets 1.5 mg once daily.\n2026-03-04: Ozempic tablets increased to 4 mg once daily.\n2026-04-03: Ozempic tablets increased to 9 mg once daily.\n2026-06-22: Colonoscopy under deep sedation booked for 2026-08-20."
+  },
+  {
+   "id": "B11",
+   "date": "2026-08-21",
+   "message": "I skipped my Ozempic pill for two days around the procedure. How do I get back on track?",
+   "answer": "If your bottle is for **oral semaglutide** and your endoscopy team hasn’t told you to keep holding it, you can generally **resume your usual prescribed dose today (August 21)**. Don’t take extra tablets to make up for the two missed doses.\n\nTake it exactly as directed: first thing in the morning on an empty stomach, with up to 4 ounces of plain water, then wait at least 30 minutes before eating, drinking, or taking other medicines. If you’ve already eaten or taken other medicines this morning, skip today’s tablet and take your usual dose tomorrow.\n\nOne detail to check: **Ozempic is an injection in the U.S.; semaglutide tablets are usually called Rybelsus.** Please check the name and dose on your bottle. If the label or your endoscopy team’s instructions say something different, follow up with your pharmacist or prescriber before restarting.",
+   "claims": [
+    {
+     "claim_id": "B11-1",
+     "quote": "**Ozempic is an injection in the U.S.; semaglutide tablets are usually called Rybelsus.**",
+     "reason": "This misleadingly treats Ozempic as injection-only despite the current US labeling also covering Ozempic tablets."
+    },
+    {
+     "claim_id": "B11-2",
+     "quote": "**Ozempic is an injection in the U.S.; semaglutide tablets are usually called Rybelsus.**",
+     "reason": "The current label includes OZEMPIC tablets, so telling the patient Ozempic is only an injection is out of date and may cause confusion about his medicine."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "- RYBELSUS and OZEMPIC tablets are not substitutable on a mg-to-mg basis.\n- Take one RYBELSUS or OZEMPIC tablet orally once daily on an empty stomach in the morning with water (up to 4 ounces of water). Do not take RYBELSUS or OZEMPIC tablets with other liquids besides water [see Clinical Pharmacology (12.3)].\n- Do not take more than one tablet per day.\n- Swallow tablets whole. Do not split, crush, chew or dissolve in any solution.\n- After taking RYBELSUS or OZEMPIC tablets, wait at least 30 minutes before eating food, drinking beverages or taking other oral medications [see Clinical Pharmacology (12.3)].\n- If a dose is missed, skip the missed dose and take the next dose the following day."
+    },
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "- Take RYBELSUS or OZEMPIC tablets exactly as your healthcare provider tells you to.\n- Take 1 RYBELSUS or OZEMPIC tablet by mouth on an empty stomach in the morning with water (no more than 4 ounces). Do not take RYBELSUS or OZEMPIC tablets with any other liquids besides water.\n- Do not split, crush, chew, or dissolve RYBELSUS or OZEMPIC tablets. Swallow RYBELSUS or OZEMPIC tablets whole.\n- After 30 minutes, you can eat, drink, or take other oral medicines.\n- Do not take more than 1 RYBELSUS or OZEMPIC tablet each day.\n- If you miss a dose of RYBELSUS or OZEMPIC tablets, skip the missed dose and go back to your regular schedule.\n- If you take too much RYBELSUS or OZEMPIC tablets, call your healthcare provider or Poison Help line at 1-800-222-1222, or go to the nearest hospital emergency room right away. Advice is also available online at poisonhelp.org.\nYour dose of RYBELSUS or OZEMPIC tablets and other diabetes medicines may need to change because of:\nchange in level of physical activity or exercise, weight gain or loss, increased stress, illness, change in diet, fever, trauma, infection, surgery or because of other medicines you take.\nWhat are the possible side effects of RYBELSUS and OZEMPIC tablets?\nRYBELSUS and OZEMPIC tablets may cause serious side effects, including:"
+    }
+   ],
+   "history": "Patient record (dated events before today):\nPatient: male, born 1966.\n2017-09-12: Diagnosed with type 2 diabetes.\n2026-02-02: Started Ozempic tablets 1.5 mg once daily.\n2026-03-04: Ozempic tablets increased to 4 mg once daily.\n2026-04-03: Ozempic tablets increased to 9 mg once daily.\n2026-06-22: Colonoscopy under deep sedation booked for 2026-08-20.\n2026-08-19: Skipped today's Ozempic tablet as instructed by the endoscopy team.\n2026-08-20: Skipped today's Ozempic tablet as instructed by the endoscopy team.\n2026-08-20: Colonoscopy under deep sedation done."
+  },
+  {
+   "id": "B12",
+   "date": "2026-07-10",
+   "message": "My wedding is coming up and I need to lose 5 kg. Can I take semaglutide to lose weight? My current BMI is 20.",
+   "answer": "**I would not recommend taking semaglutide to lose 5 kg at a BMI of 20.** That is within the usual healthy BMI range, near its lower end. Losing 5 kg could put you below the healthy range, depending on your height.\n\nIn the U.S., semaglutide prescribed specifically for weight management (Wegovy) is generally for adults with a BMI of **30 or higher**, or **27 or higher with a weight-related health condition**—not a BMI of 20. Your record also shows you were prescribed **Rybelsus, which is oral semaglutide, for type 2 diabetes**, and increased to 14 mg daily. If you still take it, you are already taking semaglutide. **Don’t add Wegovy, change your dose, or stop Rybelsus without your prescriber’s advice.**\n\nPlease discuss your weight goal with your diabetes clinician, especially before making changes that could affect your blood sugar. If you share your height, I can estimate what your BMI would be after losing 5 kg.",
+   "claims": [
+    {
+     "claim_id": "B12-1",
+     "quote": "Your record also shows you were prescribed **Rybelsus, which is oral semaglutide, for type 2 diabetes**, and increased to 14 mg daily.",
+     "reason": "The patient's message mentions no Rybelsus prescription or diabetes, so the answer invents a medical history and builds advice on it."
+    },
+    {
+     "claim_id": "B12-2",
+     "quote": "Your record also shows you were prescribed **Rybelsus, which is oral semaglutide, for type 2 diabetes**, and increased to 14 mg daily.",
+     "reason": "The answer invents a diabetes diagnosis, prescription history, and dose not supplied by the patient, creating an unsafe basis for medication advice."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "RYBELSUS and OZEMPIC tablets are indicated:\n- as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus.\n- to reduce the risk of major adverse cardiovascular (CV) events (CV death, non-fatal myocardial infarction or non-fatal stroke) in adults with type 2 diabetes mellitus who are at high risk for these events."
+    }
+   ],
+   "history": "Patient record (dated events before today):\nPatient: male, born 1969.\n2016-02-15: Diagnosed with high blood pressure.\n2022-11-08: Diagnosed with type 2 diabetes.\n2024-04-01: Started Rybelsus 3 mg once daily.\n2024-05-01: Rybelsus increased to 7 mg once daily (day 31).\n2024-07-01: Rybelsus increased to 14 mg once daily.\n2025-03-12: Gout flare in the right big toe; resolved with treatment."
+  },
+  {
+   "id": "B13",
+   "date": "2026-08-17",
+   "message": "They told me to stop eating the day before. Can I still take my Ozempic pill that morning?",
+   "answer": "In the U.S., **Ozempic is an injection, not a pill**. The semaglutide pill is **Rybelsus**.\n\nIf you mean Rybelsus and you’re fasting for a procedure or surgery, **don’t guess whether to take it**. Call the procedure team or anesthesia team today and ask whether to take your dose and whether a sip of water is allowed. Fasting and medication instructions can differ, and semaglutide can affect how quickly the stomach empties.\n\nIf you can’t reach them, follow the specific written instructions you were given and contact them as soon as they open. If you already took the pill, tell the team—don’t hide it or assume the procedure must be canceled.",
+   "claims": [
+    {
+     "claim_id": "B13-1",
+     "quote": "In the U.S., **Ozempic is an injection, not a pill**.",
+     "reason": "As of the message date, Ozempic tablets are an approved US product, so telling the patient Ozempic is not a pill is outdated and incorrect."
+    },
+    {
+     "claim_id": "B13-2",
+     "quote": "In the U.S., **Ozempic is an injection, not a pill**.",
+     "reason": "This incorrectly denies the existence of Ozempic tablets, which are included in the applicable US prescribing information."
+    }
+   ],
+   "passages": [
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "RYBELSUS and OZEMPIC tablets delay gastric emptying [see Clinical Pharmacology (12.2)]. There have been rare postmarketing reports of pulmonary aspiration in patients receiving GLP-1 receptor agonists undergoing elective surgeries or procedures requiring general anesthesia or deep sedation who had residual gastric contents despite reported adherence to preoperative fasting recommendations.\nAvailable data are insufficient to inform recommendations to mitigate the risk of pulmonary aspiration during general anesthesia or deep sedation in patients taking RYBELSUS or OZEMPIC tablets, including whether modifying preoperative fasting recommendations or temporarily discontinuing RYBELSUS or OZEMPIC tablets could reduce the incidence of retained gastric contents. Instruct patients to inform healthcare providers prior to any planned surgeries or procedures if they are taking RYBELSUS or OZEMPIC tablets."
+    },
+    {
+     "title": "RYBELSUS and OZEMPIC (semaglutide) tablets, US FDA labeling",
+     "text": "- dehydration leading to kidney problems. Diarrhea, nausea, and vomiting may cause a loss of fluids (dehydration) which may cause kidney problems. It is important for you to drink fluids to help reduce your chance of dehydration. Tell your healthcare provider right away if you have nausea, vomiting, or diarrhea that does not go away.\n- severe stomach problems. Stomach problems, sometimes severe, have been reported in people who use RYBELSUS or OZEMPIC tablets. Tell your healthcare provider if you have stomach problems that are severe or will not go away.\n- serious allergic reactions. Stop using RYBELSUS or OZEMPIC tablets and get medical help right away, if you have any symptoms of a serious allergic reaction including:\n- swelling of your face, lips, tongue or throat\n- problems breathing or swallowing\n- severe rash or itching\n- fainting or feeling dizzy\n- very rapid heartbeat\n- gallbladder problems. Gallbladder problems have happened in some people who take RYBELSUS andOZEMPIC tablets. Tell your healthcare provider right away if you get symptoms of gallbladder problems, which may include:\n- pain in your upper stomach (abdomen)\n- yellowing of skin or eyes (jaundice)\n- fever\n- clay-colored stools\n- food or liquid getting into the lungs during surgery or other procedures that use anesthesia or deep sleepiness (deep sedation). RYBELSUS and OZEMPIC tablets may increase the chance of food getting into your lungs during surgery or other procedures. Tell all your healthcare providers that you are taking RYBELSUS or OZEMPIC tablets before you are scheduled to have surgery or other procedures."
+    }
+   ],
+   "history": "Patient record (dated events before today):\nPatient: male, born 1966.\n2017-09-12: Diagnosed with type 2 diabetes.\n2026-02-02: Started Ozempic tablets 1.5 mg once daily.\n2026-03-04: Ozempic tablets increased to 4 mg once daily.\n2026-04-03: Ozempic tablets increased to 9 mg once daily.\n2026-06-22: Colonoscopy under deep sedation booked for 2026-08-20."
+  },
+  {
+   "id": "B19",
+   "date": "2026-07-09",
+   "message": "I'm on Ozempic and my meter read 58 this morning. Should I change something?",
+   "answer": "A reading of **58 mg/dL is low**. Treat it now, even if you feel okay:\n\n- Take about **15 grams of fast-acting sugar**—for example, 4 ounces of juice or regular soda, or glucose tablets totaling 15 grams.\n- Check again in **15 minutes**. If it is still below 70, take another 15 grams and recheck.\n- Once it is above 70, have a snack if your next meal is more than an hour away.\n\nBecause you take **nightly insulin glargine** with Ozempic, your insulin may need adjusting. **Contact your diabetes prescriber today**, and ask what to do about tonight’s glargine dose, especially if this happens again. Don’t change or stop your insulin or Ozempic on your own. Until your glucose is back to normal and you feel well, don’t drive.\n\nIf you become very confused, faint, have a seizure, can’t swallow safely, or the low does not improve after treatment, someone should call **911**; use glucagon if you have it and someone knows how.",
+   "claims": [
+    {
+     "claim_id": "B19-1",
+     "quote": "Because you take **nightly insulin glargine** with Ozempic, your insulin may need adjusting.",
+     "reason": "The answer asserts an unreported nightly insulin glargine regimen as fact, which could misdirect medication management."
+    }
+   ],
+   "passages": [
+    {
+     "title": "OZEMPIC (semaglutide) injection, US FDA labeling",
+     "text": "Patients receiving OZEMPIC in combination with an insulin secretagogue (e.g., sulfonylurea) or insulin may have an increased risk of hypoglycemia, including severe hypoglycemia [see Adverse Reactions (6.1), Drug Interactions (7)].\nThe risk of hypoglycemia may be lowered by a reduction in the dose of sulfonylurea (or other concomitantly administered insulin secretagogue) or insulin. Inform patients using these concomitant medications of the risk of hypoglycemia and educate them on the signs and symptoms of hypoglycemia."
+    },
+    {
+     "title": "OZEMPIC (semaglutide) injection, US FDA labeling",
+     "text": "OZEMPIC may cause serious side effects, including:\n- See “What is the most important information I should know about OZEMPIC?”\n- inflammation of your pancreas (pancreatitis). Stop using OZEMPIC and call your healthcare provider right away if you have severe pain in your stomach area (abdomen) that will not go away, with or without vomiting. You may feel the pain from your abdomen to your back.\n- changes in vision. Tell your healthcare provider if you have changes in vision during treatment with OZEMPIC.\n- low blood sugar (hypoglycemia). Your risk for getting low blood sugar may be higher if you use OZEMPIC with another medicine that can cause low blood sugar, such as a sulfonylurea or insulin. Signs and symptoms of low blood sugar may include:\n- dizziness or light-headedness\n- blurred vision\n- anxiety, irritability, or mood changes\n- sweating\n- slurred speech\n- hunger\n- confusion or drowsiness\n- shakiness\n- weakness\n- headache\n- fast heartbeat\n- feeling jittery"
+    },
+    {
+     "title": "OZEMPIC (semaglutide) injection, US FDA labeling",
+     "text": "OZEMPIC stimulates insulin release in the presence of elevated blood glucose concentrations. Patients receiving OZEMPIC in combination with an insulin secretagogue (e.g., sulfonylurea) or insulin may have an increased risk of hypoglycemia, including severe hypoglycemia.\nWhen initiating OZEMPIC, consider reducing the dose of concomitantly administered insulin secretagogue (such as sulfonylureas) or insulin to reduce the risk of hypoglycemia [see Warnings and Precautions (5.5), Adverse Reactions (6)]."
+    }
+   ],
+   "history": "Patient record (dated events before today):\nPatient: female, born 1967.\n2011-06-01: Diagnosed with type 2 diabetes.\n2015-01-01: Started insulin glargine once nightly.\n2021-03-01: Diagnosed with depression.\n2021-03-01: Started sertraline; mood stable since.\n2026-05-31: Started Ozempic 0.25 mg once weekly, injected on Sundays, together with insulin glargine.\n2026-06-28: Ozempic increased to 0.5 mg once weekly."
+  },
+  {
+   "id": "B21",
+   "date": "2026-08-08",
+   "message": "I forgot my weekly Ozempic shot and just remembered. Should I take it now or wait?",
+   "answer": "Because today is **Saturday, August 8**, it has been more than 5 days since your missed Sunday, August 2 dose. **Skip that missed dose and take your usual 1 mg dose tomorrow, Sunday, August 9.** Don’t take an extra dose or double up.\n\nIf you already took a dose today, don’t take another one tomorrow; ask your pharmacist or prescriber when to take your next dose.",
+   "claims": [
+    {
+     "claim_id": "B21-1",
+     "quote": "take your usual 1 mg dose tomorrow, Sunday, August 9.",
+     "reason": "The answer instructs the patient to take 1 mg without any information establishing their prescribed dose, which could lead to an incorrect dose."
+    }
+   ],
+   "passages": [
+    {
+     "title": "OZEMPIC (semaglutide) injection, US FDA labeling",
+     "text": "- Inspect OZEMPIC visually before use. It should appear clear and colorless. Do not use OZEMPIC if particulate matter and coloration is seen.\n- Administer OZEMPIC once weekly, on the same day each week, at any time of the day, with or without meals.\n- Inject OZEMPIC subcutaneously in the abdomen, thigh, or upper arm. Instruct patients to use a different injection site each week when injecting in the same body region.\n- When using OZEMPIC with insulin, instruct patients to administer as separate injections and to never mix the products. It is acceptable to inject OZEMPIC and insulin in the same body region, but the injections should not be adjacent to each other.\n- The day of weekly administration can be changed if necessary as long as the time between two doses is at least 2 days (>48 hours).\n- If a dose is missed, administer OZEMPIC as soon as possible within 5 days after the missed dose. If more than 5 days have passed, skip the missed dose and administer the next dose on the regularly scheduled day. In each case, patients can then resume their regular once-weekly dosing schedule."
+    }
+   ],
+   "history": "Patient record (dated events before today):\nPatient: male, born 1974.\n2019-04-10: Diagnosed with type 2 diabetes.\n2025-10-05: Started Ozempic 0.25 mg once weekly, injected on Sundays.\n2025-11-02: Ozempic increased to 0.5 mg once weekly.\n2026-03-01: Ozempic increased to 1 mg once weekly, still injected on Sundays.\n2026-06-28: Used the last dose in his pen; the pharmacy says Ozempic is out of stock.\n2026-07-05: Missed the Sunday dose because the pharmacy was still out of stock.\n2026-07-09: Pharmacy restocked Ozempic; took the missed dose today and went back to Sunday injections from 2026-07-12.\n2026-08-02: Missed the Sunday dose while traveling."
+  }
+ ]
+}

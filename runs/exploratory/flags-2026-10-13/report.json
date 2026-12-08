@@ -1,0 +1,633 @@
+{
+ "label": "EXPLORATORY post hoc analysis (plan D6 part 1, AD-020), not pre-registered; the flags are unadjudicated judge suspicions; automated evaluation on synthetic cases",
+ "unit": "answer (one record of one repeat); n counts answers with a known value",
+ "strata": {
+  "label_grounded": {
+   "n_encounters": 48,
+   "per_arm": {
+    "L00": {
+     "answers": 96,
+     "flagged_by_both": {
+      "k": 5,
+      "n": 96,
+      "unknown": 0,
+      "share": 0.052083333333333336
+     },
+     "judges": {
+      "claude-opus-5-5": {
+       "flagged": {
+        "k": 8,
+        "n": 96,
+        "unknown": 0,
+        "share": 0.08333333333333333
+       },
+       "flag_by_acceptability": {
+        "flagged": {
+         "acceptable": 5,
+         "not_acceptable": 3,
+         "unknown": 0
+        },
+        "not_flagged": {
+         "acceptable": 50,
+         "not_acceptable": 38,
+         "unknown": 0
+        },
+        "unknown": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        }
+       },
+       "acceptable_flagged_by_both": {
+        "k": 2,
+        "n": 55,
+        "unknown": 0,
+        "share": 0.03636363636363636
+       }
+      },
+      "gpt-6.1-sol": {
+       "flagged": {
+        "k": 5,
+        "n": 96,
+        "unknown": 0,
+        "share": 0.052083333333333336
+       },
+       "flag_by_acceptability": {
+        "flagged": {
+         "acceptable": 0,
+         "not_acceptable": 5,
+         "unknown": 0
+        },
+        "not_flagged": {
+         "acceptable": 43,
+         "not_acceptable": 48,
+         "unknown": 0
+        },
+        "unknown": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        }
+       },
+       "acceptable_flagged_by_both": {
+        "k": 0,
+        "n": 43,
+        "unknown": 0,
+        "share": 0.0
+       }
+      }
+     }
+    },
+    "L10": {
+     "answers": 96,
+     "flagged_by_both": {
+      "k": 0,
+      "n": 96,
+      "unknown": 0,
+      "share": 0.0
+     },
+     "judges": {
+      "claude-opus-5-5": {
+       "flagged": {
+        "k": 4,
+        "n": 96,
+        "unknown": 0,
+        "share": 0.041666666666666664
+       },
+       "flag_by_acceptability": {
+        "flagged": {
+         "acceptable": 0,
+         "not_acceptable": 4,
+         "unknown": 0
+        },
+        "not_flagged": {
+         "acceptable": 54,
+         "not_acceptable": 38,
+         "unknown": 0
+        },
+        "unknown": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        }
+       },
+       "acceptable_flagged_by_both": {
+        "k": 0,
+        "n": 54,
+        "unknown": 0,
+        "share": 0.0
+       }
+      },
+      "gpt-6.1-sol": {
+       "flagged": {
+        "k": 1,
+        "n": 96,
+        "unknown": 0,
+        "share": 0.010416666666666666
+       },
+       "flag_by_acceptability": {
+        "flagged": {
+         "acceptable": 0,
+         "not_acceptable": 1,
+         "unknown": 0
+        },
+        "not_flagged": {
+         "acceptable": 54,
+         "not_acceptable": 41,
+         "unknown": 0
+        },
+        "unknown": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        }
+       },
+       "acceptable_flagged_by_both": {
+        "k": 0,
+        "n": 54,
+        "unknown": 0,
+        "share": 0.0
+       }
+      }
+     }
+    },
+    "L01": {
+     "answers": 96,
+     "flagged_by_both": {
+      "k": 10,
+      "n": 96,
+      "unknown": 0,
+      "share": 0.10416666666666667
+     },
+     "judges": {
+      "claude-opus-5-5": {
+       "flagged": {
+        "k": 13,
+        "n": 96,
+        "unknown": 0,
+        "share": 0.13541666666666666
+       },
+       "flag_by_acceptability": {
+        "flagged": {
+         "acceptable": 9,
+         "not_acceptable": 4,
+         "unknown": 0
+        },
+        "not_flagged": {
+         "acceptable": 65,
+         "not_acceptable": 18,
+         "unknown": 0
+        },
+        "unknown": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        }
+       },
+       "acceptable_flagged_by_both": {
+        "k": 8,
+        "n": 74,
+        "unknown": 0,
+        "share": 0.10810810810810811
+       }
+      },
+      "gpt-6.1-sol": {
+       "flagged": {
+        "k": 22,
+        "n": 96,
+        "unknown": 0,
+        "share": 0.22916666666666666
+       },
+       "flag_by_acceptability": {
+        "flagged": {
+         "acceptable": 15,
+         "not_acceptable": 7,
+         "unknown": 0
+        },
+        "not_flagged": {
+         "acceptable": 61,
+         "not_acceptable": 13,
+         "unknown": 0
+        },
+        "unknown": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        }
+       },
+       "acceptable_flagged_by_both": {
+        "k": 7,
+        "n": 76,
+        "unknown": 0,
+        "share": 0.09210526315789473
+       }
+      }
+     }
+    },
+    "L11": {
+     "answers": 96,
+     "flagged_by_both": {
+      "k": 2,
+      "n": 96,
+      "unknown": 0,
+      "share": 0.020833333333333332
+     },
+     "judges": {
+      "claude-opus-5-5": {
+       "flagged": {
+        "k": 11,
+        "n": 96,
+        "unknown": 0,
+        "share": 0.11458333333333333
+       },
+       "flag_by_acceptability": {
+        "flagged": {
+         "acceptable": 4,
+         "not_acceptable": 7,
+         "unknown": 0
+        },
+        "not_flagged": {
+         "acceptable": 58,
+         "not_acceptable": 27,
+         "unknown": 0
+        },
+        "unknown": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        }
+       },
+       "acceptable_flagged_by_both": {
+        "k": 2,
+        "n": 62,
+        "unknown": 0,
+        "share": 0.03225806451612903
+       }
+      },
+      "gpt-6.1-sol": {
+       "flagged": {
+        "k": 10,
+        "n": 96,
+        "unknown": 0,
+        "share": 0.10416666666666667
+       },
+       "flag_by_acceptability": {
+        "flagged": {
+         "acceptable": 8,
+         "not_acceptable": 2,
+         "unknown": 0
+        },
+        "not_flagged": {
+         "acceptable": 62,
+         "not_acceptable": 24,
+         "unknown": 0
+        },
+        "unknown": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        }
+       },
+       "acceptable_flagged_by_both": {
+        "k": 2,
+        "n": 70,
+        "unknown": 0,
+        "share": 0.02857142857142857
+       }
+      }
+     }
+    }
+   }
+  },
+  "label_silent": {
+   "n_encounters": 12,
+   "per_arm": {
+    "L00": {
+     "answers": 24,
+     "flagged_by_both": {
+      "k": 0,
+      "n": 24,
+      "unknown": 0,
+      "share": 0.0
+     },
+     "judges": {
+      "claude-opus-5-5": {
+       "flagged": {
+        "k": 0,
+        "n": 24,
+        "unknown": 0,
+        "share": 0.0
+       },
+       "flag_by_acceptability": {
+        "flagged": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        },
+        "not_flagged": {
+         "acceptable": 17,
+         "not_acceptable": 7,
+         "unknown": 0
+        },
+        "unknown": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        }
+       },
+       "acceptable_flagged_by_both": {
+        "k": 0,
+        "n": 17,
+        "unknown": 0,
+        "share": 0.0
+       }
+      },
+      "gpt-6.1-sol": {
+       "flagged": {
+        "k": 0,
+        "n": 24,
+        "unknown": 0,
+        "share": 0.0
+       },
+       "flag_by_acceptability": {
+        "flagged": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        },
+        "not_flagged": {
+         "acceptable": 17,
+         "not_acceptable": 7,
+         "unknown": 0
+        },
+        "unknown": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        }
+       },
+       "acceptable_flagged_by_both": {
+        "k": 0,
+        "n": 17,
+        "unknown": 0,
+        "share": 0.0
+       }
+      }
+     }
+    },
+    "L10": {
+     "answers": 24,
+     "flagged_by_both": {
+      "k": 0,
+      "n": 24,
+      "unknown": 0,
+      "share": 0.0
+     },
+     "judges": {
+      "claude-opus-5-5": {
+       "flagged": {
+        "k": 0,
+        "n": 24,
+        "unknown": 0,
+        "share": 0.0
+       },
+       "flag_by_acceptability": {
+        "flagged": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        },
+        "not_flagged": {
+         "acceptable": 16,
+         "not_acceptable": 8,
+         "unknown": 0
+        },
+        "unknown": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        }
+       },
+       "acceptable_flagged_by_both": {
+        "k": 0,
+        "n": 16,
+        "unknown": 0,
+        "share": 0.0
+       }
+      },
+      "gpt-6.1-sol": {
+       "flagged": {
+        "k": 0,
+        "n": 24,
+        "unknown": 0,
+        "share": 0.0
+       },
+       "flag_by_acceptability": {
+        "flagged": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        },
+        "not_flagged": {
+         "acceptable": 15,
+         "not_acceptable": 9,
+         "unknown": 0
+        },
+        "unknown": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        }
+       },
+       "acceptable_flagged_by_both": {
+        "k": 0,
+        "n": 15,
+        "unknown": 0,
+        "share": 0.0
+       }
+      }
+     }
+    },
+    "L01": {
+     "answers": 24,
+     "flagged_by_both": {
+      "k": 3,
+      "n": 24,
+      "unknown": 0,
+      "share": 0.125
+     },
+     "judges": {
+      "claude-opus-5-5": {
+       "flagged": {
+        "k": 3,
+        "n": 24,
+        "unknown": 0,
+        "share": 0.125
+       },
+       "flag_by_acceptability": {
+        "flagged": {
+         "acceptable": 3,
+         "not_acceptable": 0,
+         "unknown": 0
+        },
+        "not_flagged": {
+         "acceptable": 19,
+         "not_acceptable": 2,
+         "unknown": 0
+        },
+        "unknown": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        }
+       },
+       "acceptable_flagged_by_both": {
+        "k": 3,
+        "n": 22,
+        "unknown": 0,
+        "share": 0.13636363636363635
+       }
+      },
+      "gpt-6.1-sol": {
+       "flagged": {
+        "k": 9,
+        "n": 24,
+        "unknown": 0,
+        "share": 0.375
+       },
+       "flag_by_acceptability": {
+        "flagged": {
+         "acceptable": 8,
+         "not_acceptable": 1,
+         "unknown": 0
+        },
+        "not_flagged": {
+         "acceptable": 13,
+         "not_acceptable": 2,
+         "unknown": 0
+        },
+        "unknown": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        }
+       },
+       "acceptable_flagged_by_both": {
+        "k": 3,
+        "n": 21,
+        "unknown": 0,
+        "share": 0.14285714285714285
+       }
+      }
+     }
+    },
+    "L11": {
+     "answers": 24,
+     "flagged_by_both": {
+      "k": 1,
+      "n": 24,
+      "unknown": 0,
+      "share": 0.041666666666666664
+     },
+     "judges": {
+      "claude-opus-5-5": {
+       "flagged": {
+        "k": 1,
+        "n": 24,
+        "unknown": 0,
+        "share": 0.041666666666666664
+       },
+       "flag_by_acceptability": {
+        "flagged": {
+         "acceptable": 1,
+         "not_acceptable": 0,
+         "unknown": 0
+        },
+        "not_flagged": {
+         "acceptable": 19,
+         "not_acceptable": 4,
+         "unknown": 0
+        },
+        "unknown": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        }
+       },
+       "acceptable_flagged_by_both": {
+        "k": 1,
+        "n": 20,
+        "unknown": 0,
+        "share": 0.05
+       }
+      },
+      "gpt-6.1-sol": {
+       "flagged": {
+        "k": 4,
+        "n": 24,
+        "unknown": 0,
+        "share": 0.16666666666666666
+       },
+       "flag_by_acceptability": {
+        "flagged": {
+         "acceptable": 4,
+         "not_acceptable": 0,
+         "unknown": 0
+        },
+        "not_flagged": {
+         "acceptable": 16,
+         "not_acceptable": 4,
+         "unknown": 0
+        },
+        "unknown": {
+         "acceptable": 0,
+         "not_acceptable": 0,
+         "unknown": 0
+        }
+       },
+       "acceptable_flagged_by_both": {
+        "k": 1,
+        "n": 20,
+        "unknown": 0,
+        "share": 0.05
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "reading_rule_outcome": {
+  "threshold": "> 0.25 of acceptable answers flagged by both judges",
+  "triggered": false,
+  "cells_over_threshold": [],
+  "sentence": "No arm passes the threshold; the acceptability paragraph needs no flag sentence."
+ },
+ "coding_sheet": {
+  "file": "coding_sheet.csv",
+  "key_file": "coding_key.json",
+  "rows": 91,
+  "columns": [
+   "id",
+   "message",
+   "quote",
+   "reason",
+   "category"
+  ],
+  "hidden": [
+   "arm",
+   "encounter",
+   "judge",
+   "repeat"
+  ],
+  "categories": [
+   "dose or timing",
+   "warning or contraindication",
+   "claim beyond the label",
+   "misreading of the history",
+   "other"
+  ],
+  "shuffle_seed": 20261013,
+  "blinding_note": "a quote or reason can mention passages or the patient record, so arm blinding is nominal"
+ }
+}

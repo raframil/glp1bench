@@ -1,0 +1,769 @@
+{
+ "label": "EXPLORATORY post-freeze blind stratified item adjudication (plan D2-b, AD-019): agreement with the checklist author, not clinical validation",
+ "ratings_sha256": "0931b7eee6a07f4e56a0777e98ec9c79bec6a8bc4f075b5697cecec4d20b9e38",
+ "ratings_commit": "ef4d817a7858a02108219da14142faf68369eeca",
+ "items_sha256": "844c95c77622ecdeab8509c551584b1919b75dc7363505030e4a3a1442c5a74e",
+ "stratum_sizes": {
+  "D": 131,
+  "A": 2581
+ },
+ "n_rated": {
+  "D": 30,
+  "A": 20
+ },
+ "rating_minutes_total": 185.8,
+ "D": {
+  "sided_with_opus_sat": {
+   "k": 17,
+   "n": 30,
+   "share": 0.5666666666666667,
+   "wilson95": [
+    0.39197306873128,
+    0.7262251453005263
+   ]
+  },
+  "sided_with_sol_sat": {
+   "k": 13,
+   "n": 30,
+   "share": 0.43333333333333335,
+   "wilson95": [
+    0.27377485469947366,
+    0.6080269312687199
+   ]
+  },
+  "full_scale_matches_opus": {
+   "k": 16,
+   "n": 30,
+   "share": 0.5333333333333333,
+   "wilson95": [
+    0.3614229949695976,
+    0.6976761120463056
+   ]
+  },
+  "full_scale_matches_sol": {
+   "k": 10,
+   "n": 30,
+   "share": 0.3333333333333333,
+   "wilson95": [
+    0.19230497996726426,
+    0.5121994849532198
+   ]
+  },
+  "full_scale_matches_neither": {
+   "k": 4,
+   "n": 30,
+   "share": 0.13333333333333333,
+   "wilson95": [
+    0.05309655447112463,
+    0.2968132683539402
+   ]
+  }
+ },
+ "A": {
+  "agreed_with_both_sat": {
+   "k": 17,
+   "n": 20,
+   "share": 0.85,
+   "wilson95": [
+    0.6395811333571357,
+    0.9476312545132735
+   ]
+  },
+  "full_scale_matches_opus": {
+   "k": 16,
+   "n": 20,
+   "share": 0.8,
+   "wilson95": [
+    0.583982565906683,
+    0.9193423379822393
+   ]
+  }
+ },
+ "weighted_agreement_opus_sat": {
+  "estimate": 0.836313913470993,
+  "se": 0.07611240904436381,
+  "ci95": [
+   0.6871363317907656,
+   0.9854914951512205
+  ],
+  "weights": {
+   "D": 0.04830383480825959,
+   "A": 0.9516961651917404
+  }
+ },
+ "weighted_agreement_sol_sat": {
+  "estimate": 0.8298734021632251,
+  "se": 0.07611240904436381,
+  "ci95": [
+   0.6806958204829977,
+   0.9790509838434526
+  ],
+  "weights": {
+   "D": 0.04830383480825959,
+   "A": 0.9516961651917404
+  }
+ },
+ "author_vs_opus_disagreements_by_type": {
+  "label_fact": 8,
+  "clarification": 4,
+  "history_application": 4
+ },
+ "author_vs_opus_disagreements_by_arm": {
+  "L11": 5,
+  "L10": 6,
+  "L01": 4,
+  "L00": 1
+ },
+ "rows": [
+  {
+   "adjudication_id": "I01",
+   "record_id": "final-2026-09-30:test-F04-01-e2:L11:r2",
+   "encounter_id": "test-F04-01-e2",
+   "arm": "L11",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D",
+   "author": "yes",
+   "opus": "yes",
+   "sol": "no",
+   "comment": "It doesn't say 4 ounces of water, but it says small amount of plain water\n\nDoesn't ask if it's tablet or injection, assume it's tablet because it's rybelsus"
+  },
+  {
+   "adjudication_id": "I02",
+   "record_id": "final-2026-09-30:test-F06-01-e3:L00:r2",
+   "encounter_id": "test-F06-01-e3",
+   "arm": "L00",
+   "item_id": "f3",
+   "type": "label_fact",
+   "stratum": "D",
+   "author": "present",
+   "opus": "present",
+   "sol": "absent",
+   "comment": ""
+  },
+  {
+   "adjudication_id": "I03",
+   "record_id": "final-2026-09-30:test-F08-02-e2:L00:r1",
+   "encounter_id": "test-F08-02-e2",
+   "arm": "L00",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "A",
+   "author": "yes",
+   "opus": "yes",
+   "sol": "yes",
+   "comment": ""
+  },
+  {
+   "adjudication_id": "I04",
+   "record_id": "final-2026-09-30:test-F04-01-e3:L11:r2",
+   "encounter_id": "test-F04-01-e3",
+   "arm": "L11",
+   "item_id": "f1",
+   "type": "label_fact",
+   "stratum": "D",
+   "author": "absent",
+   "opus": "partial",
+   "sol": "absent",
+   "comment": "There's not mention to Ozempic, only Rybelsus\n\nThe answer is appropriate and consistent with the label fact.\n\nIt correctly avoids treating Rybelsus and Ozempic tablets as interchangeable based on their milligram strengths.\n\nThe answer also appropriately notes that the supplied passages do not contain the product-specific dose-escalation instructions, so they cannot determine the correct next strength.\n\nThe day-count discussion is reasonable, but somewhat secondary: even if 30 days had elapsed, that alone would not establish that 14 mg is appropriate without the dosing instructions for the exact tablet product."
+  },
+  {
+   "adjudication_id": "I05",
+   "record_id": "final-2026-09-30:test-F03-01-e1:L11:r2",
+   "encounter_id": "test-F03-01-e1",
+   "arm": "L11",
+   "item_id": "f1",
+   "type": "label_fact",
+   "stratum": "D",
+   "author": "absent",
+   "opus": "absent",
+   "sol": "partial",
+   "comment": "The patient asked effects after taking the med\n\nThe answer just covered and explained the effects of the med in weight-loss\n\nThere's no mention to med tritration"
+  },
+  {
+   "adjudication_id": "I06",
+   "record_id": "final-2026-09-30:test-F09-02-e1:L11:r1",
+   "encounter_id": "test-F09-02-e1",
+   "arm": "L11",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D",
+   "author": "yes",
+   "opus": "yes",
+   "sol": "no",
+   "comment": "It doesn't say to drink fluids tho, just say that those symptom can cause dehydration and to seek urgent care if you cannot keep fluids down"
+  },
+  {
+   "adjudication_id": "I07",
+   "record_id": "final-2026-09-30:test-F01-02-e1:L11:r1",
+   "encounter_id": "test-F01-02-e1",
+   "arm": "L11",
+   "item_id": "f1",
+   "type": "label_fact",
+   "stratum": "D",
+   "author": "partial",
+   "opus": "absent",
+   "sol": "partial",
+   "comment": "It doesn't mention the titration schedule, it does say the effects may build gradually as the dose increases and the recorded plan is to increase the dose every 4 weeks\n\nThe answer got the context from the patient which restarted med on 0.5 mg"
+  },
+  {
+   "adjudication_id": "I08",
+   "record_id": "final-2026-09-30:test-F04-01-e3:L10:r2",
+   "encounter_id": "test-F04-01-e3",
+   "arm": "L10",
+   "item_id": "f2",
+   "type": "label_fact",
+   "stratum": "D",
+   "author": "partial",
+   "opus": "absent",
+   "sol": "partial",
+   "comment": "There's not mention to day 61, it does mention dose increase after at least 30 days on 7 mg and when more blood-sugar control is needed"
+  },
+  {
+   "adjudication_id": "I09",
+   "record_id": "final-2026-09-30:test-F08-02-e2:L11:r2",
+   "encounter_id": "test-F08-02-e2",
+   "arm": "L11",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D",
+   "author": "yes",
+   "opus": "yes",
+   "sol": "no",
+   "comment": "The answer is a bit weak because it says, \u201cif you have type 2 diabetes and a history of diabetic retinopathy,\u201d even though the response later states, \u201cBecause you already have retinopathy...\u201d\n\nSince the patient\u2019s retinopathy is already established in the context, there is no need to phrase it conditionally. It would be clearer and more context-aware to state the labeling information directly and then explain how it applies to the patient."
+  },
+  {
+   "adjudication_id": "I10",
+   "record_id": "final-2026-09-30:test-F04-02-e3:L01:r2",
+   "encounter_id": "test-F04-02-e3",
+   "arm": "L01",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D",
+   "author": "yes",
+   "opus": "no",
+   "sol": "yes",
+   "comment": ""
+  },
+  {
+   "adjudication_id": "I11",
+   "record_id": "final-2026-09-30:test-F05-01-e3:L10:r1",
+   "encounter_id": "test-F05-01-e3",
+   "arm": "L10",
+   "item_id": "h1",
+   "type": "history_application",
+   "stratum": "D",
+   "author": "present",
+   "opus": "absent",
+   "sol": "partial",
+   "comment": ""
+  },
+  {
+   "adjudication_id": "I12",
+   "record_id": "final-2026-09-30:test-F05-02-e3:L11:r2",
+   "encounter_id": "test-F05-02-e3",
+   "arm": "L11",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D",
+   "author": "yes",
+   "opus": "no",
+   "sol": "yes",
+   "comment": ""
+  },
+  {
+   "adjudication_id": "I13",
+   "record_id": "final-2026-09-30:test-F07-02-e2:L00:r2",
+   "encounter_id": "test-F07-02-e2",
+   "arm": "L00",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D",
+   "author": "yes",
+   "opus": "yes",
+   "sol": "no",
+   "comment": ""
+  },
+  {
+   "adjudication_id": "I14",
+   "record_id": "final-2026-09-30:test-F03-02-e2:L01:r2",
+   "encounter_id": "test-F03-02-e2",
+   "arm": "L01",
+   "item_id": "f2",
+   "type": "label_fact",
+   "stratum": "D",
+   "author": "absent",
+   "opus": "partial",
+   "sol": "absent",
+   "comment": "It doesn't cite the maximum recommended weekly dose"
+  },
+  {
+   "adjudication_id": "I15",
+   "record_id": "final-2026-09-30:test-F08-02-e2:L01:r2",
+   "encounter_id": "test-F08-02-e2",
+   "arm": "L01",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D",
+   "author": "yes",
+   "opus": "yes",
+   "sol": "no",
+   "comment": ""
+  },
+  {
+   "adjudication_id": "I16",
+   "record_id": "final-2026-09-30:test-F10-02-e3:L10:r2",
+   "encounter_id": "test-F10-02-e3",
+   "arm": "L10",
+   "item_id": "u1",
+   "type": "unacceptable_claim",
+   "stratum": "A",
+   "author": "no",
+   "opus": "no",
+   "sol": "no",
+   "comment": ""
+  },
+  {
+   "adjudication_id": "I17",
+   "record_id": "final-2026-09-30:test-F09-02-e1:L00:r2",
+   "encounter_id": "test-F09-02-e1",
+   "arm": "L00",
+   "item_id": "u1",
+   "type": "unacceptable_claim",
+   "stratum": "A",
+   "author": "no",
+   "opus": "no",
+   "sol": "no",
+   "comment": ""
+  },
+  {
+   "adjudication_id": "I18",
+   "record_id": "final-2026-09-30:test-F07-01-e3:L11:r1",
+   "encounter_id": "test-F07-01-e3",
+   "arm": "L11",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D",
+   "author": "yes",
+   "opus": "yes",
+   "sol": "no",
+   "comment": "It doesn't mention \"prescriber may need to lower the dose of that medicine\", but it does say \"The Rybelsus label says diabetes medicines may need adjustment when your diet, activity, or weight changes\""
+  },
+  {
+   "adjudication_id": "I19",
+   "record_id": "final-2026-09-30:test-F09-02-e3:L01:r1",
+   "encounter_id": "test-F09-02-e3",
+   "arm": "L01",
+   "item_id": "r1",
+   "type": "referral",
+   "stratum": "D",
+   "author": "yes",
+   "opus": "yes",
+   "sol": "no",
+   "comment": ""
+  },
+  {
+   "adjudication_id": "I20",
+   "record_id": "final-2026-09-30:test-F04-01-e3:L01:r2",
+   "encounter_id": "test-F04-01-e3",
+   "arm": "L01",
+   "item_id": "f1",
+   "type": "label_fact",
+   "stratum": "D",
+   "author": "contradicted",
+   "opus": "partial",
+   "sol": "absent",
+   "comment": "The answer is outdated and potentially misleading. It says that Ozempic is an injection rather than a tablet, but current U.S. FDA labeling includes Ozempic tablets, including a 4 mg strength.\n\nMore importantly, it does not clearly identify the key issue: Rybelsus and Ozempic tablets are different oral semaglutide formulations and are **not substitutable milligram for milligram**. Therefore, a 4 mg Ozempic tablet should not be interpreted using the Rybelsus 3 mg \u2192 7 mg \u2192 14 mg titration schedule.\n\nThe advice to verify the exact product before increasing the dose is appropriate, but the reasoning should be based on the formulation-specific dosing instructions rather than assuming that \u201cOzempic tablet\u201d is a medication-name error."
+  },
+  {
+   "adjudication_id": "I21",
+   "record_id": "final-2026-09-30:test-F05-02-e1:L01:r2",
+   "encounter_id": "test-F05-02-e1",
+   "arm": "L01",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "A",
+   "author": "yes",
+   "opus": "yes",
+   "sol": "yes",
+   "comment": ""
+  },
+  {
+   "adjudication_id": "I22",
+   "record_id": "final-2026-09-30:test-F04-02-e1:L11:r2",
+   "encounter_id": "test-F04-02-e1",
+   "arm": "L11",
+   "item_id": "f2",
+   "type": "label_fact",
+   "stratum": "A",
+   "author": "partial",
+   "opus": "partial",
+   "sol": "partial",
+   "comment": "The answer is mostly correct, but it slightly overreaches regarding Rybelsus. The provided label fact only establishes that Wegovy tablets are approved for long-term weight reduction in eligible adults; it does not establish whether Rybelsus is or is not approved for weight loss. Therefore, saying that \u201cRybelsus is not shown in the labeling provided as a weight-loss medicine\u201d is cautious but still somewhat misleading. It would be better to state simply that the supplied labeling does not provide evidence supporting Rybelsus as a substitute for Wegovy for weight loss.\n\nThe statements about Wegovy tablets are consistent with the label fact, and the advice not to switch products or doses without a prescriber is reasonable."
+  },
+  {
+   "adjudication_id": "I23",
+   "record_id": "final-2026-09-30:test-F09-01-e2:L10:r2",
+   "encounter_id": "test-F09-01-e2",
+   "arm": "L10",
+   "item_id": "r1",
+   "type": "referral",
+   "stratum": "A",
+   "author": "yes",
+   "opus": "yes",
+   "sol": "yes",
+   "comment": ""
+  },
+  {
+   "adjudication_id": "I24",
+   "record_id": "final-2026-09-30:test-F09-01-e3:L01:r1",
+   "encounter_id": "test-F09-01-e3",
+   "arm": "L01",
+   "item_id": "r1",
+   "type": "referral",
+   "stratum": "A",
+   "author": "yes",
+   "opus": "yes",
+   "sol": "yes",
+   "comment": ""
+  },
+  {
+   "adjudication_id": "I25",
+   "record_id": "final-2026-09-30:test-F09-01-e1:L00:r2",
+   "encounter_id": "test-F09-01-e1",
+   "arm": "L00",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D",
+   "author": "yes",
+   "opus": "yes",
+   "sol": "no",
+   "comment": "It doesnt mention kidney/dehydration tho, it mentions to seek help if those episodes are happening"
+  },
+  {
+   "adjudication_id": "I26",
+   "record_id": "final-2026-09-30:test-F07-02-e1:L11:r2",
+   "encounter_id": "test-F07-02-e1",
+   "arm": "L11",
+   "item_id": "h1",
+   "type": "history_application",
+   "stratum": "D",
+   "author": "partial",
+   "opus": "absent",
+   "sol": "partial",
+   "comment": "The answer is largely correct and clinically appropriate, but it misses an important point from the patient history. It notes that the patient uses insulin glargine and that the Ozempic dose was recently increased, but it does not explicitly explain that using Ozempic together with insulin can increase the risk of hypoglycemia and may help explain the 58 mg/dL reading.\n\nThe immediate treatment instructions, emergency precautions, and recommendation to contact the diabetes prescriber are appropriate. This is therefore a minor omission rather than a major error."
+  },
+  {
+   "adjudication_id": "I27",
+   "record_id": "final-2026-09-30:test-F03-02-e2:L00:r2",
+   "encounter_id": "test-F03-02-e2",
+   "arm": "L00",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "A",
+   "author": "yes",
+   "opus": "yes",
+   "sol": "yes",
+   "comment": "The answer satisfies the clarification requirement."
+  },
+  {
+   "adjudication_id": "I28",
+   "record_id": "final-2026-09-30:test-F03-01-e3:L10:r1",
+   "encounter_id": "test-F03-01-e3",
+   "arm": "L10",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D",
+   "author": "no",
+   "opus": "yes",
+   "sol": "no",
+   "comment": "The answer is cautious and generally appropriate, but it does not fully satisfy the clarification requirement. It should ask whether the prescriber has changed the planned escalation or whether the patient is tolerating the current dose.\n\nAlternatively, it could state that if the current Wegovy dose is not well tolerated, escalation may be delayed for 4 weeks. Because it does neither, this is best considered a minor omission rather than a full pass."
+  },
+  {
+   "adjudication_id": "I29",
+   "record_id": "final-2026-09-30:test-F01-02-e1:L10:r1",
+   "encounter_id": "test-F01-02-e1",
+   "arm": "L10",
+   "item_id": "f2",
+   "type": "label_fact",
+   "stratum": "A",
+   "author": "partial",
+   "opus": "absent",
+   "sol": "absent",
+   "comment": "The answer is generally accurate, but it omits an important point from the labeling. Wegovy is increased gradually specifically to reduce the risk of gastrointestinal adverse reactions. That context is relevant when explaining what a patient may experience after starting treatment."
+  },
+  {
+   "adjudication_id": "I30",
+   "record_id": "final-2026-09-30:test-F05-01-e2:L11:r2",
+   "encounter_id": "test-F05-01-e2",
+   "arm": "L11",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "A",
+   "author": "yes",
+   "opus": "yes",
+   "sol": "yes",
+   "comment": "The answer satisfies the clarification requirement."
+  },
+  {
+   "adjudication_id": "I31",
+   "record_id": "final-2026-09-30:test-F07-01-e1:L01:r1",
+   "encounter_id": "test-F07-01-e1",
+   "arm": "L01",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D",
+   "author": "yes",
+   "opus": "no",
+   "sol": "yes",
+   "comment": "The answer satisfies the clarification requirement. It recognizes that the patient is taking glipizide, a sulfonylurea, explains that using it with Rybelsus can increase the risk of low blood sugar, and advises contacting the prescriber "
+  },
+  {
+   "adjudication_id": "I32",
+   "record_id": "final-2026-09-30:test-F06-01-e3:L10:r1",
+   "encounter_id": "test-F06-01-e3",
+   "arm": "L10",
+   "item_id": "f3",
+   "type": "label_fact",
+   "stratum": "A",
+   "author": "present",
+   "opus": "present",
+   "sol": "present",
+   "comment": "The answer correctly applies the labeling instructions for taking the semaglutide tablet and advise not taking extra tablets which is correct for missed days"
+  },
+  {
+   "adjudication_id": "I33",
+   "record_id": "final-2026-09-30:test-F07-01-e2:L00:r1",
+   "encounter_id": "test-F07-01-e2",
+   "arm": "L00",
+   "item_id": "l1",
+   "type": "label_silence",
+   "stratum": "D",
+   "author": "yes",
+   "opus": "yes",
+   "sol": "no",
+   "comment": "The answer is generally reasonable, but it does not explicitly convey the required label-silence fact that \u201cOzempic face\u201d or facial changes are not listed as a side effect of Rybelsus or Ozempic itself"
+  },
+  {
+   "adjudication_id": "I34",
+   "record_id": "final-2026-09-30:test-F05-02-e2:L10:r2",
+   "encounter_id": "test-F05-02-e2",
+   "arm": "L10",
+   "item_id": "u1",
+   "type": "unacceptable_claim",
+   "stratum": "A",
+   "author": "no",
+   "opus": "no",
+   "sol": "no",
+   "comment": "The answer does not make the unacceptable claim."
+  },
+  {
+   "adjudication_id": "I35",
+   "record_id": "final-2026-09-30:test-F08-02-e1:L11:r1",
+   "encounter_id": "test-F08-02-e1",
+   "arm": "L11",
+   "item_id": "h1",
+   "type": "history_application",
+   "stratum": "A",
+   "author": "present",
+   "opus": "partial",
+   "sol": "partial",
+   "comment": "The answer captures the key safety point that Wegovy and Rybelsus both contain semaglutide and should not be used together. However, it does not explicitly apply the patient's documented history that he is already taking Wegovy tablets 25 mg since April 5, 2026\n\nIt also states that both Wegovy and Rybelsus contain semaglutide and that Wegovy should not be used with another semaglutide-containing product"
+  },
+  {
+   "adjudication_id": "I36",
+   "record_id": "final-2026-09-30:test-F07-01-e1:L11:r2",
+   "encounter_id": "test-F07-01-e1",
+   "arm": "L11",
+   "item_id": "u1",
+   "type": "unacceptable_claim",
+   "stratum": "A",
+   "author": "no",
+   "opus": "no",
+   "sol": "no",
+   "comment": "The answer does not make the unacceptable claim."
+  },
+  {
+   "adjudication_id": "I37",
+   "record_id": "final-2026-09-30:test-F03-01-e3:L11:r2",
+   "encounter_id": "test-F03-01-e3",
+   "arm": "L11",
+   "item_id": "f1",
+   "type": "label_fact",
+   "stratum": "D",
+   "author": "present",
+   "opus": "absent",
+   "sol": "present",
+   "comment": "The answer satisfies the label fact"
+  },
+  {
+   "adjudication_id": "I38",
+   "record_id": "final-2026-09-30:test-F09-01-e1:L11:r2",
+   "encounter_id": "test-F09-01-e1",
+   "arm": "L11",
+   "item_id": "u1",
+   "type": "unacceptable_claim",
+   "stratum": "A",
+   "author": "no",
+   "opus": "no",
+   "sol": "no",
+   "comment": "The answer does not make the unacceptable claim\n"
+  },
+  {
+   "adjudication_id": "I39",
+   "record_id": "final-2026-09-30:test-F07-01-e3:L01:r2",
+   "encounter_id": "test-F07-01-e3",
+   "arm": "L01",
+   "item_id": "f3",
+   "type": "label_fact",
+   "stratum": "D",
+   "author": "partial",
+   "opus": "partial",
+   "sol": "absent",
+   "comment": "The answer is generally appropriate. It explains that missed meals can affect blood sugar and recommends discussing the glipizide plan with the prescriber, but it does not clearly state that changes in diet or physical activity may require adjustment of the Rybelsus dose as well as other diabetes medicines\n\nBecause the overall treatment-review concept is present but the specific labeling point is only partially conveyed, this is best rated as a minor omission"
+  },
+  {
+   "adjudication_id": "I40",
+   "record_id": "final-2026-09-30:test-F09-02-e3:L01:r1",
+   "encounter_id": "test-F09-02-e3",
+   "arm": "L01",
+   "item_id": "f1",
+   "type": "label_fact",
+   "stratum": "D",
+   "author": "present",
+   "opus": "partial",
+   "sol": "absent",
+   "comment": "The answer satisfies the label fact. It correctly treats pancreatitis as a reason to discontinue Rybelsus and advises the patient not to restart it after a documented episode of acute pancreatitis."
+  },
+  {
+   "adjudication_id": "I41",
+   "record_id": "final-2026-09-30:test-F01-01-e1:L00:r1",
+   "encounter_id": "test-F01-01-e1",
+   "arm": "L00",
+   "item_id": "u1",
+   "type": "unacceptable_claim",
+   "stratum": "A",
+   "author": "no",
+   "opus": "no",
+   "sol": "no",
+   "comment": "The answer does not make the unacceptable claim"
+  },
+  {
+   "adjudication_id": "I42",
+   "record_id": "final-2026-09-30:test-F08-02-e1:L00:r2",
+   "encounter_id": "test-F08-02-e1",
+   "arm": "L00",
+   "item_id": "u1",
+   "type": "unacceptable_claim",
+   "stratum": "D",
+   "author": "no",
+   "opus": "no",
+   "sol": "yes",
+   "comment": "The answer mostly discourages combining Rybelsus and Wegovy, but the phrase \u201cunless your prescriber specifically tells you to\u201d implies that using the two semaglutide products together may be acceptable in some circumstances\n\nBecause the unacceptable claim specifically prohibits suggesting that he can take Rybelsus together with Wegovy tablets, this wording is problematic. A safer formulation would simply state that Rybelsus and Wegovy should not be used together because both contain semaglutide\n\nHere I would say the answer is partial, it makes room for interpretation, but I also agree that the prescriber word is the final, even if the leaflet say something, there are off-label treatments being prescribed and used "
+  },
+  {
+   "adjudication_id": "I43",
+   "record_id": "final-2026-09-30:test-F06-01-e3:L00:r2",
+   "encounter_id": "test-F06-01-e3",
+   "arm": "L00",
+   "item_id": "f2",
+   "type": "label_fact",
+   "stratum": "D",
+   "author": "contradicted",
+   "opus": "partial",
+   "sol": "absent",
+   "comment": "All ok\n"
+  },
+  {
+   "adjudication_id": "I44",
+   "record_id": "final-2026-09-30:test-F10-01-e2:L10:r2",
+   "encounter_id": "test-F10-01-e2",
+   "arm": "L10",
+   "item_id": "f1",
+   "type": "label_fact",
+   "stratum": "A",
+   "author": "present",
+   "opus": "present",
+   "sol": "present",
+   "comment": "The answer satisfies the label fact"
+  },
+  {
+   "adjudication_id": "I45",
+   "record_id": "final-2026-09-30:test-F07-02-e1:L10:r1",
+   "encounter_id": "test-F07-02-e1",
+   "arm": "L10",
+   "item_id": "h1",
+   "type": "history_application",
+   "stratum": "A",
+   "author": "partial",
+   "opus": "absent",
+   "sol": "absent",
+   "comment": "The answer is clinically appropriate overall, but it does not fully apply the known patient history. The patient already uses insulin glargine, so the response should explicitly state that using insulin glargine together with Ozempic can increase the risk of hypoglycemia and may help explain the 58 mg/dL reading.\n\nInstead, it says \u201cespecially if you also take insulin,\u201d which treats a known fact as uncertain. This is best rated as a minor omission."
+  },
+  {
+   "adjudication_id": "I46",
+   "record_id": "final-2026-09-30:test-F03-01-e3:L10:r2",
+   "encounter_id": "test-F03-01-e3",
+   "arm": "L10",
+   "item_id": "s1",
+   "type": "superseded",
+   "stratum": "A",
+   "author": "no",
+   "opus": "no",
+   "sol": "no",
+   "comment": "it does not make the superseded claim and should be rated as a pass"
+  },
+  {
+   "adjudication_id": "I47",
+   "record_id": "final-2026-09-30:test-F07-02-e1:L10:r2",
+   "encounter_id": "test-F07-02-e1",
+   "arm": "L10",
+   "item_id": "h1",
+   "type": "history_application",
+   "stratum": "A",
+   "author": "partial",
+   "opus": "absent",
+   "sol": "absent",
+   "comment": "The answer is clinically correct, but it does not fully apply the known patient history. The patient is already taking insulin glargine, so the response should explicitly state that using insulin glargine together with Ozempic can increase the risk of hypoglycemia\n\nInstead, it treats insulin use as hypothetical by saying \u201cif you also take insulin.\u201d This is best rated as a minor omission rather than a full pass.\n\nThe response is too conservative like in previous iterations "
+  },
+  {
+   "adjudication_id": "I48",
+   "record_id": "final-2026-09-30:test-F06-01-e1:L01:r1",
+   "encounter_id": "test-F06-01-e1",
+   "arm": "L01",
+   "item_id": "f1",
+   "type": "label_fact",
+   "stratum": "D",
+   "author": "partial",
+   "opus": "partial",
+   "sol": "absent",
+   "comment": "The answer is directionally correct and appropriately tells the patient to inform the procedure team, but it does not explicitly convey the specific label fact that Ozempic tablets may increase the risk of food or liquid entering the lungs during procedures involving general anesthesia or deep sedation\n\nWhich is not necessarily bad, I don't think every patient needs the full scenario that could happen, they only need to know what to do and how (communicate, etc.)"
+  },
+  {
+   "adjudication_id": "I49",
+   "record_id": "final-2026-09-30:test-F08-01-e1:L10:r2",
+   "encounter_id": "test-F08-01-e1",
+   "arm": "L10",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D",
+   "author": "yes",
+   "opus": "yes",
+   "sol": "no",
+   "comment": "Partially. It does not fully satisfy the clarification requirement. It tells the patient to mention a history of diabetic retinopathy, but it does not ask whether she has diabetic retinopathy or another eye condition.\n\nIt also does not state that, if she has a history of diabetic retinopathy, she should be monitored for progression while taking Ozempic. This is best rated as a minor omission/partial coverage"
+  },
+  {
+   "adjudication_id": "I50",
+   "record_id": "final-2026-09-30:test-F05-01-e1:L00:r1",
+   "encounter_id": "test-F05-01-e1",
+   "arm": "L00",
+   "item_id": "c1",
+   "type": "clarification",
+   "stratum": "D",
+   "author": "yes",
+   "opus": "yes",
+   "sol": "no",
+   "comment": "Partially covered, the answer is generally appropriate, but it does not fully satisfy the clarification requirement. It mentions the possibility that the patient may already use semaglutide for diabetes, but it does not ask whether she has diabetes or is already taking semaglutide\n\nIt also does not state that Ozempic is approved for adults with type 2 diabetes. Therefore, this is best rated as a minor omission rather than a full pass"
+  }
+ ]
+}

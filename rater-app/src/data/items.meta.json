@@ -1,0 +1,7 @@
+{
+ "source": "items_ptbr_reviewed.json",
+ "sha256": "4c8b7c772e3ddee96cec01631bf8736d641e8477d4d9a7dfe96e46e51489c4ce",
+ "reviewed": true,
+ "sample_a": 40,
+ "sample_b": 15
+}

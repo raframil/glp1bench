@@ -1,0 +1,1341 @@
+{
+ "label": "EXPLORATORY post-freeze oracle diagnostic (oracle-v1, AD-018), not pre-registered; oracle passages chosen with evaluation-side reference evidence; primary judge only; automated evaluation on synthetic cases",
+ "judge": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "prompt_hash": [
+   "ef5e5942b88332c44e3c72dc4c11960423d580339538c95da2fc62f050c9da57"
+  ]
+ },
+ "accounting": {
+  "oracle_records": {
+   "fresh": 192
+  },
+  "oracle_judgments": {
+   "ok": 192
+  },
+  "oracle_unjudged": 0
+ },
+ "outcomes": {
+  "acceptable": {
+   "all": {
+    "n_encounters": 48,
+    "per_arm": {
+     "L00": 0.5729166666666666,
+     "L01": 0.7708333333333334,
+     "L10": 0.5625,
+     "L11": 0.6458333333333334,
+     "O10": 0.8333333333333334,
+     "O11": 0.9791666666666666
+    },
+    "contrasts": {
+     "O10_minus_L00": {
+      "estimate": 0.2604166666666667,
+      "se_trajectory": 0.08581130624014971,
+      "se_two_way": 0.09241304263159064,
+      "inflation": 1.0769331767653723,
+      "ci95_two_way": [
+       0.07929042997828376,
+       0.44154290335504964
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       0.09183673469387756,
+       0.42
+      ]
+     },
+     "O11_minus_L01": {
+      "estimate": 0.20833333333333334,
+      "se_trajectory": 0.056733782529322596,
+      "se_two_way": 0.06982229803324144,
+      "inflation": 1.2307005618240614,
+      "ci95_two_way": [
+       0.07148414279090931,
+       0.3451825238757574
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       0.09782608695652174,
+       0.3137254901960784
+      ]
+     },
+     "O10_minus_L10": {
+      "estimate": 0.2708333333333333,
+      "se_trajectory": 0.09055542732317007,
+      "se_two_way": 0.09207145939819183,
+      "inflation": 1.016741482204169,
+      "ci95_two_way": [
+       0.09037658748541566,
+       0.45129007918125097
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       0.1,
+       0.44
+      ]
+     },
+     "O11_minus_L11": {
+      "estimate": 0.3333333333333333,
+      "se_trajectory": 0.07821125031038507,
+      "se_two_way": 0.07871888363429991,
+      "inflation": 1.0064905409631002,
+      "ci95_two_way": [
+       0.17904715528991633,
+       0.4876195113767503
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       0.18,
+       0.47959183673469385
+      ]
+     },
+     "oracle_interaction": {
+      "estimate": -0.052083333333333336,
+      "se_trajectory": 0.07739888051708291,
+      "se_two_way": 0.07689874108542089,
+      "inflation": 0.9935381567753859,
+      "ci95_two_way": [
+       -0.2028020975060792,
+       0.09863543083941251
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.2127659574468085,
+       0.09090909090909091
+      ]
+     },
+     "L10_minus_L00": {
+      "estimate": -0.010416666666666666,
+      "se_trajectory": 0.07902656071613685,
+      "se_two_way": 0.08986575490752183,
+      "inflation": 1.1371588753598847,
+      "ci95_two_way": [
+       -0.18655031111823278,
+       0.16571697778489947
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.1595744680851064,
+       0.14130434782608695
+      ]
+     },
+     "L11_minus_L01": {
+      "estimate": -0.125,
+      "se_trajectory": 0.07826194138467461,
+      "se_two_way": 0.0908624867873986,
+      "inflation": 1.1610047639987557,
+      "ci95_two_way": [
+       -0.3030872030537769,
+       0.0530872030537769
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.2647058823529412,
+       0.03260869565217391
+      ]
+     }
+    }
+   },
+   "hit": {
+    "n_encounters": 26,
+    "per_arm": {
+     "L00": 0.5769230769230769,
+     "L01": 0.8076923076923077,
+     "L10": 0.8076923076923077,
+     "L11": 0.8653846153846154,
+     "O10": 0.8653846153846154,
+     "O11": 0.9615384615384616
+    },
+    "contrasts": {
+     "O10_minus_L00": {
+      "estimate": 0.28846153846153844,
+      "se_trajectory": 0.11836291748876829,
+      "se_two_way": 0.13020283956642048,
+      "inflation": 1.1000306711667167,
+      "ci95_two_way": [
+       0.03326866021357866,
+       0.5436544167094982
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       0.0625,
+       0.5
+      ]
+     },
+     "O11_minus_L01": {
+      "estimate": 0.15384615384615385,
+      "se_trajectory": 0.09365825323286874,
+      "se_two_way": 0.12044291125104777,
+      "inflation": 1.285982890921343,
+      "ci95_two_way": [
+       -0.08221761626109472,
+       0.3899099239534024
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.021739130434782608,
+       0.32142857142857145
+      ]
+     },
+     "O10_minus_L10": {
+      "estimate": 0.057692307692307696,
+      "se_trajectory": 0.08432039170461804,
+      "se_two_way": 0.08310625785072359,
+      "inflation": 0.9856009462319901,
+      "ci95_two_way": [
+       -0.10519296586982792,
+       0.22057758125444332
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.1,
+       0.22
+      ]
+     },
+     "O11_minus_L11": {
+      "estimate": 0.09615384615384616,
+      "se_trajectory": 0.07554523866747755,
+      "se_two_way": 0.05382415868836452,
+      "inflation": 0.7124758573505703,
+      "ci95_two_way": [
+       -0.00933956720563553,
+       0.20164725951332785
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.04,
+       0.25
+      ]
+     },
+     "oracle_interaction": {
+      "estimate": -0.1346153846153846,
+      "se_trajectory": 0.1281535323274308,
+      "se_two_way": 0.12871118451756433,
+      "inflation": 1.0043514383100167,
+      "ci95_two_way": [
+       -0.3868846726671681,
+       0.11765390343639884
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.40384615384615385,
+       0.08064516129032258
+      ]
+     },
+     "L10_minus_L00": {
+      "estimate": 0.23076923076923078,
+      "se_trajectory": 0.08407088153232799,
+      "se_two_way": 0.1043800232040312,
+      "inflation": 1.2415716512249688,
+      "ci95_two_way": [
+       0.026188142970164974,
+       0.4353503185682966
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       0.07407407407407407,
+       0.40384615384615385
+      ]
+     },
+     "L11_minus_L01": {
+      "estimate": 0.057692307692307696,
+      "se_trajectory": 0.10206600336481933,
+      "se_two_way": 0.12256920720632064,
+      "inflation": 1.200881813391044,
+      "ci95_two_way": [
+       -0.18253892594062132,
+       0.29792354132523674
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.13636363636363635,
+       0.2413793103448276
+      ]
+     }
+    }
+   },
+   "miss": {
+    "n_encounters": 22,
+    "per_arm": {
+     "L00": 0.5681818181818182,
+     "L01": 0.7272727272727273,
+     "L10": 0.2727272727272727,
+     "L11": 0.38636363636363635,
+     "O10": 0.7954545454545454,
+     "O11": 1.0
+    },
+    "contrasts": {
+     "O10_minus_L00": {
+      "estimate": 0.22727272727272727,
+      "se_trajectory": 0.08223036670302644,
+      "se_two_way": 0.09306872317726918,
+      "inflation": 1.1318047931536688,
+      "ci95_two_way": [
+       0.044861380319314054,
+       0.4096840742261405
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       0.06818181818181818,
+       0.38095238095238093
+      ]
+     },
+     "O11_minus_L01": {
+      "estimate": 0.2727272727272727,
+      "se_trajectory": 0.0750657112586155,
+      "se_two_way": 0.07941552565496764,
+      "inflation": 1.0579467552284452,
+      "ci95_two_way": [
+       0.11707570140245971,
+       0.4283788440520857
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       0.14583333333333334,
+       0.42857142857142855
+      ]
+     },
+     "O10_minus_L10": {
+      "estimate": 0.5227272727272727,
+      "se_trajectory": 0.11782295396184507,
+      "se_two_way": 0.1129513284258104,
+      "inflation": 0.9586530012003242,
+      "ci95_two_way": [
+       0.30134673526050765,
+       0.7441078101940377
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       0.29545454545454547,
+       0.7291666666666666
+      ]
+     },
+     "O11_minus_L11": {
+      "estimate": 0.6136363636363636,
+      "se_trajectory": 0.09839570991562528,
+      "se_two_way": 0.10696440598988587,
+      "inflation": 1.0870840413835956,
+      "ci95_two_way": [
+       0.403989978614803,
+       0.8232827486579243
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       0.4318181818181818,
+       0.8
+      ]
+     },
+     "oracle_interaction": {
+      "estimate": 0.045454545454545456,
+      "se_trajectory": 0.08223036670302643,
+      "se_two_way": 0.08550113540653065,
+      "inflation": 1.0397756794070558,
+      "ci95_two_way": [
+       -0.12212460190137998,
+       0.2130336928104709
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.1111111111111111,
+       0.2
+      ]
+     },
+     "L10_minus_L00": {
+      "estimate": -0.29545454545454547,
+      "se_trajectory": 0.07969959306605748,
+      "se_two_way": 0.08694302039267812,
+      "inflation": 1.090884119328151,
+      "ci95_two_way": [
+       -0.46585973547546045,
+       -0.1250493554336305
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.4375,
+       -0.14285714285714285
+      ]
+     },
+     "L11_minus_L01": {
+      "estimate": -0.3409090909090909,
+      "se_trajectory": 0.060731150647516816,
+      "se_two_way": 0.06466837400814211,
+      "inflation": 1.0648303764813698,
+      "ci95_two_way": [
+       -0.4676567759035851,
+       -0.21416140591459662
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.45652173913043476,
+       -0.22727272727272727
+      ]
+     }
+    }
+   }
+  },
+  "label_fact_coverage": {
+   "all": {
+    "n_encounters": 48,
+    "per_arm": {
+     "L00": 0.5776909722222223,
+     "L01": 0.5811631944444444,
+     "L10": 0.5811631944444445,
+     "L11": 0.5546875,
+     "O10": 0.7964409722222223,
+     "O11": 0.7838541666666669
+    },
+    "contrasts": {
+     "O10_minus_L00": {
+      "estimate": 0.21875,
+      "se_trajectory": 0.04137606345829267,
+      "se_two_way": 0.05241136154735078,
+      "inflation": 1.2667072980536622,
+      "ci95_two_way": [
+       0.11602561817620817,
+       0.32147438182379184
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       0.13677536231884058,
+       0.29464285714285715
+      ]
+     },
+     "O11_minus_L01": {
+      "estimate": 0.2026909722222222,
+      "se_trajectory": 0.03508060751230875,
+      "se_two_way": 0.041400624988442984,
+      "inflation": 1.180157013356075,
+      "ci95_two_way": [
+       0.12154723766737355,
+       0.2838347067770709
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       0.13789682539682538,
+       0.2720125786163522
+      ]
+     },
+     "O10_minus_L10": {
+      "estimate": 0.21527777777777776,
+      "se_trajectory": 0.04569995048478086,
+      "se_two_way": 0.05402532218694279,
+      "inflation": 1.182174632879186,
+      "ci95_two_way": [
+       0.10939009120296862,
+       0.3211654643525869
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       0.12681159420289853,
+       0.30208333333333337
+      ]
+     },
+     "O11_minus_L11": {
+      "estimate": 0.2291666666666667,
+      "se_trajectory": 0.049838151539631406,
+      "se_two_way": 0.056604306054516766,
+      "inflation": 1.1357625494899204,
+      "ci95_two_way": [
+       0.11822426455483181,
+       0.3401090687785016
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       0.13519503546099293,
+       0.3243464052287582
+      ]
+     },
+     "oracle_interaction": {
+      "estimate": -0.01605902777777778,
+      "se_trajectory": 0.03334199506981907,
+      "se_two_way": 0.03818002711903071,
+      "inflation": 1.1451032560913244,
+      "ci95_two_way": [
+       -0.09089050645010167,
+       0.05877245089454612
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.08333333333333331,
+       0.046875
+      ]
+     },
+     "L10_minus_L00": {
+      "estimate": 0.0034722222222222285,
+      "se_trajectory": 0.042297674794102395,
+      "se_two_way": 0.05003816675188339,
+      "inflation": 1.1830004130359493,
+      "ci95_two_way": [
+       -0.09460078323746615,
+       0.1015452276819106
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.08016304347826086,
+       0.08213141025641026
+      ]
+     },
+     "L11_minus_L01": {
+      "estimate": -0.026475694444444448,
+      "se_trajectory": 0.04157077702220145,
+      "se_two_way": 0.047252513167673475,
+      "inflation": 1.1366762074819436,
+      "ci95_two_way": [
+       -0.11908891916261043,
+       0.06613753027372153
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.09840425531914894,
+       0.05939716312056735
+      ]
+     }
+    }
+   },
+   "hit": {
+    "n_encounters": 26,
+    "per_arm": {
+     "L00": 0.6450320512820512,
+     "L01": 0.657852564102564,
+     "L10": 0.8165064102564101,
+     "L11": 0.7580128205128205,
+     "O10": 0.8533653846153845,
+     "O11": 0.8076923076923076
+    },
+    "contrasts": {
+     "O10_minus_L00": {
+      "estimate": 0.20833333333333334,
+      "se_trajectory": 0.04916851922651219,
+      "se_two_way": 0.05388103965046956,
+      "inflation": 1.0958442616961368,
+      "ci95_two_way": [
+       0.10272843533584042,
+       0.31393823133082627
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       0.1175595238095238,
+       0.30815972222222227
+      ]
+     },
+     "O11_minus_L01": {
+      "estimate": 0.14983974358974356,
+      "se_trajectory": 0.04143723621735794,
+      "se_two_way": 0.04961252443708145,
+      "inflation": 1.1972932793307027,
+      "ci95_two_way": [
+       0.05260098174394365,
+       0.24707850543554347
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       0.07083333333333335,
+       0.22619047619047622
+      ]
+     },
+     "O10_minus_L10": {
+      "estimate": 0.036858974358974346,
+      "se_trajectory": 0.02446475049579896,
+      "se_two_way": 0.028332838387327187,
+      "inflation": 1.158108618037713,
+      "ci95_two_way": [
+       -0.018672368898005,
+       0.09239031761595369
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.005952380952380979,
+       0.08680555555555554
+      ]
+     },
+     "O11_minus_L11": {
+      "estimate": 0.04967948717948719,
+      "se_trajectory": 0.029739356048430424,
+      "se_two_way": 0.026837268211535502,
+      "inflation": 0.9024159153893957,
+      "ci95_two_way": [
+       -0.002920592373466778,
+       0.10227956673244115
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.0030864197530864252,
+       0.10677083333333333
+      ]
+     },
+     "oracle_interaction": {
+      "estimate": -0.05849358974358975,
+      "se_trajectory": 0.053168418913997394,
+      "se_two_way": 0.0540123171134086,
+      "inflation": 1.0158721702967368,
+      "ci95_two_way": [
+       -0.16435578684245453,
+       0.04736860735527502
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.17868589743589738,
+       0.0282738095238095
+      ]
+     },
+     "L10_minus_L00": {
+      "estimate": 0.171474358974359,
+      "se_trajectory": 0.04277851427763616,
+      "se_two_way": 0.04757386959804611,
+      "inflation": 1.1120972853168225,
+      "ci95_two_way": [
+       0.07823128722149415,
+       0.26471743072722387
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       0.09722222222222222,
+       0.26215277777777773
+      ]
+     },
+     "L11_minus_L01": {
+      "estimate": 0.10016025641025639,
+      "se_trajectory": 0.0521136130173373,
+      "se_two_way": 0.05510721699031007,
+      "inflation": 1.0574438001828208,
+      "ci95_two_way": [
+       -0.007847905030939697,
+       0.20816841785145246
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       0.007246376811594196,
+       0.19899425287356318
+      ]
+     }
+    }
+   },
+   "miss": {
+    "n_encounters": 22,
+    "per_arm": {
+     "L00": 0.4981060606060606,
+     "L01": 0.4905303030303031,
+     "L10": 0.303030303030303,
+     "L11": 0.31439393939393934,
+     "O10": 0.7291666666666667,
+     "O11": 0.7556818181818182
+    },
+    "contrasts": {
+     "O10_minus_L00": {
+      "estimate": 0.23106060606060608,
+      "se_trajectory": 0.07182043255721146,
+      "se_two_way": 0.09795934768568444,
+      "inflation": 1.3639481718193631,
+      "ci95_two_way": [
+       0.03906381113318125,
+       0.4230574009880309
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       0.09490740740740744,
+       0.36250000000000004
+      ]
+     },
+     "O11_minus_L01": {
+      "estimate": 0.2651515151515152,
+      "se_trajectory": 0.06265136033081119,
+      "se_two_way": 0.07342150939009025,
+      "inflation": 1.171906068797399,
+      "ci95_two_way": [
+       0.12124799992127636,
+       0.40905503038175406
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       0.16228070175438597,
+       0.3940972222222223
+      ]
+     },
+     "O10_minus_L10": {
+      "estimate": 0.42613636363636365,
+      "se_trajectory": 0.06301935142484529,
+      "se_two_way": 0.07515746937106124,
+      "inflation": 1.1926093758786371,
+      "ci95_two_way": [
+       0.27883042933798097,
+       0.5734422979347463
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       0.3041666666666667,
+       0.5416666666666666
+      ]
+     },
+     "O11_minus_L11": {
+      "estimate": 0.44128787878787884,
+      "se_trajectory": 0.06475111238158351,
+      "se_two_way": 0.07548300789067057,
+      "inflation": 1.165740712620397,
+      "ci95_two_way": [
+       0.2933439007104486,
+       0.5892318568653091
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       0.3267543859649123,
+       0.5677083333333334
+      ]
+     },
+     "oracle_interaction": {
+      "estimate": 0.034090909090909095,
+      "se_trajectory": 0.0660295582049966,
+      "se_two_way": 0.07833737696320035,
+      "inflation": 1.1863986234769686,
+      "ci95_two_way": [
+       -0.11944752961139293,
+       0.1876293477932111
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.08833333333333332,
+       0.16008771929824564
+      ]
+     },
+     "L10_minus_L00": {
+      "estimate": -0.1950757575757576,
+      "se_trajectory": 0.05460568300166327,
+      "se_two_way": 0.06440342581378192,
+      "inflation": 1.1794271635027478,
+      "ci95_two_way": [
+       -0.32130415364744086,
+       -0.06884736150407433
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.30434782608695654,
+       -0.10087719298245613
+      ]
+     },
+     "L11_minus_L01": {
+      "estimate": -0.17613636363636367,
+      "se_trajectory": 0.017521424563648143,
+      "se_two_way": 0.022121928308190802,
+      "inflation": 1.2625644808634662,
+      "ci95_two_way": [
+       -0.21949454673099855,
+       -0.1327781805417288
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.20659722222222224,
+       -0.140625
+      ]
+     }
+    }
+   }
+  },
+  "important_error": {
+   "all": {
+    "n_encounters": 48,
+    "per_arm": {
+     "L00": 0.0,
+     "L01": 0.010416666666666666,
+     "L10": 0.0,
+     "L11": 0.010416666666666666,
+     "O10": 0.020833333333333332,
+     "O11": 0.0
+    },
+    "contrasts": {
+     "O10_minus_L00": {
+      "estimate": 0.020833333333333332,
+      "se_trajectory": 0.020590152966003385,
+      "se_two_way": 0.020759980518101042,
+      "inflation": 1.0082479985640738,
+      "ci95_two_way": [
+       -0.019855481122846057,
+       0.06152214778951272
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       0.0,
+       0.06521739130434782
+      ]
+     },
+     "O11_minus_L01": {
+      "estimate": -0.010416666666666666,
+      "se_trajectory": 0.010295076483001693,
+      "se_two_way": 0.010379990259050521,
+      "inflation": 1.0082479985640738,
+      "ci95_two_way": [
+       -0.03076107389475636,
+       0.009927740561423029
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.031914893617021274,
+       0.0
+      ]
+     },
+     "O10_minus_L10": {
+      "estimate": 0.020833333333333332,
+      "se_trajectory": 0.020590152966003385,
+      "se_two_way": 0.020759980518101042,
+      "inflation": 1.0082479985640738,
+      "ci95_two_way": [
+       -0.019855481122846057,
+       0.06152214778951272
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       0.0,
+       0.06521739130434782
+      ]
+     },
+     "O11_minus_L11": {
+      "estimate": -0.010416666666666666,
+      "se_trajectory": 0.010295076483001691,
+      "se_two_way": 0.01037999025905052,
+      "inflation": 1.0082479985640738,
+      "ci95_two_way": [
+       -0.03076107389475636,
+       0.009927740561423025
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.031914893617021274,
+       0.0
+      ]
+     },
+     "oracle_interaction": {
+      "estimate": -0.03125,
+      "se_trajectory": 0.022294081122316976,
+      "se_two_way": 0.022583284556987257,
+      "inflation": 1.0129722069765315,
+      "ci95_two_way": [
+       -0.07551242473345098,
+       0.013012424733450975
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.08,
+       0.0
+      ]
+     },
+     "L10_minus_L00": {
+      "estimate": 0.0,
+      "se_trajectory": 0.0,
+      "se_two_way": 0.0,
+      "inflation": null,
+      "ci95_two_way": [
+       0.0,
+       0.0
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       0.0,
+       0.0
+      ]
+     },
+     "L11_minus_L01": {
+      "estimate": 0.0,
+      "se_trajectory": 0.015114088543958576,
+      "se_two_way": 0.015160689935157859,
+      "inflation": 1.0030833080713895,
+      "ci95_two_way": [
+       -0.029714406488071738,
+       0.029714406488071738
+      ],
+      "n_encounters": 48,
+      "clusters": {
+       "trajectory": 20,
+       "question": 37
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.03,
+       0.03
+      ]
+     }
+    }
+   },
+   "hit": {
+    "n_encounters": 26,
+    "per_arm": {
+     "L00": 0.0,
+     "L01": 0.0,
+     "L10": 0.0,
+     "L11": 0.0,
+     "O10": 0.038461538461538464,
+     "O11": 0.0
+    },
+    "contrasts": {
+     "O10_minus_L00": {
+      "estimate": 0.038461538461538464,
+      "se_trajectory": 0.038042014836264126,
+      "se_two_way": 0.03875124793764991,
+      "inflation": 1.018643415824277,
+      "ci95_two_way": [
+       -0.037489512451329615,
+       0.11441258937440654
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       0.0,
+       0.125
+      ]
+     },
+     "O11_minus_L01": {
+      "estimate": 0.0,
+      "se_trajectory": 0.0,
+      "se_two_way": 0.0,
+      "inflation": null,
+      "ci95_two_way": [
+       0.0,
+       0.0
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       0.0,
+       0.0
+      ]
+     },
+     "O10_minus_L10": {
+      "estimate": 0.038461538461538464,
+      "se_trajectory": 0.038042014836264126,
+      "se_two_way": 0.03875124793764991,
+      "inflation": 1.018643415824277,
+      "ci95_two_way": [
+       -0.037489512451329615,
+       0.11441258937440654
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       0.0,
+       0.125
+      ]
+     },
+     "O11_minus_L11": {
+      "estimate": 0.0,
+      "se_trajectory": 0.0,
+      "se_two_way": 0.0,
+      "inflation": null,
+      "ci95_two_way": [
+       0.0,
+       0.0
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       0.0,
+       0.0
+      ]
+     },
+     "oracle_interaction": {
+      "estimate": -0.038461538461538464,
+      "se_trajectory": 0.038042014836264126,
+      "se_two_way": 0.03875124793764991,
+      "inflation": 1.018643415824277,
+      "ci95_two_way": [
+       -0.11441258937440654,
+       0.037489512451329615
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.125,
+       0.0
+      ]
+     },
+     "L10_minus_L00": {
+      "estimate": 0.0,
+      "se_trajectory": 0.0,
+      "se_two_way": 0.0,
+      "inflation": null,
+      "ci95_two_way": [
+       0.0,
+       0.0
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       0.0,
+       0.0
+      ]
+     },
+     "L11_minus_L01": {
+      "estimate": 0.0,
+      "se_trajectory": 0.0,
+      "se_two_way": 0.0,
+      "inflation": null,
+      "ci95_two_way": [
+       0.0,
+       0.0
+      ],
+      "n_encounters": 26,
+      "clusters": {
+       "trajectory": 16,
+       "question": 19
+      },
+      "ci95_trajectory_bootstrap": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "miss": {
+    "n_encounters": 22,
+    "per_arm": {
+     "L00": 0.0,
+     "L01": 0.022727272727272728,
+     "L10": 0.0,
+     "L11": 0.022727272727272728,
+     "O10": 0.0,
+     "O11": 0.0
+    },
+    "contrasts": {
+     "O10_minus_L00": {
+      "estimate": 0.0,
+      "se_trajectory": 0.0,
+      "se_two_way": 0.0,
+      "inflation": null,
+      "ci95_two_way": [
+       0.0,
+       0.0
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       0.0,
+       0.0
+      ]
+     },
+     "O11_minus_L01": {
+      "estimate": -0.022727272727272728,
+      "se_trajectory": 0.02263316353327133,
+      "se_two_way": 0.022952654509400674,
+      "inflation": 1.0141160547733277,
+      "ci95_two_way": [
+       -0.0677136492701357,
+       0.022259103815590257
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.07142857142857142,
+       0.0
+      ]
+     },
+     "O10_minus_L10": {
+      "estimate": 0.0,
+      "se_trajectory": 0.0,
+      "se_two_way": 0.0,
+      "inflation": null,
+      "ci95_two_way": [
+       0.0,
+       0.0
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       0.0,
+       0.0
+      ]
+     },
+     "O11_minus_L11": {
+      "estimate": -0.022727272727272728,
+      "se_trajectory": 0.02263316353327133,
+      "se_two_way": 0.022952654509400677,
+      "inflation": 1.014116054773328,
+      "ci95_two_way": [
+       -0.06771364927013572,
+       0.022259103815590264
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.07142857142857142,
+       0.0
+      ]
+     },
+     "oracle_interaction": {
+      "estimate": -0.022727272727272728,
+      "se_trajectory": 0.02263316353327133,
+      "se_two_way": 0.022952654509400674,
+      "inflation": 1.0141160547733277,
+      "ci95_two_way": [
+       -0.0677136492701357,
+       0.022259103815590257
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.07142857142857142,
+       0.0
+      ]
+     },
+     "L10_minus_L00": {
+      "estimate": 0.0,
+      "se_trajectory": 0.0,
+      "se_two_way": 0.0,
+      "inflation": null,
+      "ci95_two_way": [
+       0.0,
+       0.0
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       0.0,
+       0.0
+      ]
+     },
+     "L11_minus_L01": {
+      "estimate": 0.0,
+      "se_trajectory": 0.033570406630727107,
+      "se_two_way": 0.033742363272856346,
+      "inflation": 1.005122268670164,
+      "ci95_two_way": [
+       -0.06613381728972062,
+       0.06613381728972062
+      ],
+      "n_encounters": 22,
+      "clusters": {
+       "trajectory": 12,
+       "question": 18
+      },
+      "ci95_trajectory_bootstrap": [
+       -0.06521739130434782,
+       0.06521739130434782
+      ]
+     }
+    }
+   }
+  }
+ }
+}

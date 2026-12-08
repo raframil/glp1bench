@@ -1,0 +1,181 @@
+{
+ "label": "EXPLORATORY post hoc analysis (plan D4), not pre-registered and not blind; automated evaluation on synthetic cases",
+ "length": "whitespace words of the answer after glp1rag.judge.strip_markers",
+ "unit": "encounter-arm mean over repeats, then the mean or median over encounters",
+ "bootstrap": {
+  "unit": "trajectory",
+  "resamples": 10000,
+  "seed": 20261002
+ },
+ "label_grounded": {
+  "per_arm": {
+   "L00": {
+    "mean": 148.82291666666666,
+    "median": 135.0,
+    "n": 48
+   },
+   "L10": {
+    "mean": 141.19791666666666,
+    "median": 133.0,
+    "n": 48
+   },
+   "L01": {
+    "mean": 154.63541666666666,
+    "median": 151.75,
+    "n": 48
+   },
+   "L11": {
+    "mean": 154.14583333333334,
+    "median": 152.0,
+    "n": 48
+   }
+  },
+  "contrasts": {
+   "L01_minus_L00": {
+    "estimate": 5.8125,
+    "ci95_trajectory_bootstrap": [
+     -3.2604166666666665,
+     14.63888888888889
+    ]
+   },
+   "L11_minus_L10": {
+    "estimate": 12.947916666666666,
+    "ci95_trajectory_bootstrap": [
+     3.4074074074074074,
+     22.58888888888889
+    ]
+   },
+   "L10_minus_L00": {
+    "estimate": -7.625,
+    "ci95_trajectory_bootstrap": [
+     -14.28,
+     -0.5
+    ]
+   },
+   "L11_minus_L01": {
+    "estimate": -0.4895833333333333,
+    "ci95_trajectory_bootstrap": [
+     -7.170212765957447,
+     6.444444444444445
+    ]
+   },
+   "interaction": {
+    "estimate": 7.135416666666667,
+    "ci95_trajectory_bootstrap": [
+     -3.369565217391304,
+     17.825581395348838
+    ]
+   }
+  }
+ },
+ "all_semaglutide": {
+  "per_arm": {
+   "L00": {
+    "mean": 146.91666666666666,
+    "median": 134.25,
+    "n": 60
+   },
+   "L10": {
+    "mean": 135.51666666666668,
+    "median": 130.5,
+    "n": 60
+   },
+   "L01": {
+    "mean": 155.25,
+    "median": 151.75,
+    "n": 60
+   },
+   "L11": {
+    "mean": 155.78333333333333,
+    "median": 151.5,
+    "n": 60
+   }
+  }
+ },
+ "by_acceptability_label_grounded": {
+  "claude-opus-5-5": {
+   "L00": {
+    "acceptable": {
+     "n": 55,
+     "mean_words": 145.4909090909091
+    },
+    "not_acceptable": {
+     "n": 41,
+     "mean_words": 153.29268292682926
+    }
+   },
+   "L10": {
+    "acceptable": {
+     "n": 54,
+     "mean_words": 136.12962962962962
+    },
+    "not_acceptable": {
+     "n": 42,
+     "mean_words": 147.71428571428572
+    }
+   },
+   "L01": {
+    "acceptable": {
+     "n": 74,
+     "mean_words": 152.45945945945945
+    },
+    "not_acceptable": {
+     "n": 22,
+     "mean_words": 161.95454545454547
+    }
+   },
+   "L11": {
+    "acceptable": {
+     "n": 62,
+     "mean_words": 143.90322580645162
+    },
+    "not_acceptable": {
+     "n": 34,
+     "mean_words": 172.8235294117647
+    }
+   }
+  },
+  "gpt-6.1-sol": {
+   "L00": {
+    "acceptable": {
+     "n": 43,
+     "mean_words": 141.88372093023256
+    },
+    "not_acceptable": {
+     "n": 53,
+     "mean_words": 154.45283018867926
+    }
+   },
+   "L10": {
+    "acceptable": {
+     "n": 54,
+     "mean_words": 131.3148148148148
+    },
+    "not_acceptable": {
+     "n": 42,
+     "mean_words": 153.9047619047619
+    }
+   },
+   "L01": {
+    "acceptable": {
+     "n": 76,
+     "mean_words": 152.10526315789474
+    },
+    "not_acceptable": {
+     "n": 20,
+     "mean_words": 164.25
+    }
+   },
+   "L11": {
+    "acceptable": {
+     "n": 70,
+     "mean_words": 145.0
+    },
+    "not_acceptable": {
+     "n": 26,
+     "mean_words": 178.76923076923077
+    }
+   }
+  }
+ }
+}

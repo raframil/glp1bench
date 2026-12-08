@@ -1,0 +1,17 @@
+{
+ "label": "EXPLORATORY post-freeze blind independent adjudication (plan D13); human ratings, exported before any analysis",
+ "rows": 146,
+ "latest": 130,
+ "per_rater": {
+  "R1": 65,
+  "R2": 65
+ },
+ "items_sha256": {
+  "4c8b7c772e3ddee96cec01631bf8736d641e8477d4d9a7dfe96e46e51489c4ce": 130
+ },
+ "sha256": {
+  "ratings.jsonl": "b3bc04a0c762a5daaa98ff9a28930b6e2def4279f36950b58e2654609dea9ae2",
+  "latest.jsonl": "44a7cc66043010cbfcfefe1a568e4c626c33f604018da5c8f58e2f650c301a3d",
+  "raters.json": "3340efb2376f7369ed9b2df44f87b196ea8564cffc2d2805a038a3cd4bb1520b"
+ }
+}

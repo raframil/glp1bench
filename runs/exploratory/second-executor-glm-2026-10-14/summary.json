@@ -1,0 +1,44 @@
+{
+  "run_dir": "<repo>/runs/exploratory/second-executor-glm-2026-10-14",
+  "label": "EXPLORATORY post-freeze generalization check (D15, AD-020), not pre-registered with freeze-v1: a second executor from another model family, via OpenRouter; never pooled with the frozen results; automated evaluation on synthetic cases",
+  "new_attempts_by_status": {
+    "fresh": 287
+  },
+  "attempts_by_status": {
+    "fresh": 288
+  },
+  "triples_by_final_status": {
+    "fresh": 288
+  },
+  "failed_after_retry": [],
+  "model_mismatch": 0,
+  "provider_mismatch": 0,
+  "price_above_list": 0,
+  "not_attempted": [],
+  "spend_stop": null,
+  "spend": {
+    "ledger_total_usd": 28.846596075,
+    "limit_usd": 37.5,
+    "study_cap_usd": 40.0,
+    "max_spend_usd": 37.5,
+    "overshoot_usd": 0.0
+  },
+  "exit_status": 0,
+  "run_id": "second-executor-glm-2026-10-14",
+  "executor": "glm",
+  "returned_models": {
+    "z-ai/glm-5.3-flash": 288
+  },
+  "returned_providers": {
+    "Z.AI": 288
+  },
+  "routes": {
+    "openrouter": 288
+  },
+  "model_checks": {
+    "ok": 288
+  },
+  "provider_checks": {
+    "ok": 288
+  }
+}

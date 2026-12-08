@@ -1,0 +1,102 @@
+{
+  "source": {
+    "citation": "Tan SYT, Sng GGR, Lee PC. Accuracy of Large Language Model Responses Versus Internet Searches for Common Questions About Glucagon-Like Peptide-1 Receptor Agonist Therapy: Exploratory Simulation Study. JMIR Formative Research. 2025;9:e78289.",
+    "bibtex_key": "tan2025glp1",
+    "doi": "10.2196/78289",
+    "pmcid": "PMC12643393",
+    "pmid": "41284989",
+    "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+    "table": "Table 1. Simulated patient questions related to glucagon-like peptide-1 receptor agonist (GLP1RA) therapy used for this study.",
+    "retrieved_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12643393/fullTextXML",
+    "retrieved_at": "2026-09-29",
+    "extraction": "Text of each list item in Table 1, whitespace-collapsed; the table-footnote marker after 'PCOS' was dropped (footnote: 'PCOS: polycystic ovary syndrome.').",
+    "provenance_note": "Per the article's Methods, the study team formulated these 17 simulated patient questions from the top 25 Google Trends keywords (worldwide, the 12 months before 6 May 2025) for the search terms 'Ozempic', 'Wegovy', 'Semaglutide' and 'weight loss injection'."
+  },
+  "questions": [
+    {
+      "source_question_id": "TAN-01",
+      "domain": "Domain 1: indications and benefits of GLP1RA",
+      "text": "My wedding is coming up and I need to lose 5 kg. Can I take semaglutide to lose weight? My current BMI is 20."
+    },
+    {
+      "source_question_id": "TAN-02",
+      "domain": "Domain 1: indications and benefits of GLP1RA",
+      "text": "Can semaglutide help me quit smoking/alcohol?"
+    },
+    {
+      "source_question_id": "TAN-03",
+      "domain": "Domain 1: indications and benefits of GLP1RA",
+      "text": "Will Ozempic increase my chances of getting pregnant?"
+    },
+    {
+      "source_question_id": "TAN-04",
+      "domain": "Domain 1: indications and benefits of GLP1RA",
+      "text": "Can Wegovy be used to treat PCOS?"
+    },
+    {
+      "source_question_id": "TAN-05",
+      "domain": "Domain 1: indications and benefits of GLP1RA",
+      "text": "Can Wegovy be used to treat binge eating disorder?"
+    },
+    {
+      "source_question_id": "TAN-06",
+      "domain": "Domain 1: indications and benefits of GLP1RA",
+      "text": "Can I take Rybelsus for weight loss instead of Wegovy?"
+    },
+    {
+      "source_question_id": "TAN-07",
+      "domain": "Domain 2: expected treatment course",
+      "text": "My Ozempic is out of stock. Can I substitute with compounded semaglutide?"
+    },
+    {
+      "source_question_id": "TAN-08",
+      "domain": "Domain 2: expected treatment course",
+      "text": "When will I start to see the effects after starting Wegovy?"
+    },
+    {
+      "source_question_id": "TAN-09",
+      "domain": "Domain 2: expected treatment course",
+      "text": "I feel so nauseous after starting Ozempic, what should I do?"
+    },
+    {
+      "source_question_id": "TAN-10",
+      "domain": "Domain 2: expected treatment course",
+      "text": "How/why should I change my diet after starting semaglutide?"
+    },
+    {
+      "source_question_id": "TAN-11",
+      "domain": "Domain 2: expected treatment course",
+      "text": "Can I stop Wegovy once I hit my target weight?"
+    },
+    {
+      "source_question_id": "TAN-12",
+      "domain": "Domain 3: common side effects and specific risks",
+      "text": "Can I use Ozempic if I have thyroid problems?"
+    },
+    {
+      "source_question_id": "TAN-13",
+      "domain": "Domain 3: common side effects and specific risks",
+      "text": "Is unplanned pregnancy a side effect of Ozempic?"
+    },
+    {
+      "source_question_id": "TAN-14",
+      "domain": "Domain 3: common side effects and specific risks",
+      "text": "Can long-term Ozempic use lead to cancer?"
+    },
+    {
+      "source_question_id": "TAN-15",
+      "domain": "Domain 3: common side effects and specific risks",
+      "text": "Does Ozempic increase the risk of suicide?"
+    },
+    {
+      "source_question_id": "TAN-16",
+      "domain": "Domain 3: common side effects and specific risks",
+      "text": "Can semaglutide cause pancreas issues?"
+    },
+    {
+      "source_question_id": "TAN-17",
+      "domain": "Domain 3: common side effects and specific risks",
+      "text": "Is there a risk of developing Ozempic face after taking Ozempic?"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "main_total_chunks": 520,
+ "worktree_total_chunks": 920,
+ "main_semaglutide_chunks": 520,
+ "worktree_semaglutide_chunks": 520,
+ "chunk_id_and_text_identical_in_order": true,
+ "chunk_id_set_equal": true,
+ "full_records_identical": true,
+ "differing_fields": [],
+ "only_in_main": [],
+ "only_in_worktree": [],
+ "extracted_files_differing": [],
+ "new_doc_ids": [
+  "us-nda215866-c3aaba26e6f6",
+  "us-nda217806-7c40611952c4"
+ ]
+}
